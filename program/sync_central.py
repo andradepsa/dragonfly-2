@@ -144,7 +144,7 @@ if ACTIVE_REPO and ACTIVE_REPO in VOLUMES:
         log(f"VIRADA semeou antiga={_old} entries={len(SEED_ENTRIES)} registry={len(SEED_REGISTRY)} mapas={len(SEED_RMAP)}")
 
 # 1. What is already indexed (central index shards = the done list).
-manifest = load(R / "articles-index.json", {})
+manifest = load(R / "articles-index.json", {}); manifest = manifest if isinstance(manifest, dict) else {}
 entries = []
 for shard in manifest.get("shards", []):
     entries += load(R / shard, [])
