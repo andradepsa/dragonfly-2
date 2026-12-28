@@ -1,9 +1,13 @@
 {
   "volumes": [
     "dragonfly",
-    "dragonfly-2"
+    "dragonfly-2",
+    "dragonfly-3",
+    "dragonfly-4"
   ],
-  "active": "dragonfly",
-  "next": "dragonfly-2",
-  "limit_bytes": 1000000000
+  "active": "dragonfly-2",
+  "next": "dragonfly-3",
+  "after_next": "dragonfly-4",
+  "limit_bytes": 1000000000,
+  "virada": "2026-12-28 central dragonfly 1020.1MB 102.01% estourado; ativo dragonfly-2; antiga nao apagar"
 }
