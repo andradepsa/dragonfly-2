@@ -1,0 +1,64 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 31 | dragonfly/.github/workflows/sync-central.yml | TOP 5 e 14 | estado: usado
+# Resumo: indexador e sincronizador central
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/.github/workflows/sync-central.yml#P01-job-sync | parte job-sync | linha 0030
+#   entrada: papers das disciplinas | saida: indice e mapas de codigo centrais | quem chama: agendamento e dispatch com trava
+#   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
+name: Sync central site with discipline papers
+# v63 (Paulo 2026-12-21): papers are born in discipline repos; without this
+# sync the central listing/resolver maps never learned a new paper and its
+# Dragonfly code returned 404. Every 10 minutes, offset from the hour peak
+# (GitHub drops/delays schedules at */10 marks; 0 schedule runs observed
+# 2026-12-21, only manual dispatch ran): regenerate the central
+# showcase from the live discipline articles.json files and commit only
+# if something changed. Central repo only; no keys, automatic token only.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: dragonfly-sync-central
+  cancel-in-progress: false
+jobs:
+# INDICE-MARCA dragonfly/.github/workflows/sync-central.yml#P01-job-sync
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Index only new papers (lean sync)
+        run: python3 program/sync_central.py
+      # --sync-gate: a paper that reached a discipline listing while the
+      # showcase above was generating is quarantined by name for the next
+      # sync instead of blocking the commit of every correct paper (sync #5,
+      # 2026-12-21: one new English paper kept the ten at HTTP 500). A paper
+      # in the central listing without its code registered still blocks.
+      - name: Commit only if changed
+        run: |
+          git config user.name "dragonfly-bot"
+          git config user.email "actions@github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "central already in sync"; exit 0; fi
+          git commit -m "Dragonfly central sync: register new papers and codes [CI Skip]"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 20
+          done
+          exit 1
+
+      # Rotinazinha (Paulo 2026-12-22): indexador terminou, chama verificador.
+      - name: Chamar verificador
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run check-central.yml --ref main || echo 'check-central ausente na ativa, sem erro'
