@@ -1,25 +1,23 @@
 {
- "assinatura": "estatisticas atrasadas: indice 26078 x listagens 26105, diferenca 27",
- "erros": [
-  "estatisticas atrasadas: indice 26078 x listagens 26105, diferenca 27"
- ],
+ "assinatura": "",
+ "erros": [],
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26078,
-  "hoje": 1542,
-  "latest": "quilombola-internet-shared-phone-shop-account-succession-otp-audit",
-  "indexed_at": "2026-12-29T20:33:50Z",
-  "idade_indice_min": 6.9,
-  "soma_listagens": 26105,
-  "diferenca": 27,
+  "total_indice": 26131,
+  "hoje": 1595,
+  "latest": "expander-graph-constructions-and-verification-protocols-and-reproducibility-standards",
+  "indexed_at": "2026-12-29T21:14:49Z",
+  "idade_indice_min": 8.9,
+  "soma_listagens": 26134,
+  "diferenca": 3,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology",
-  "biology_mb": 927.2,
-  "central_ativa_mb": 45.9,
-  "diagnostico_publicado": 26053
+  "biology_mb": 942.6,
+  "central_ativa_mb": 53.7,
+  "diagnostico_publicado": 26131
  },
- "correcao": "sync-central disparado na ativa dragonfly-2, http 204",
- "em": "2026-12-29T20:40:46Z"
+ "correcao": "",
+ "em": "2026-12-29T21:23:43Z"
 }
