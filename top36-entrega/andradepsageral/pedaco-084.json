@@ -5,9 +5,7 @@
   "codigo": "rUZZG0dLeSdO",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "general-knowledge",
@@ -15,9 +13,7 @@
   "codigo": "jABFZA8uTOml",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "literature",
@@ -25,9 +21,7 @@
   "codigo": "tcc61bP8VTht",
   "motivos": [
    "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "sociology",
@@ -35,9 +29,7 @@
   "codigo": "KIYIOqxLXemu",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "chemistry",
@@ -45,9 +37,7 @@
   "codigo": "HzY2x6LiRINZ",
   "motivos": [
    "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "philosophy",
@@ -55,9 +45,7 @@
   "codigo": "3zSW0m5uspc4",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "computer-science",
@@ -65,9 +53,7 @@
   "codigo": "TqUBNkpUMk0l",
   "motivos": [
    "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "portuguese",
@@ -75,9 +61,7 @@
   "codigo": "vV1p3RPGq623",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "history",
@@ -85,9 +69,7 @@
   "codigo": "bTjT203CU7YQ",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[5]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "mathematics",
@@ -95,9 +77,7 @@
   "codigo": "OCSbok8wLuW8",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "biology",
@@ -105,9 +85,7 @@
   "codigo": "g9WU9okuolhu",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[8]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "physics",
@@ -115,9 +93,7 @@
   "codigo": "TiRH32T4b4UR",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "philosophy",
@@ -125,9 +101,7 @@
   "codigo": "KUfWCjzq7JGG",
   "motivos": [
    "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "general-knowledge",
@@ -135,9 +109,7 @@
   "codigo": "CpoID8t1grAV",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "english",
@@ -145,9 +117,7 @@
   "codigo": "HUeO1fg0pxJr",
   "motivos": [
    "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "literature",
@@ -155,9 +125,7 @@
   "codigo": "IqVwUfF9CJio",
   "motivos": [
    "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "biology",
@@ -165,9 +133,7 @@
   "codigo": "QJB5R7JKVCb7",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "sociology",
@@ -175,9 +141,7 @@
   "codigo": "UayQAuc9ApwV",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "portuguese",
@@ -185,9 +149,7 @@
   "codigo": "ol35n18YnZKC",
   "motivos": [
    "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  },
  {
   "disciplina": "game",
@@ -195,8 +157,6 @@
   "codigo": "WOJS7jVHTOX8",
   "motivos": [
    "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-  ],
-  "estado": "distribuido_top36_pendente_correcao",
-  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+  ]
  }
 ]

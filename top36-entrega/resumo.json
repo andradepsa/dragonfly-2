@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T10:27:20-03:00",
+ "gerado_em": "2026-12-27 America/Sao_Paulo central",
  "assinatura": "andradepsageral2@gmail.com (central, TOP 36)",
  "ias_ativas": [
   "andradepsageral",
@@ -15,8 +15,8 @@
  "partes": {
   "andradepsageral": {
    "total": 3034,
-   "arquivo": "saida15168/parte-andradepsageral.json",
-   "sha256": "7ec25506fa414004c45ca953f6a728d87be06392e12e8dcce01a01d4f4b00274",
+   "arquivo": "/tmp/top36-saida/parte-andradepsageral.json",
+   "sha256": "422842f47a2d12ba63759b0bb4f8b97e51dde7cc6d4f9e64b5a7b5e25996b407",
    "recebimento": "recebimento-andradepsageral.json (pendente_confirmacao_da_ia)",
    "fila": "fila-andradepsageral.json",
    "tamanho_pedaco": 20,
@@ -194,8 +194,8 @@
   },
   "ccbuirapuru": {
    "total": 3034,
-   "arquivo": "saida15168/parte-ccbuirapuru.json",
-   "sha256": "b3a4b3e0e882a65f33e89fbf6a0e8c253f5d9501bc841a04a475165d24927bbb",
+   "arquivo": "/tmp/top36-saida/parte-ccbuirapuru.json",
+   "sha256": "b087ba42b15a8dc9a9048b6df94376664f70e4e11ca2d2b933480b4d1bf153c8",
    "recebimento": "recebimento-ccbuirapuru.json (pendente_confirmacao_da_ia)",
    "fila": "fila-ccbuirapuru.json",
    "tamanho_pedaco": 20,
@@ -373,8 +373,8 @@
   },
   "revistazen10": {
    "total": 3034,
-   "arquivo": "saida15168/parte-revistazen10.json",
-   "sha256": "7d15ab9c7ccfc9655b5690a9d237cf690851cf109aa7e06b92c307fa44cc85dd",
+   "arquivo": "/tmp/top36-saida/parte-revistazen10.json",
+   "sha256": "f40d116ccee7af7f781ea14cd555c945e9178e373ff4464b7b32f2e914e85244",
    "recebimento": "recebimento-revistazen10.json (pendente_confirmacao_da_ia)",
    "fila": "fila-revistazen10.json",
    "tamanho_pedaco": 20,
@@ -552,8 +552,8 @@
   },
   "10matematico10": {
    "total": 3033,
-   "arquivo": "saida15168/parte-10matematico10.json",
-   "sha256": "91aa7a75b31bc2b6955c3192ba2ddf6a4012d3eaef7a8f35947b87d004f3ad24",
+   "arquivo": "/tmp/top36-saida/parte-10matematico10.json",
+   "sha256": "7a296ce8056c6d65250af293883f77a057a3c91b9fd89fcad8e7655825d24567",
    "recebimento": "recebimento-10matematico10.json (pendente_confirmacao_da_ia)",
    "fila": "fila-10matematico10.json",
    "tamanho_pedaco": 20,
@@ -731,8 +731,8 @@
   },
   "a78247431": {
    "total": 3033,
-   "arquivo": "saida15168/parte-a78247431.json",
-   "sha256": "ccb6847f51d9d9ed7c8a8fb2c943461e414a0ddd59ce952c2fb5a5fdc932f3e4",
+   "arquivo": "/tmp/top36-saida/parte-a78247431.json",
+   "sha256": "b8a57d4acd740ab9e6a1a147a0bf59ab5ba93ea820765eeaf931b3d302a68ff6",
    "recebimento": "recebimento-a78247431.json (pendente_confirmacao_da_ia)",
    "fila": "fila-a78247431.json",
    "tamanho_pedaco": 20,

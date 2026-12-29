@@ -7,10 +7,10 @@
  "pedacos": [
   {
    "ordem": 1,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-001.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-001.json",
    "total": 20,
    "acumulado": 20,
-   "sha256": "a200c7d4a2ebbe11a2fad1923d72bb19018e986d877fc9c4f6200f30dec1cd1b",
+   "sha256": "995078a12664f030eb69e5061c008723c589b410a200a0c6932b5047a04a4bb1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -133,10 +133,10 @@
   },
   {
    "ordem": 2,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-002.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-002.json",
    "total": 20,
    "acumulado": 40,
-   "sha256": "9b57be228267a61333ea0b3c0872fada2df51ac2e0a92d46758240d545edd26d",
+   "sha256": "038806e304d97e9e2b3a5eb97020c106d869b571565cb4e3784a174bd1499477",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -258,10 +258,10 @@
   },
   {
    "ordem": 3,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-003.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-003.json",
    "total": 20,
    "acumulado": 60,
-   "sha256": "ecabb7558d52f15996aa646cf677d134d8dd66ebf781b74a39aced66d0dcf31c",
+   "sha256": "20c79e45da197b3441d1eb59fe031e28b75e4185dcfed085f06fdb2c246e39ad",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -384,10 +384,10 @@
   },
   {
    "ordem": 4,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-004.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-004.json",
    "total": 20,
    "acumulado": 80,
-   "sha256": "ca4874b151c72fbba6f084152cc9f0f2e506d3d16e64c6376175c24143612a96",
+   "sha256": "87aa9b0269c2c94655e4c27c80f04deff0694bc047405fbd5c0ed41f13174711",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -508,10 +508,10 @@
   },
   {
    "ordem": 5,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-005.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-005.json",
    "total": 20,
    "acumulado": 100,
-   "sha256": "33c1fd004226d14b3ea2b5229befd239dab9cf3cf5474b00a52adddd3a333a55",
+   "sha256": "c96df240401185ca876cf46281463e3b70e305005af4a7565e2755752d6ace53",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -634,10 +634,10 @@
   },
   {
    "ordem": 6,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-006.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-006.json",
    "total": 20,
    "acumulado": 120,
-   "sha256": "e8d6c773b8864b553aae31af277216ddbe4d84b040a435eb19c9255fec172edb",
+   "sha256": "2a3910b36b890abaa38b213a71815a7aec6ef2d3f2f24c23812bd003e4235a6e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -759,10 +759,10 @@
   },
   {
    "ordem": 7,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-007.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-007.json",
    "total": 20,
    "acumulado": 140,
-   "sha256": "ec22892ed50500fc8ab3b5daa233309d1edcbec5008d37ca1f8a9986160e3825",
+   "sha256": "e835031c76602edac0dd16ab0ea0ebe5c41cc83ec9fd6d6821e26ebc2939d917",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -884,10 +884,10 @@
   },
   {
    "ordem": 8,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-008.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-008.json",
    "total": 20,
    "acumulado": 160,
-   "sha256": "fc0af2aa598427c70e6a132a64de246f92212acc6c17b29d10680d975760966c",
+   "sha256": "2d5a04710fc2980657f74dfec461a03861a7676e420df2727f44e1f22d3cbe41",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1010,10 +1010,10 @@
   },
   {
    "ordem": 9,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-009.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-009.json",
    "total": 20,
    "acumulado": 180,
-   "sha256": "df127720189d3500f0309f5b4e33580757a5cccabfce7e6fe578217038d995c9",
+   "sha256": "3bb4ad3b0b6d596e9d2db0003df8adbd76e043267ecbac14b63291f74a473974",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1136,10 +1136,10 @@
   },
   {
    "ordem": 10,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-010.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-010.json",
    "total": 20,
    "acumulado": 200,
-   "sha256": "ea58346077228127abc4fc7196a691ced3baabe484f3c8df4c9120cbbfbee9da",
+   "sha256": "976e7ae0da6708af2a6fb6d4a92d6341ef6bd58b83bde0f5a5e3221690d404db",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -1261,10 +1261,10 @@
   },
   {
    "ordem": 11,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-011.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-011.json",
    "total": 20,
    "acumulado": 220,
-   "sha256": "5a7c58014d05606aef04562aa2f18ea17f2fdcc37705e6af329ee8f72423f161",
+   "sha256": "4db46872ef394bdfd0afb3a20fb2d52498825ab7d34d469e8810538dada58e2e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1387,10 +1387,10 @@
   },
   {
    "ordem": 12,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-012.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-012.json",
    "total": 20,
    "acumulado": 240,
-   "sha256": "f272ac0fff4eec8690cc206db779bf0eeeb1e4b4a1fd855051e0c238ff138925",
+   "sha256": "6850dd0631dcda3c2e30bec89c2511f2b8f502bba7dbf7621c860b2d95d58b83",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1511,10 +1511,10 @@
   },
   {
    "ordem": 13,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-013.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-013.json",
    "total": 20,
    "acumulado": 260,
-   "sha256": "91befcdb2f97d6e56362c69707d2a9b39810d5f8bc9fd9ad2800dbf93d7d629a",
+   "sha256": "6d07fddc0028bcc0d090dd8bea451ede6535e22cd9cd6e39e32e0e6fae337b2f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1637,10 +1637,10 @@
   },
   {
    "ordem": 14,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-014.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-014.json",
    "total": 20,
    "acumulado": 280,
-   "sha256": "d9b5d2f6b714d023d0f94a9f3cc28ea1817149d472d228832f9dd1d3306640f8",
+   "sha256": "c0038f61811c6c8c5a5a11df3f66a28ce39bbe0edd000732a39a46cfd8ec61f1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1762,10 +1762,10 @@
   },
   {
    "ordem": 15,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-015.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-015.json",
    "total": 20,
    "acumulado": 300,
-   "sha256": "d0cd62fb698e8b505756e0a4ad7a19aaaf201e0aec28ba9ddb7b22a23886e24b",
+   "sha256": "558b2d837d3b552428e5c96993f867e51ac4dfd3985b36738244e31d5fdaad71",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -1888,10 +1888,10 @@
   },
   {
    "ordem": 16,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-016.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-016.json",
    "total": 20,
    "acumulado": 320,
-   "sha256": "94307aa6e8cb746678560700f59ce3d46ed4d1d874d6ec27f6e068416742b189",
+   "sha256": "21980555da952655e79df4dc06e45bf3467732b829cf844963cfd9f853f43f69",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2013,10 +2013,10 @@
   },
   {
    "ordem": 17,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-017.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-017.json",
    "total": 20,
    "acumulado": 340,
-   "sha256": "a8d6079cf35376c54d61094f94d555b3a7639ebb61c3ed22beb6cb6e1bb5921a",
+   "sha256": "7378930bce7c8cd24f45cffba3732859dfcf63db74b661caec72375ac8517194",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2139,10 +2139,10 @@
   },
   {
    "ordem": 18,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-018.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-018.json",
    "total": 20,
    "acumulado": 360,
-   "sha256": "bcb48d06077fde88869faac4fd3b78e7dce60a86795aeca4df635244189e8a60",
+   "sha256": "54d514aa1e902d94f17821ea179c4cdc1babda989ffdddf40e1b4613ee42ac02",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -2264,10 +2264,10 @@
   },
   {
    "ordem": 19,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-019.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-019.json",
    "total": 20,
    "acumulado": 380,
-   "sha256": "ed3bdb8f171f97ffc06f5e89effdeacc1115e24ea1ea1c67fc37af534c629f1a",
+   "sha256": "a4450fd88bb801e9bdd121b05a4e3bfd5f6ada46914a09bc8b42ccabda38c8c2",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2390,10 +2390,10 @@
   },
   {
    "ordem": 20,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-020.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-020.json",
    "total": 20,
    "acumulado": 400,
-   "sha256": "ef06262b9e423dcc24509606cbc0f28344fafa5645d97a422196f2dac824649c",
+   "sha256": "24d92a021e5160061b08af0a3050450e7c541108ee6d0059ca6c0aca41ea1930",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2514,10 +2514,10 @@
   },
   {
    "ordem": 21,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-021.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-021.json",
    "total": 20,
    "acumulado": 420,
-   "sha256": "fd02f1dde306320957a039ef4794e842086d5d525d2879f24c4bfa0de79c0ef2",
+   "sha256": "f2944d4f794928464d3b935c29e96692b48bc1901a44a29cfbf49747e24d154e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2640,10 +2640,10 @@
   },
   {
    "ordem": 22,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-022.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-022.json",
    "total": 20,
    "acumulado": 440,
-   "sha256": "bbbfbbeb9dc7f8b7c8fcd8f75851541d9be9bfa395a1369491d5bc41996cdc72",
+   "sha256": "a2dce63c29fb0bb14b718be38ce8e2c10a2c3771d25315ab5ed0620177673dbe",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -2765,10 +2765,10 @@
   },
   {
    "ordem": 23,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-023.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-023.json",
    "total": 20,
    "acumulado": 460,
-   "sha256": "66fa256afff0148aec987e3ace95be24abf28dbf4bc14c2ce41473c88087158c",
+   "sha256": "404f26d84c9dd9f30d7dd578f581f75c5dadeb497dae9237084d843f1f71bad1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2891,10 +2891,10 @@
   },
   {
    "ordem": 24,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-024.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-024.json",
    "total": 20,
    "acumulado": 480,
-   "sha256": "c32bb36b9a03de2354543e12ef6f5ed483d345c507110a20da8e9cc27c48b671",
+   "sha256": "b33b98161f632a06b6c38c1e2d0b9cc698962d388ebcc43dfe1bc503a4b56b32",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3016,10 +3016,10 @@
   },
   {
    "ordem": 25,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-025.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-025.json",
    "total": 20,
    "acumulado": 500,
-   "sha256": "634c9c3f86351cb9d9501c7a3682ed7a2a8f81cf62ab0ac88f43d8914e0036a7",
+   "sha256": "ebd6b2b16633fb0b7b600aff673ff05543d683a27423a31cdf1931918071781c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3142,10 +3142,10 @@
   },
   {
    "ordem": 26,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-026.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-026.json",
    "total": 20,
    "acumulado": 520,
-   "sha256": "6bf6d47fa4141c960953c861f020027a8b6aacd5e49885ddb0e0f11500f97229",
+   "sha256": "3433d8bba76a461c81cd192a07177fd77aaaff237ec73e81aa10c70a91113b45",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -3267,10 +3267,10 @@
   },
   {
    "ordem": 27,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-027.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-027.json",
    "total": 20,
    "acumulado": 540,
-   "sha256": "b83faa03729be0a515053d35fad0af6603dd52b87e60b455e3f106f51126c9e6",
+   "sha256": "39da77ab42dc68252c751f4d5b5378fb26421dedbe4824b83c17c666fb4987c7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3392,10 +3392,10 @@
   },
   {
    "ordem": 28,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-028.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-028.json",
    "total": 20,
    "acumulado": 560,
-   "sha256": "3b9e56b60bc15aaca0d045997d553970d84d92148f1cdc4512a3a31c1ddb0665",
+   "sha256": "fa4060bf7ec9c8d0b6058ed536bf125e7b1938781b0d44c067d7d061b835ea95",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3517,10 +3517,10 @@
   },
   {
    "ordem": 29,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-029.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-029.json",
    "total": 20,
    "acumulado": 580,
-   "sha256": "8cd1be43cf8a20599def9b92222d9a238fd9a497a82966ec5c57a27217efbe55",
+   "sha256": "fd2e45cfd46e7f4f4e6a80055cde93434628ef6daf269244d45aa09b60813d00",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3643,10 +3643,10 @@
   },
   {
    "ordem": 30,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-030.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-030.json",
    "total": 20,
    "acumulado": 600,
-   "sha256": "478c7880852ab9c32ea164076322c72be9d3be738eb3ac46be3f9fd60981e690",
+   "sha256": "ee317683cc83dceff83ec85b395e14737fddd29416c6e2191f22bd8cc7a364b8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -3768,10 +3768,10 @@
   },
   {
    "ordem": 31,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-031.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-031.json",
    "total": 20,
    "acumulado": 620,
-   "sha256": "14932ccc823a662a1aae67bdb9f4f08ac2acc3902c6d2fa764ee978c3f2bfe7d",
+   "sha256": "e5d95eac2a35a42f982f3c48c026dcd5bf9eefb485f6e271462f4ac15585b497",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3894,10 +3894,10 @@
   },
   {
    "ordem": 32,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-032.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-032.json",
    "total": 20,
    "acumulado": 640,
-   "sha256": "94eb9f20149881c07986245129a7fb3e8ee15a0c8abd208d1cd157ad83408691",
+   "sha256": "40fc31dba03ce61db0f9752b71755b8584a819cd4401181f9952c20df87aea1f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4019,10 +4019,10 @@
   },
   {
    "ordem": 33,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-033.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-033.json",
    "total": 20,
    "acumulado": 660,
-   "sha256": "f9f81c29456f8ac4a033c5b5ad6274f34d6556e7c54e742f7eeefaf4d12c61c6",
+   "sha256": "8140f008e703680a534ec8df4d8ff0b32e268c26c65a49748da4329049fec0f6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4145,10 +4145,10 @@
   },
   {
    "ordem": 34,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-034.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-034.json",
    "total": 20,
    "acumulado": 680,
-   "sha256": "4261311c803e5490afde0b7590d8b5dc7698ba15493ad7720922a839e3f26f30",
+   "sha256": "3f3aac13b7b8b2ee97c31b737f1b646a462a0bcd0248b885e37ca66fd015b193",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -4270,10 +4270,10 @@
   },
   {
    "ordem": 35,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-035.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-035.json",
    "total": 20,
    "acumulado": 700,
-   "sha256": "d2fe6968777facd64da3b75016904d9e1a1e9e8196b37758b80884e69123e2a5",
+   "sha256": "66f19b7ff35e0a5cbae56a113c10e0ba8554cfa39b4ceb331e714defaab9e051",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4396,10 +4396,10 @@
   },
   {
    "ordem": 36,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-036.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-036.json",
    "total": 20,
    "acumulado": 720,
-   "sha256": "704efdb577a8b0d23da25da918535c646a4d945560b8df700fa3d78916d9e534",
+   "sha256": "2ca7dbc633374aa0db551bb0db8740b7ba5bd044ae13dfc07ddd850aeb415653",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4520,10 +4520,10 @@
   },
   {
    "ordem": 37,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-037.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-037.json",
    "total": 20,
    "acumulado": 740,
-   "sha256": "702ecfc5c89fa63b4b565c68f5001214e5d006692fe6b8c7534c8bb146f1c682",
+   "sha256": "f1fb88536e466f75976edec7d17c5c13347d599988e4487e83a6b88da65080d5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4646,10 +4646,10 @@
   },
   {
    "ordem": 38,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-038.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-038.json",
    "total": 20,
    "acumulado": 760,
-   "sha256": "94d0382cb04d0699e5a4feff4821177ad791d6d79cbf8b8c03d6d4ecb2c48798",
+   "sha256": "7d5ba0f97004cd7431d3bd482c24cfca7880581fd9f85733735c82f70f124b50",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -4771,10 +4771,10 @@
   },
   {
    "ordem": 39,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-039.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-039.json",
    "total": 20,
    "acumulado": 780,
-   "sha256": "f4558fd83eec1eec24fd598b18b53bd2c3eb27becfac4afc838a5b06bfd9ea8e",
+   "sha256": "f2da826e7d84eb5b44c9da5ab15e03f054b804497d8fc2ede421d3232bc2c1b9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4897,10 +4897,10 @@
   },
   {
    "ordem": 40,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-040.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-040.json",
    "total": 20,
    "acumulado": 800,
-   "sha256": "566edeb6db4ee855ab20b68344a4b37c1f4d059c762e781c5fc5e317247ef7e5",
+   "sha256": "338df67c30679c807d1ca8e1d01700db4882ad19c3b8f18c0dc91aef7a30194c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5022,10 +5022,10 @@
   },
   {
    "ordem": 41,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-041.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-041.json",
    "total": 20,
    "acumulado": 820,
-   "sha256": "5d51a13db8996861450a314409154c7a2b447db018c774ec65ba38c4913b3b6b",
+   "sha256": "f64e2eb3f2d23d7b4682ecba3521498ca6842f1d60fdea423a6c48eb6cfbe393",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -5148,10 +5148,10 @@
   },
   {
    "ordem": 42,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-042.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-042.json",
    "total": 20,
    "acumulado": 840,
-   "sha256": "25dc0f63f05b81b181ca8fdd1d13b8403d73daab742fa87496946cc0ae68e65d",
+   "sha256": "f6230e0f1352eddffe777bd54751c678e4784afc72e46273a8a94c68899c9b68",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5273,10 +5273,10 @@
   },
   {
    "ordem": 43,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-043.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-043.json",
    "total": 20,
    "acumulado": 860,
-   "sha256": "42a712569bd7b54a800fca69a6ed02606d84b47346473f04f939beb2eedc971d",
+   "sha256": "7e09fb378f2f922e7329eb25672cb176bee67431e2a5c5e138bddf6bc680b2f5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5398,10 +5398,10 @@
   },
   {
    "ordem": 44,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-044.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-044.json",
    "total": 20,
    "acumulado": 880,
-   "sha256": "a2bdc1c8ab839ec7a5c631f3193bda91340c9413a5932f2c272bf739021da9ab",
+   "sha256": "0cddef03b277a3e0301f9ce7a5f2b871f03d471fc20c0cfc56a944846ba7a3a2",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5523,10 +5523,10 @@
   },
   {
    "ordem": 45,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-045.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-045.json",
    "total": 20,
    "acumulado": 900,
-   "sha256": "285b78ec32da36329163139d0e7f07f543bc31ff328c90c9481042ef341f62f9",
+   "sha256": "8e088a5aa786277b5e2cb446836ea326ba73c55881c02831f783be9e522f3539",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -5648,10 +5648,10 @@
   },
   {
    "ordem": 46,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-046.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-046.json",
    "total": 20,
    "acumulado": 920,
-   "sha256": "29b1dec923016832e1619fef215f71704b687733131ad898bb5ca0cee9b3fae3",
+   "sha256": "849f0a55ce746fd3a7c15e7a29b7b85ee39d81164497b49c7c94f45b195d108b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5773,10 +5773,10 @@
   },
   {
    "ordem": 47,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-047.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-047.json",
    "total": 20,
    "acumulado": 940,
-   "sha256": "7ef97db2237fd4e5a77afd376e2b554e343c2de98fb0fec89b15cdbf4d7eec93",
+   "sha256": "7397cfadf5b636106203961bca158eea17d894350f1c0b9fc490ac8ec8e9f1ae",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5899,10 +5899,10 @@
   },
   {
    "ordem": 48,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-048.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-048.json",
    "total": 20,
    "acumulado": 960,
-   "sha256": "6f861b1bfb263f8252bd368656e9a3237e279befb6a099fabb155d307b653dde",
+   "sha256": "a35a722a3917186fd0ff20d0a53ebb637ec1ec5a37bc2ed256ccb1badeecf913",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6024,10 +6024,10 @@
   },
   {
    "ordem": 49,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-049.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-049.json",
    "total": 20,
    "acumulado": 980,
-   "sha256": "d49784ab1008b9c657af0a6532e57ec847b9b88dc35f8af6096d0cc884a5019c",
+   "sha256": "0825ad61c90671a33c5a3347eb62f8cf39cef515612d651633c10ddeb92f626c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -6150,10 +6150,10 @@
   },
   {
    "ordem": 50,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-050.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-050.json",
    "total": 20,
    "acumulado": 1000,
-   "sha256": "d35459e7dfea1032cabc6a47f3d89027701aed885a01d85c7fd36784b95c510a",
+   "sha256": "be9ffa43101622deea0c69a3d795efbec0f92cacb7374aec9f7b43de48a03bfa",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6275,10 +6275,10 @@
   },
   {
    "ordem": 51,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-051.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-051.json",
    "total": 20,
    "acumulado": 1020,
-   "sha256": "0fbfe63a078d569430a57943c52fb82ada03a0476256d7da967b85a7a6526ca6",
+   "sha256": "894cb950037fd3c19e4d1dd00387455572a12594bf8c45212d83e79e5a87ab9c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6400,10 +6400,10 @@
   },
   {
    "ordem": 52,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-052.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-052.json",
    "total": 20,
    "acumulado": 1040,
-   "sha256": "ca7d88098ac0004d6c1072f9c2c2b91f0e4df7c36d8ec48fec35566d16cedaee",
+   "sha256": "bf86d08d7e99855e8264810d652736d2924f03ab237157789601f16b2ee2b279",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6525,10 +6525,10 @@
   },
   {
    "ordem": 53,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-053.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-053.json",
    "total": 20,
    "acumulado": 1060,
-   "sha256": "862476cfa7c6d4b305bf3fffed217871dc03354a46ba0b26a2b7e552523054aa",
+   "sha256": "1b6aaa2c968af4e944f9208394892b73192dc9d2de7d5bcd894fa14167894599",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6651,10 +6651,10 @@
   },
   {
    "ordem": 54,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-054.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-054.json",
    "total": 20,
    "acumulado": 1080,
-   "sha256": "7338462ae161bd5acb898afa0eee854592679bfe9501f09e439b634939f3d367",
+   "sha256": "84ba2fd6ae245722d960d9f79ac4267eed6cfffdd4e68ee5e6c2a8fd8711481a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -6776,10 +6776,10 @@
   },
   {
    "ordem": 55,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-055.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-055.json",
    "total": 20,
    "acumulado": 1100,
-   "sha256": "fb4563222ccd970e2386a683b5ff171d5daa36351adb305b93b90dc54a182dc6",
+   "sha256": "e748cb629b7b8940c347c9de837f4f407067ee8778e7b3ea569e4f28fc4cd200",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6902,10 +6902,10 @@
   },
   {
    "ordem": 56,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-056.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-056.json",
    "total": 20,
    "acumulado": 1120,
-   "sha256": "faac732b01fd41a99a3e8964c28db3a8b522a1de9cbbbae3f4b39d41a94f442c",
+   "sha256": "18f7a9338e9f3e75c3b18c859edcf6afbaa146fdf8daf27b5bbb121a161bd0e6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7027,10 +7027,10 @@
   },
   {
    "ordem": 57,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-057.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-057.json",
    "total": 20,
    "acumulado": 1140,
-   "sha256": "b7f36f8a67db030efcc8e5d9255a21b1d7e103dc42c84ef0bad2c7a4ee993991",
+   "sha256": "f0977a158307b2c791445f54e5178d18f7f2121a050af77e0f2a77e01ea0702d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -7153,10 +7153,10 @@
   },
   {
    "ordem": 58,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-058.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-058.json",
    "total": 20,
    "acumulado": 1160,
-   "sha256": "92644dc8ccd656caefd3ceddabb7d6ed984bce71946cfa86e364bf80065a72b6",
+   "sha256": "c4c11ca81c0299d99b871cb430ff0becc6c2af0bc6447467eaf039fdf620734a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7277,10 +7277,10 @@
   },
   {
    "ordem": 59,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-059.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-059.json",
    "total": 20,
    "acumulado": 1180,
-   "sha256": "19816d5770ed2ab6ba27ba464c7816c10f7a6dc14efc076ea8934296c2ae59dd",
+   "sha256": "5ad54b226d00bbdf187736bb29679f83c8bacaa84c8528311cbae2e66d454143",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7403,10 +7403,10 @@
   },
   {
    "ordem": 60,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-060.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-060.json",
    "total": 20,
    "acumulado": 1200,
-   "sha256": "14e7ccfcb5faf12cb4c7fcc411ac9873ffe88bed8ac748ac730ed7f8e28d36bd",
+   "sha256": "f497f8bbfd9eff9c6cbe36936af9fcefdee2df249479b7242337b3b981f3f7cc",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7528,10 +7528,10 @@
   },
   {
    "ordem": 61,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-061.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-061.json",
    "total": 20,
    "acumulado": 1220,
-   "sha256": "1545298c478ab57037a6a25cd5ff59ea63ebca3db1881e5776398e3372133cd3",
+   "sha256": "d8ffbb972d348dcb2cef0ef4eb686bf6bb3afc2c6712512f79fdb6742f0da3d3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -7654,10 +7654,10 @@
   },
   {
    "ordem": 62,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-062.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-062.json",
    "total": 20,
    "acumulado": 1240,
-   "sha256": "102b44776d8005144e4a96f7294caa9b856af5d5771b22422e3a2e123e72c6b3",
+   "sha256": "ed27e7b2bc02003a3d5b83b9a3c5af0580e86fa3bce4cfba9b7d17607bce37d8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7779,10 +7779,10 @@
   },
   {
    "ordem": 63,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-063.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-063.json",
    "total": 20,
    "acumulado": 1260,
-   "sha256": "3d25624fbe5357729b91be597491fba67e6a00cd5f2c0abd0ad07bf97ae979b2",
+   "sha256": "09f213ffbfbf73eb8443d95a860fc2d41b6bd92d34d0ca810e44628955240b08",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7905,10 +7905,10 @@
   },
   {
    "ordem": 64,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-064.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-064.json",
    "total": 20,
    "acumulado": 1280,
-   "sha256": "7ac83749ea58f2e3aa91651e6a5a9b957724dc800c2cb4622cb8e11c2f6cfc5f",
+   "sha256": "514123fd24409988a3ec775b27ad4576bc0f1f5364b24c090189586d22e6e725",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8030,10 +8030,10 @@
   },
   {
    "ordem": 65,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-065.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-065.json",
    "total": 20,
    "acumulado": 1300,
-   "sha256": "4970cd80627fc228b890407f3583b1686e62fbd507bba225b6f1a7b93f272059",
+   "sha256": "c1f268d361102941b3700ce52a6cb0ddef6d493b974d563def7ec25fbe23863f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -8156,10 +8156,10 @@
   },
   {
    "ordem": 66,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-066.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-066.json",
    "total": 20,
    "acumulado": 1320,
-   "sha256": "f5218bc02f6628040cdde9f8a6e7cf5a9cb2562759e94e97a61a3959d6fb3b6a",
+   "sha256": "ec219f68c8a97d008d946607061913742e84c3d52ecbeb0b4279fe517f504257",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8280,10 +8280,10 @@
   },
   {
    "ordem": 67,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-067.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-067.json",
    "total": 20,
    "acumulado": 1340,
-   "sha256": "176c39655c6d970df0d1cce2655174dc0eacbb64a5f4c22cc60b1eb1462e48eb",
+   "sha256": "282536a245abb73ad394d60f2cbe1226cef9a55370650d5efe458162b0e21433",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -8406,10 +8406,10 @@
   },
   {
    "ordem": 68,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-068.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-068.json",
    "total": 20,
    "acumulado": 1360,
-   "sha256": "60cf4de0face95183ec2047b8423846d6d3650424e5beef57d5d354b4ecb5207",
+   "sha256": "e0ca6a8cff0c78d925a35fcfd94b92047e28f138506875c92b246c4560ac9e31",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 4,
@@ -8531,10 +8531,10 @@
   },
   {
    "ordem": 69,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-069.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-069.json",
    "total": 20,
    "acumulado": 1380,
-   "sha256": "b662cdba712cf99d2e0dc19df8a1791857563723ba9619bd300991049b9e39b2",
+   "sha256": "1b3cb35661bb3abb32981c1ca7630e1a91663cbef5b5fd97f065c92fe3e2708b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -8657,10 +8657,10 @@
   },
   {
    "ordem": 70,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-070.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-070.json",
    "total": 20,
    "acumulado": 1400,
-   "sha256": "dfeae246d73075fb285f02794414b23b59d4347525e2da262b3c6a477493aba5",
+   "sha256": "d6f9fd5ef50ad1593615d92e84da1bbb2392a596bd885895915d3a906ddc7969",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8782,10 +8782,10 @@
   },
   {
    "ordem": 71,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-071.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-071.json",
    "total": 20,
    "acumulado": 1420,
-   "sha256": "ae35d6f30deae1f18611c99af65c83b93adf2110ac27caf1b7850f1b4c3e1e08",
+   "sha256": "b26ff0c381619bd023f656c5d4bc56820b84608399a0152de7ae83b9d52958d7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8908,10 +8908,10 @@
   },
   {
    "ordem": 72,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-072.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-072.json",
    "total": 20,
    "acumulado": 1440,
-   "sha256": "f1e49cff26ffec4cbb3a3ac2b6df15dd447afca98186a5fe4354aefe05a7992a",
+   "sha256": "a4119d1cf7169bc3396f9e927c7a792ead8a10495374df2406f211b065058762",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9033,10 +9033,10 @@
   },
   {
    "ordem": 73,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-073.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-073.json",
    "total": 20,
    "acumulado": 1460,
-   "sha256": "98b719efd87faa82962e78d07fc4d2db1bd4d97bcffde400150dff4732df1dee",
+   "sha256": "99c195d1ff6d5ab1d2ad992c7378397622799a536eb8ee7f7098336367731086",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -9159,10 +9159,10 @@
   },
   {
    "ordem": 74,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-074.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-074.json",
    "total": 20,
    "acumulado": 1480,
-   "sha256": "6adcfce41f9473ffb3cfc3325b030eb82b5fdba44bc198b551e764cb9ef8480e",
+   "sha256": "6973501da842160a59cc2e881dd015d57deafb3dd772e156041581301456ba1a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9283,10 +9283,10 @@
   },
   {
    "ordem": 75,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-075.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-075.json",
    "total": 20,
    "acumulado": 1500,
-   "sha256": "c0d8378c4cdd874fb28482075de77afefbf55e868190e0a43a04f8630084f4c5",
+   "sha256": "4cb6aba8c5d2506d3d156cd71b9bd686c73b449432213a9b8e8fb9b2522806a1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9409,10 +9409,10 @@
   },
   {
    "ordem": 76,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-076.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-076.json",
    "total": 20,
    "acumulado": 1520,
-   "sha256": "02387654d4a33edc996956865ea4a04e3bdbb953d35da5cee78e91c97db6d5a1",
+   "sha256": "aedd8d68f9b729b2324821364cabf5656b1ba669f660e18535f56c9fa6007868",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -9534,10 +9534,10 @@
   },
   {
    "ordem": 77,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-077.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-077.json",
    "total": 20,
    "acumulado": 1540,
-   "sha256": "edf334471f6c11dead942bb99909adef54965c178cc2e913ed1010a2dedad0d1",
+   "sha256": "1683a8700ece3d6bd356f81ead533a46a0dd208c6d131c849847a5971463a235",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9660,10 +9660,10 @@
   },
   {
    "ordem": 78,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-078.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-078.json",
    "total": 20,
    "acumulado": 1560,
-   "sha256": "f65d2c2939c4682dca4482bff32cc0792797b7752471c1235ed683dc0eda41f2",
+   "sha256": "b717de46adc746065fc288fe1075c7faeefb1d619342ff3d2a77f9c768f3a5cb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9785,10 +9785,10 @@
   },
   {
    "ordem": 79,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-079.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-079.json",
    "total": 20,
    "acumulado": 1580,
-   "sha256": "423fe2f0acf0d061c0f3c187930e8b84f13b9a8c62b7906e02e824cbaad4b785",
+   "sha256": "cf4fa7d05e8749eff59e60c0192d535c7fdd705a7d0153b9e84193bd76f526e3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9911,10 +9911,10 @@
   },
   {
    "ordem": 80,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-080.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-080.json",
    "total": 20,
    "acumulado": 1600,
-   "sha256": "1507e209a9fee13b6e0e9b20a8e7237909c39493af6ec1d42efdd58ff4f344c5",
+   "sha256": "6679c0f60422321b7ed94588a466a4c896b83eb50f37c4f2a10c05590fd98b90",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10036,10 +10036,10 @@
   },
   {
    "ordem": 81,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-081.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-081.json",
    "total": 20,
    "acumulado": 1620,
-   "sha256": "0b5282b3a967b5b50d9228977b53f351f5fc31c8a2dbc743fb384f7828e20450",
+   "sha256": "6119b1ac099f56e4331033ba5b295be6debb2a3d32815327378b8676010832c8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10162,10 +10162,10 @@
   },
   {
    "ordem": 82,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-082.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-082.json",
    "total": 20,
    "acumulado": 1640,
-   "sha256": "0c303f819b8c8a14aa0dfb7ebd7420396c084700d3557d6d9cd976afb16ea985",
+   "sha256": "bf64e0f7a82a2fb184ec905d69455f9e8fd521c034066a95106e240e563a0f7e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10286,10 +10286,10 @@
   },
   {
    "ordem": 83,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-083.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-083.json",
    "total": 20,
    "acumulado": 1660,
-   "sha256": "b2d21b3acc95bb69f5453c409cad0da0d8f6d861858eef4ea0b17cc97ac61d0b",
+   "sha256": "56c911dd9781d939852d0b26474a753d49d13e347bc7ceb3a6a5adfe83e3fc0a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10412,10 +10412,10 @@
   },
   {
    "ordem": 84,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-084.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-084.json",
    "total": 20,
    "acumulado": 1680,
-   "sha256": "31f83c062bc1eed965b5ea36697f906edbb1577f9b724e93b2e75aaf5b207d54",
+   "sha256": "36fe2ad48398d9599b846c4779f5d6889c2c039a533f9cc349617cf306f82b3e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10537,10 +10537,10 @@
   },
   {
    "ordem": 85,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-085.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-085.json",
    "total": 20,
    "acumulado": 1700,
-   "sha256": "e4042a8617e2ded732f50398e3e4e79944fce53009a21f7d26a6c7a972ab1078",
+   "sha256": "a2dd59d9d7dcf6c92d64c10adaf2cfb4a427254815e1b2582aa9c92e74f1268b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10662,10 +10662,10 @@
   },
   {
    "ordem": 86,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-086.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-086.json",
    "total": 20,
    "acumulado": 1720,
-   "sha256": "cb92707de179fdfa4cde5b4fcacbb507fba8789811838d6a383f40529578a419",
+   "sha256": "1e89da398a295f430cdbff76a1421c2ea3ac0bd902ffcfa5321cd5b241d0c28b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10787,10 +10787,10 @@
   },
   {
    "ordem": 87,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-087.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-087.json",
    "total": 20,
    "acumulado": 1740,
-   "sha256": "843c259d04b3325f67097ddad53661fd5d805161e7d68f42d4ff5d60d7db3d91",
+   "sha256": "54ffa7b771a10a1b5bb2acde4a012150366781934ba1ea2b24a98749b1f18634",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10913,10 +10913,10 @@
   },
   {
    "ordem": 88,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-088.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-088.json",
    "total": 20,
    "acumulado": 1760,
-   "sha256": "880ea6bdc03ead373a802833db2e9b74d16b300b4d7e157d4cf108e91c6440df",
+   "sha256": "b96c930cdef000b3913ff6c9232ca5a1f4437a5cfdd48d3d76068f6cdc568ec1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11038,10 +11038,10 @@
   },
   {
    "ordem": 89,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-089.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-089.json",
    "total": 20,
    "acumulado": 1780,
-   "sha256": "05e2b1164406d6200fc4ef8eedec27356a5a6af74d23adc23dce51f57b1b7563",
+   "sha256": "0a7a08c12755fe1c88b2db2bfaa264d336eafc4f0d4e9d01d6fe08294111fe16",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11163,10 +11163,10 @@
   },
   {
    "ordem": 90,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-090.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-090.json",
    "total": 20,
    "acumulado": 1800,
-   "sha256": "88b58420b6de52a4532f74d7b20afd74f665383a9380e53482282f45fcc92215",
+   "sha256": "d83d48b5d9d576c5669cb7f2cbf45827c5b676578e5b1a8f23cb08e9c5831699",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11288,10 +11288,10 @@
   },
   {
    "ordem": 91,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-091.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-091.json",
    "total": 20,
    "acumulado": 1820,
-   "sha256": "8960479f371813d5a530df89ab8374d1b466056da38c4d79cf14b0898517e67b",
+   "sha256": "5ba6c1737c8bcd2a3e066be5b3e6eead2c121a6465261fb6e24f8aea9e8d35d1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -11414,10 +11414,10 @@
   },
   {
    "ordem": 92,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-092.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-092.json",
    "total": 20,
    "acumulado": 1840,
-   "sha256": "850e0d56e4c907ac1b532896a50ef27a6ba5ba30cfe471c18d15e56463733bdf",
+   "sha256": "add5e5d5e783ada9a55f7a6ca228ae64b500cd197614680676afa9270ec8ef46",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11539,10 +11539,10 @@
   },
   {
    "ordem": 93,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-093.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-093.json",
    "total": 20,
    "acumulado": 1860,
-   "sha256": "c1b41be9bc5adc4488e5150dfd2b29b789b754ea07b55e7620f9e525dd6114c4",
+   "sha256": "476ddae222843e0723493022cdd6473bc027ebc8b23d36df8e2479631a7267bd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11665,10 +11665,10 @@
   },
   {
    "ordem": 94,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-094.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-094.json",
    "total": 20,
    "acumulado": 1880,
-   "sha256": "5afc5e7944fbd07467ba6740aee454c29167e3f3758651fe662714968c5c23d7",
+   "sha256": "11d70932479aebe635c82e925de5c64019a38563fb9d628b272910d70227b3b4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11790,10 +11790,10 @@
   },
   {
    "ordem": 95,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-095.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-095.json",
    "total": 20,
    "acumulado": 1900,
-   "sha256": "30733b130b0a774e26da5a71b469a41455335dd5d86b0f101a7db8a118ce97e4",
+   "sha256": "0e350939f9a8fce964e5452709479b1a73060caeec93a50d53c9b663853eb14f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -11916,10 +11916,10 @@
   },
   {
    "ordem": 96,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-096.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-096.json",
    "total": 20,
    "acumulado": 1920,
-   "sha256": "9710ab07d311ad0daa0fea1bbb35937e2409717f654568ebf1d8a7e8b1be0979",
+   "sha256": "f7de61c902d6b29805bd20f356c621728e5e78bc782d4d6f4c6ee5c99108530f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 4,
@@ -12041,10 +12041,10 @@
   },
   {
    "ordem": 97,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-097.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-097.json",
    "total": 20,
    "acumulado": 1940,
-   "sha256": "1ffc68f5172c1cfa61f6cfee5943e4b5218ef652a277744fe50150d4ce0b43c5",
+   "sha256": "08e61980ee10c0862f0b1fdde0ff4fcceea8245a046101650f829a8d18e78187",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -12166,10 +12166,10 @@
   },
   {
    "ordem": 98,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-098.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-098.json",
    "total": 20,
    "acumulado": 1960,
-   "sha256": "acf14e1abf06e633006ce71bbc9cdb86eb10e5ccb470856195dde4e2bab9a503",
+   "sha256": "72023c9900761f143b7eb59dcea0c8310baaea968889283f28a46886ecc76403",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12291,10 +12291,10 @@
   },
   {
    "ordem": 99,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-099.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-099.json",
    "total": 20,
    "acumulado": 1980,
-   "sha256": "7e0f41a39ab70ab55e860edc3d3d55bb5ffa180b00a84c0e98e0be920a9d2fb7",
+   "sha256": "21f19d0234a4803380f30903a3c61476981fa58b52531c6d9244c41c5aed4423",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12417,10 +12417,10 @@
   },
   {
    "ordem": 100,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-100.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-100.json",
    "total": 20,
    "acumulado": 2000,
-   "sha256": "de5f73349886f77de4599a434b5bba501ff003dfe56908368f6c62929ea23711",
+   "sha256": "c11c5a918ce1c75f92dc70ff3bcf766a64f119cee79586b8bc708bd95f7aaef5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -12542,10 +12542,10 @@
   },
   {
    "ordem": 101,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-101.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-101.json",
    "total": 20,
    "acumulado": 2020,
-   "sha256": "7a10a667c0b1e584129ca62f7d98b504c8a66949431f4e395cc3a594cc28cbaa",
+   "sha256": "7c168870ebc9999369abfab08c9cf238964a54fad6f1668485ee253bfb74eb69",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12668,10 +12668,10 @@
   },
   {
    "ordem": 102,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-102.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-102.json",
    "total": 20,
    "acumulado": 2040,
-   "sha256": "1a3df057ed2466b85fbf2df3ebd0bd002236d6206c74ed2d34a2d734f7499b46",
+   "sha256": "872f7f02cdf71229ba203138e4ca11975b6d9f5828ef0fb5218804e1cea8cabb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12793,10 +12793,10 @@
   },
   {
    "ordem": 103,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-103.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-103.json",
    "total": 20,
    "acumulado": 2060,
-   "sha256": "ef7926bbeaaba0de7f83d677e5cf2b285d4d558980c0b7e9df6a72766c228718",
+   "sha256": "27ebfe6e24588526f5e769cc349bcc76a15a68df9c38e1e8bdae24674a6680fd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -12919,10 +12919,10 @@
   },
   {
    "ordem": 104,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-104.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-104.json",
    "total": 20,
    "acumulado": 2080,
-   "sha256": "6a90582c33e52dbed94228d19427355e61245190ab72d54e391e993c983098db",
+   "sha256": "faa39f3ff936376052102ece4343e02be2f2c3fbf931e76c7e408722ee046ebd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13044,10 +13044,10 @@
   },
   {
    "ordem": 105,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-105.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-105.json",
    "total": 20,
    "acumulado": 2100,
-   "sha256": "cb1c3a521c6549fe1b5bbd4f3723b0c9e10e548d5e53719d74c03309446fc8a8",
+   "sha256": "473556513924da92be3a88f76bc4df1c5f0343918430dae6df533bf53784eb80",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13169,10 +13169,10 @@
   },
   {
    "ordem": 106,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-106.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-106.json",
    "total": 20,
    "acumulado": 2120,
-   "sha256": "c18efa7ddbb0009001d44358e403f56e098b6fa1d7fd69789bab7025f22957ad",
+   "sha256": "73a280fb72bbdc22190efff37e1d8eef47e41eeb45c372c1bb8c2c25d009b493",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13294,10 +13294,10 @@
   },
   {
    "ordem": 107,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-107.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-107.json",
    "total": 20,
    "acumulado": 2140,
-   "sha256": "186b6a98ded3c0e4465a892e3b625c1195cee29df519439b14fcdcee618947e0",
+   "sha256": "f2bda4af7d80cebb8ef1f0a25694cc3a9a3f889b843f712b045a549b65488149",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -13420,10 +13420,10 @@
   },
   {
    "ordem": 108,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-108.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-108.json",
    "total": 20,
    "acumulado": 2160,
-   "sha256": "2ea98cb4f46f9475b12ac7f16bf3810fc4599c54eecb4c4712541534c6616eae",
+   "sha256": "981de9f3ed39539ce59afea433fcb6d4e7408e119002c041695e04c287b02872",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13545,10 +13545,10 @@
   },
   {
    "ordem": 109,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-109.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-109.json",
    "total": 20,
    "acumulado": 2180,
-   "sha256": "a3ab92210e96dbd9b715ba014a9a95cf306f77bd9b89be1cad7fcf7f8f0bc0e6",
+   "sha256": "31354b1919d50ce1ce484dead096b932b52c4163582de7728788dad50cb2b957",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13671,10 +13671,10 @@
   },
   {
    "ordem": 110,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-110.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-110.json",
    "total": 20,
    "acumulado": 2200,
-   "sha256": "4e7599f7ae126e1ac33f649358554fed3123b14f0c369d45152a58236d6f040c",
+   "sha256": "94b6b723811a284c4a18dee4e8784bc641f9200ed8778bb69273b585111c9b31",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13796,10 +13796,10 @@
   },
   {
    "ordem": 111,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-111.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-111.json",
    "total": 20,
    "acumulado": 2220,
-   "sha256": "9c58d7f6fdce7c1a07c763bc6aefc9f2b56c1a4cf53fb7b03ca2dc69f74b673f",
+   "sha256": "65754fd6d58b0e4dec84b46c169025797d397ee979e76a7dc75e4ead941ece0a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -13922,10 +13922,10 @@
   },
   {
    "ordem": 112,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-112.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-112.json",
    "total": 20,
    "acumulado": 2240,
-   "sha256": "fe87143b13ea1e6f4fbbf1fc26b5c7fc7334ca00a4c1ee69411e0285dbd22be1",
+   "sha256": "9cf1881067f2f7fa730814a79c089d9343a1bd0f6781bc5247abff3047fdd887",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14047,10 +14047,10 @@
   },
   {
    "ordem": 113,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-113.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-113.json",
    "total": 20,
    "acumulado": 2260,
-   "sha256": "7a46f8590f6256716fd2e603f971b6d63ef337d441eeef971bf089932d94ae37",
+   "sha256": "3cfb8af37e7e35bc0e0a2d6283d56d035d5e72ea6ff2351f6d2b3c6ef4f69ad9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14172,10 +14172,10 @@
   },
   {
    "ordem": 114,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-114.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-114.json",
    "total": 20,
    "acumulado": 2280,
-   "sha256": "b6aaf774166abd920eb0742b7e9cefdc57d174dc2f6fe723727a7bd34cd77443",
+   "sha256": "d261123abdb655c606a2b46ac0615895bb6d8465868bfd64ae3c1bbb39239fa8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14297,10 +14297,10 @@
   },
   {
    "ordem": 115,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-115.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-115.json",
    "total": 20,
    "acumulado": 2300,
-   "sha256": "1e4aad0b656d8aa4ac0e9c0ef488bf7c822282c9575d06e16061c134794e0108",
+   "sha256": "b275a4dc141081365daf0e5e6419ae82b6cadef9f4cad9a078e342e47476a6bb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14423,10 +14423,10 @@
   },
   {
    "ordem": 116,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-116.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-116.json",
    "total": 20,
    "acumulado": 2320,
-   "sha256": "b9381249786bc18df2ef5ff46785641f0a2d951a1c866e36d675d6fa5fc62fdd",
+   "sha256": "e92a891e44f9f9588824879b6f8f04448903a945c27fe4ed4274a4cca014d34f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -14548,10 +14548,10 @@
   },
   {
    "ordem": 117,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-117.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-117.json",
    "total": 20,
    "acumulado": 2340,
-   "sha256": "66a1783f271c4d682e82af2365e384096f7af1548d6621f72cb250d8d69acdb8",
+   "sha256": "a9e940f956d8b08016b9a231f04e018409b53be0e5e420333337e9f12861977e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14674,10 +14674,10 @@
   },
   {
    "ordem": 118,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-118.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-118.json",
    "total": 20,
    "acumulado": 2360,
-   "sha256": "1be3d754f4c0fa700ea1f7d8462b74530ba75884c17375c3f5a4c3596dbcfc62",
+   "sha256": "2ad42fd44954521cc66e5f8bee332eba109c97e173eace617eb9fd0a4e48fb35",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -14799,10 +14799,10 @@
   },
   {
    "ordem": 119,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-119.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-119.json",
    "total": 20,
    "acumulado": 2380,
-   "sha256": "6ad8a0f42cdf4c1f571abd80b1bd3e4f7e1399c3b394750b17fcf5ac2b7a5c50",
+   "sha256": "1cc85ab138876024285582896c47e9b5a91f1d4f7c089d3c5fcd4fd102085ccc",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14925,10 +14925,10 @@
   },
   {
    "ordem": 120,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-120.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-120.json",
    "total": 20,
    "acumulado": 2400,
-   "sha256": "1da1dedb29d5fe5cc7cdb67bcbde1469d814c14b76443f58d14c291bf49ff496",
+   "sha256": "a337495540d43225b594b190617b40ddaad4dd24627a54233814e2e714de7e10",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15050,10 +15050,10 @@
   },
   {
    "ordem": 121,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-121.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-121.json",
    "total": 20,
    "acumulado": 2420,
-   "sha256": "bce1b0a6377ae86476e125bfc3b31d0b409cb5dd7705702cba9a2e83817f05ec",
+   "sha256": "9ee54b0718a1b05ef343b12c306f9bc74c61b81207d098555343a80284ccac59",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15175,10 +15175,10 @@
   },
   {
    "ordem": 122,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-122.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-122.json",
    "total": 20,
    "acumulado": 2440,
-   "sha256": "974186e2eef7afef6f6b013ed3c7e0f47a5b179f3681e86ef0b64050cebfb49e",
+   "sha256": "81b7a79c0bbb8980d17dfbb6fdc435008556546e6c5a99746f2eaf144e15395a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15300,10 +15300,10 @@
   },
   {
    "ordem": 123,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-123.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-123.json",
    "total": 20,
    "acumulado": 2460,
-   "sha256": "480274092e0f6fe3e9a86ef0bd2cc4f3f123d19e7c1763c23a6b5f7ed7622816",
+   "sha256": "1d64bdc3659afc2e0eacdb9a2711a592eb1e4b84ccd205aef440f233d0fff9ed",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -15426,10 +15426,10 @@
   },
   {
    "ordem": 124,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-124.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-124.json",
    "total": 20,
    "acumulado": 2480,
-   "sha256": "9709217ece53f02d7e28a04a8ff0055ac055adf21b52918d273f212c9797bee4",
+   "sha256": "45059f57b7cb1ceb726a0a52529e7317755db3f993cb4b192e35d9f87837e45e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15551,10 +15551,10 @@
   },
   {
    "ordem": 125,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-125.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-125.json",
    "total": 20,
    "acumulado": 2500,
-   "sha256": "3473250ea2107ad03751e828b46ce691de38eda035900b3093f302358c7f863a",
+   "sha256": "d5cebbe1f8b053c372cf73a38d39891be6ea818c5bd44445a5d69d456425f16e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15677,10 +15677,10 @@
   },
   {
    "ordem": 126,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-126.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-126.json",
    "total": 20,
    "acumulado": 2520,
-   "sha256": "eb0135cf88899092b26a03ba3710394488c3919cae3ef8558004167ea7218005",
+   "sha256": "1964cc69ff1e613d0c4a7e1f7b14a8572c070583790230d0d5195e59848c7e90",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -15802,10 +15802,10 @@
   },
   {
    "ordem": 127,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-127.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-127.json",
    "total": 20,
    "acumulado": 2540,
-   "sha256": "cd3dc4858992c7e6282da163dfdcac0b5c045034ba7ab4ca00c0019eacf32189",
+   "sha256": "b9a45d04af4a3b6e4a5bf7e04668fd51575804c1b2b159941af19eca336750b9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15928,10 +15928,10 @@
   },
   {
    "ordem": 128,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-128.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-128.json",
    "total": 20,
    "acumulado": 2560,
-   "sha256": "54daef5a9e9299d25aaefb1fd49e5fc511b82d80767b8b625bacbc78fa48ce6b",
+   "sha256": "ba386787377331e323d058f65983542eecac5c6ec7836e92b17574010cf1a0b6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16052,10 +16052,10 @@
   },
   {
    "ordem": 129,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-129.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-129.json",
    "total": 20,
    "acumulado": 2580,
-   "sha256": "9c7cf9e2587a00fe3f873f637d566db30059da189f726cad095651bcb7d0eb25",
+   "sha256": "4ad90a2b814e83d98d24084a1fd36fd341a59777b1f2c3cd3fd9cd62ded40f02",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16178,10 +16178,10 @@
   },
   {
    "ordem": 130,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-130.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-130.json",
    "total": 20,
    "acumulado": 2600,
-   "sha256": "2aef071e50193ba077209c7ecad3143f2fbbf90ffa278c34b061a196dc726625",
+   "sha256": "33a9139102bbceb27d92a3449892038c131af19067311eba20e7b129adfd7d8e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16303,10 +16303,10 @@
   },
   {
    "ordem": 131,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-131.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-131.json",
    "total": 20,
    "acumulado": 2620,
-   "sha256": "2209e8a771f6e48538d0c00a2971cce8558f1cbfd68f24f4e1e765bebd5ceecf",
+   "sha256": "39041194bf7728398cb27141ba00abe92af49ec41573ef5e1a54730f8f96ca1b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -16429,10 +16429,10 @@
   },
   {
    "ordem": 132,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-132.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-132.json",
    "total": 20,
    "acumulado": 2640,
-   "sha256": "890ec3057dede81612a4fa0d069e8b8fda5748e0c7c023037eefa366f85ebcc6",
+   "sha256": "df1aff81076a5a7a5d0734626f57ece666be853ed7e5f6d62e047f0dbb8fb127",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16554,10 +16554,10 @@
   },
   {
    "ordem": 133,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-133.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-133.json",
    "total": 20,
    "acumulado": 2660,
-   "sha256": "ac2d8d16315da13dbe856cc08aa029b460c0eb52c4df1cdd8b1c5e6828f65746",
+   "sha256": "56ab577347be302e97893534f16e23c72e6d1de6f17661f719dcf39a6b911f5a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16680,10 +16680,10 @@
   },
   {
    "ordem": 134,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-134.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-134.json",
    "total": 20,
    "acumulado": 2680,
-   "sha256": "9c7608052f6473c4a02b0716ee1274ad3e776b61b1348b3636494286e6106928",
+   "sha256": "772f8bb573b29291dbf09b52ade14fa050596fcd607027b672595db6cf085d59",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -16805,10 +16805,10 @@
   },
   {
    "ordem": 135,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-135.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-135.json",
    "total": 20,
    "acumulado": 2700,
-   "sha256": "2a0504a5e30209a02a9dd8fe98b80d97e277dbb8aa36dacc7785a0f0de0d3fd8",
+   "sha256": "4400bbbfa7cea0d1fcd3f3cac96b54911af60ca4565d620c7dfc16a91f816ba3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16931,10 +16931,10 @@
   },
   {
    "ordem": 136,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-136.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-136.json",
    "total": 20,
    "acumulado": 2720,
-   "sha256": "f3fa0806fc242a439e2924e3d2a49ecac7283d0346b4a1c9efd07aca103d4920",
+   "sha256": "511de42768e10526861316c8b600f96b96c03e501dca9e5dd46372e81efca910",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17055,10 +17055,10 @@
   },
   {
    "ordem": 137,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-137.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-137.json",
    "total": 20,
    "acumulado": 2740,
-   "sha256": "40f785e926961f31894972b15905ede6df706e65ec5e1b21657419d570d2ed51",
+   "sha256": "6403c9cb6339f314cb2d1a6aba6fcb54781855f1736039b1e8734978b0681785",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17181,10 +17181,10 @@
   },
   {
    "ordem": 138,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-138.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-138.json",
    "total": 20,
    "acumulado": 2760,
-   "sha256": "d49d54e1cbf8e0d0bd6c0363bbfee38e6b7d13e13b915b40b6fef600eb8ed0c7",
+   "sha256": "781882d6ee4c99eb17ff3b24ecadbc8e939e25512866a6c8719af6c655027568",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17306,10 +17306,10 @@
   },
   {
    "ordem": 139,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-139.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-139.json",
    "total": 20,
    "acumulado": 2780,
-   "sha256": "63c73b01774ab7275807c4e9f534491478f29ff9609f492c3eba26bdf02c0e30",
+   "sha256": "055324e74712c03573c1f760443846f027bd21ab309861ec81778b967cd9847d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -17432,10 +17432,10 @@
   },
   {
    "ordem": 140,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-140.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-140.json",
    "total": 20,
    "acumulado": 2800,
-   "sha256": "7a5443219e52d45d6e224b1f795c2ed561f205deee6aa03908a8d0601890fac9",
+   "sha256": "ad73f3f61048c50517b896ba2070096ca53cccf5f9d8a9451df2a9223d3cdf00",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17557,10 +17557,10 @@
   },
   {
    "ordem": 141,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-141.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-141.json",
    "total": 20,
    "acumulado": 2820,
-   "sha256": "b8ec0d8ec5487f5d7cf0c45d93390c0d90e00a314144e45ca295ade2aed76980",
+   "sha256": "08c47d51f834b59e007a54f8826f3c23635ac2169ebba9eaa8a702ee0bd2169b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17683,10 +17683,10 @@
   },
   {
    "ordem": 142,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-142.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-142.json",
    "total": 20,
    "acumulado": 2840,
-   "sha256": "49167600feb16168e40cf8aaa8f066638a53f1fa64bad398d50157996373bcf9",
+   "sha256": "35848e9375af189d9007e6e3540a51857795fcbcfc5d73016cbcbd10668e048b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17808,10 +17808,10 @@
   },
   {
    "ordem": 143,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-143.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-143.json",
    "total": 20,
    "acumulado": 2860,
-   "sha256": "5373aedee3c28c95d4d5011cb7f28c6a6671c2c962b14ec29ee43416de5e9f9f",
+   "sha256": "e7d661e67f9a5429bd574d295359bd78797133bd8c6caef4b026c4604de81841",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -17933,10 +17933,10 @@
   },
   {
    "ordem": 144,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-144.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-144.json",
    "total": 20,
    "acumulado": 2880,
-   "sha256": "3a0ecfcbb1380668c76ce32dcd31cf01fbc7a0468c56133720b2a33932d1ec93",
+   "sha256": "a9759bafc91fcd471b053d1649266b56c96f66f1cb3493895aac37abb39b0346",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18058,10 +18058,10 @@
   },
   {
    "ordem": 145,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-145.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-145.json",
    "total": 20,
    "acumulado": 2900,
-   "sha256": "fad936bde61a4258de88e839dc07addd94ef4f79387fedc491b2723c62a8ac73",
+   "sha256": "7676d314fd741087aaf892d540cfb6b29c330b41d2a73be40bd17628acbcc9e6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -18184,10 +18184,10 @@
   },
   {
    "ordem": 146,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-146.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-146.json",
    "total": 20,
    "acumulado": 2920,
-   "sha256": "4e3a02a502ebb14dc6d1318740a64d9cd6226557c7591072c6ece3f87e5f6858",
+   "sha256": "214dc1d59e8b711cf886aa223702f23342a6336a63082497008049e228cabf50",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18309,10 +18309,10 @@
   },
   {
    "ordem": 147,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-147.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-147.json",
    "total": 20,
    "acumulado": 2940,
-   "sha256": "a726436d51c2c722cbeb6b5562434abcf2ffd60ce5bc6e0144aa1237338f7eac",
+   "sha256": "4ff08cac7a475f4e553d53057eca9879b62305bff14539067739b6ed9915ca8a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18435,10 +18435,10 @@
   },
   {
    "ordem": 148,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-148.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-148.json",
    "total": 20,
    "acumulado": 2960,
-   "sha256": "426fa9c3b72b7d559a95129ec92be457cb4c6ff761b29f3ca1c475af77668523",
+   "sha256": "219022e8641a454389c0c57f99d89854e1f7d0386e4b7713a4755ec4d409f262",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18560,10 +18560,10 @@
   },
   {
    "ordem": 149,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-149.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-149.json",
    "total": 20,
    "acumulado": 2980,
-   "sha256": "708aff3891412960f90454cec53d1f699643c1621165d74e7b944ad613e54b1d",
+   "sha256": "78ebb4215aea133f705fde41fbbfad27c81d2b398f5b4c4647b91132204d91f8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18686,10 +18686,10 @@
   },
   {
    "ordem": 150,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-150.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-150.json",
    "total": 20,
    "acumulado": 3000,
-   "sha256": "b0731cf44d69300621a14a7edd3e59566c6b88563cbd3da84b21e43289240c3a",
+   "sha256": "26cadd6fbee7abc331f78991e46ceaee14aa0f795997b7a5f574b0306aba5957",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -18811,10 +18811,10 @@
   },
   {
    "ordem": 151,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-151.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-151.json",
    "total": 20,
    "acumulado": 3020,
-   "sha256": "8ff4ad040d35a99d34cf7e81c75ccdf1eb1940a8b89338b9490d395afb0aea4a",
+   "sha256": "da10d6e183f7379ebdb8cb0d5ca88090880d109c9810653c5aca0baedf8a2b76",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18937,10 +18937,10 @@
   },
   {
    "ordem": 152,
-   "arquivo": "saida15168/pedacos/a78247431/pedaco-152.json",
+   "arquivo": "/tmp/top36-saida/pedacos/a78247431/pedaco-152.json",
    "total": 13,
    "acumulado": 3033,
-   "sha256": "ebf9f86b06d15c9ea0cdc02faa87a1e2549c0ef6bb92c14a2e826a2900708006",
+   "sha256": "13262b4d27dc5ba5c572352837caeee66e88cda9de5be80498b57418d4ce1eda",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,

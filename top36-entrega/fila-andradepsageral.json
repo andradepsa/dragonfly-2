@@ -7,10 +7,10 @@
  "pedacos": [
   {
    "ordem": 1,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-001.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-001.json",
    "total": 20,
    "acumulado": 20,
-   "sha256": "abea8e10fbd2748f1e642885422236b686b42c32882988312ef6285eab82c218",
+   "sha256": "e458196d39cba4da2476d272e6c4167b632ada4a7c6dbff2268f70b5062b7d44",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -132,10 +132,10 @@
   },
   {
    "ordem": 2,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-002.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-002.json",
    "total": 20,
    "acumulado": 40,
-   "sha256": "e54429b761984edcae66e38a15925ac604434c698df0d075e7218644766083c2",
+   "sha256": "db0cc3080b889be1a8038b0f28d9412821f08c85be57e659516659b6f81ac663",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -258,10 +258,10 @@
   },
   {
    "ordem": 3,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-003.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-003.json",
    "total": 20,
    "acumulado": 60,
-   "sha256": "ba36e1d4c4ea7ee27cf94e92ccd914e081d8b8fddf768bcc8571ea6953f40b1a",
+   "sha256": "9393ae64156f3b8d2ef8daef6e171dc0100a5a03c4e7d94caba9446fc388f7c2",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -383,10 +383,10 @@
   },
   {
    "ordem": 4,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-004.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-004.json",
    "total": 20,
    "acumulado": 80,
-   "sha256": "932a9511a625c7db1b2604726e959929f4bb3343f78a06e91523bbf073a0b9a2",
+   "sha256": "f013b73e3067f4b20a03f723b589fddcda5562c1be957abea09d67fa4760f9c2",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -509,10 +509,10 @@
   },
   {
    "ordem": 5,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-005.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-005.json",
    "total": 20,
    "acumulado": 100,
-   "sha256": "893e54d8ab4be50c7a5e349d0a3e262a56e5e740b7bd68dc72006c2c02e0f322",
+   "sha256": "5a64ccdfab2a168c6af12291f366d07bad0cf36387068d2a49812ea2b9258d0e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -633,10 +633,10 @@
   },
   {
    "ordem": 6,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-006.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-006.json",
    "total": 20,
    "acumulado": 120,
-   "sha256": "ac23b4140d5337d3f32fa3b66d71145f7d91c15926e6414825ffbab4d1bafba5",
+   "sha256": "aed1676e79aa8147f8936cb86cf8ee1970d672e430411223b0e31daf73e3a1d2",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -759,10 +759,10 @@
   },
   {
    "ordem": 7,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-007.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-007.json",
    "total": 20,
    "acumulado": 140,
-   "sha256": "8fd11a1633c2fe3df75c7d3455fa551fd8e2684cd49207c3bcf48db91ab571cd",
+   "sha256": "5f64ae7d9f9bd045a08741e0e3ea0019ebbc5c30671583c509502b07fbb1f0bd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -884,10 +884,10 @@
   },
   {
    "ordem": 8,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-008.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-008.json",
    "total": 20,
    "acumulado": 160,
-   "sha256": "47d0cb53d99378f08496f5c8ef8ad9adbaf7ab3e977388414a6c7b118ceaee92",
+   "sha256": "5508bf791ce3f3a563e80d65cee182b646018aeaca89a533b4f7b646fc7746dc",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1010,10 +1010,10 @@
   },
   {
    "ordem": 9,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-009.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-009.json",
    "total": 20,
    "acumulado": 180,
-   "sha256": "f7eeda335cb55f3fbff37d5030842d59cd57ef8a0d8dc9a86d6c6560247b6271",
+   "sha256": "9e52ab3355de74113741ae28e5fca027e58ddda65ecfd21b2d82331752004a5b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1135,10 +1135,10 @@
   },
   {
    "ordem": 10,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-010.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-010.json",
    "total": 20,
    "acumulado": 200,
-   "sha256": "0a9e910eff8325a27c9a11086b4834ab12289423e697ee6bb3d6882317d86cf5",
+   "sha256": "4205809b3e504680e562e8776ed3a5657d933a94c1d8ee5b98ae3d441d452407",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -1261,10 +1261,10 @@
   },
   {
    "ordem": 11,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-011.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-011.json",
    "total": 20,
    "acumulado": 220,
-   "sha256": "522d320f7ad93c86987875c2ca34a9473e303fa4539b8f9c1613dc5c94920528",
+   "sha256": "005738654fd37a7ad6472d85aa8d0deb1812a3efb3507737ffcd9243f6ff9da0",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1386,10 +1386,10 @@
   },
   {
    "ordem": 12,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-012.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-012.json",
    "total": 20,
    "acumulado": 240,
-   "sha256": "cf973e8a40b818d2837c566bfa67a422e89c4889d831a161d370a2651d8ab18c",
+   "sha256": "75ff162255f9588d2071d5c78621e1c63424b4463199f6312e769d51652bbf89",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1512,10 +1512,10 @@
   },
   {
    "ordem": 13,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-013.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-013.json",
    "total": 20,
    "acumulado": 260,
-   "sha256": "57f2f72aa8575f6c3769ec104ffa0a37c885d69460da13bb066eddddd583832f",
+   "sha256": "be78e39286bdefc02a9097540bd5a2f7f9f654fab3a9a2626321ad07d6d7baa3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1636,10 +1636,10 @@
   },
   {
    "ordem": 14,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-014.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-014.json",
    "total": 20,
    "acumulado": 280,
-   "sha256": "7152991bdb29bf4589afe34b7c059b5ac54222ab9517244404ffba93569c50d2",
+   "sha256": "05f69afefbcf1268f7c6ec83e9cd019b30d40cf63bcd14cfea3152171e43d17e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1762,10 +1762,10 @@
   },
   {
    "ordem": 15,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-015.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-015.json",
    "total": 20,
    "acumulado": 300,
-   "sha256": "2240043a5f81297d93fa5fd64453be46339ed2df78d7d3695c5527bb7415455b",
+   "sha256": "f82b7fed11d452dc4317cb9922aafe0251a47618f4f2a8d64f9fb740c9028175",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -1887,10 +1887,10 @@
   },
   {
    "ordem": 16,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-016.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-016.json",
    "total": 20,
    "acumulado": 320,
-   "sha256": "830d3cb7d6e79335751e61a0b8fe1db3c6041d5ab44cbad6cbd090797578fc9c",
+   "sha256": "29e5bba8bbb8a4fdfa7b070e0b3067ce9d079a74326af2dc222ffaa3f3cb6e58",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2013,10 +2013,10 @@
   },
   {
    "ordem": 17,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-017.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-017.json",
    "total": 20,
    "acumulado": 340,
-   "sha256": "adee37ffbfb9486c357705fb6d1f71147133fe5c0a8f87fe8d949cd4e4dd6cb2",
+   "sha256": "7eb183f42d9c60161ba3f33013b1316b9046adf0e952ea23a91787c64e02dadf",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2138,10 +2138,10 @@
   },
   {
    "ordem": 18,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-018.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-018.json",
    "total": 20,
    "acumulado": 360,
-   "sha256": "dd73ab9b48c95b1cd66be7b9cabac142eb05f370affa0364a3689ffaade330c9",
+   "sha256": "5d17778f4eea1fdfc9006d076ec1326211bf1b5240ecd39fe492ed19619ed356",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -2264,10 +2264,10 @@
   },
   {
    "ordem": 19,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-019.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-019.json",
    "total": 20,
    "acumulado": 380,
-   "sha256": "75444a4cc1b671ac154c3a4f8d97885da8b582b32594d61ac621c3a85d387487",
+   "sha256": "dddf86a357dca29ff357f225b8ea28c13572052cf5f49d399c350f8f80e735d1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2389,10 +2389,10 @@
   },
   {
    "ordem": 20,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-020.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-020.json",
    "total": 20,
    "acumulado": 400,
-   "sha256": "9006ed8601800e3d3062bf23d3e2a9cf39535e045f96e688807264ae9077e270",
+   "sha256": "6f3a6329ba48958cd26e0eaec00f890ba870f2e5edeeadb36e63d7e2954b73a8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2515,10 +2515,10 @@
   },
   {
    "ordem": 21,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-021.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-021.json",
    "total": 20,
    "acumulado": 420,
-   "sha256": "6004b90ae79c8992a98cb82003cbb1fb3f5523394b5d6b0a02037e61f05153fe",
+   "sha256": "fcd817c93356bea38ef2b1107702b061645cf7b3fa8eee21e68d70456ca30a22",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2639,10 +2639,10 @@
   },
   {
    "ordem": 22,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-022.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-022.json",
    "total": 20,
    "acumulado": 440,
-   "sha256": "aeee255b6835d6b79089294176810102cd2c5bc5b23afe4307caa00db7672986",
+   "sha256": "2a2cf7a8fc9c805263d2577eabc7bcf18f6e0d98c126cac3fc2621aaac6c4593",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -2765,10 +2765,10 @@
   },
   {
    "ordem": 23,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-023.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-023.json",
    "total": 20,
    "acumulado": 460,
-   "sha256": "f51f4903159a33ad70afc85953d890c4ab23f464d927f4903773f16320ebcda7",
+   "sha256": "3b2d191a8edc8c51e7248d1ef6d3783df84ab76aafd0af2071981d323aaf773c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2890,10 +2890,10 @@
   },
   {
    "ordem": 24,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-024.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-024.json",
    "total": 20,
    "acumulado": 480,
-   "sha256": "f437a8046cace07e7e81170835dbf1f5bfc22f300bb0331c9fdb8920ded39a23",
+   "sha256": "3c5f38f85a574f3e37cac3f30d673e6395a4db1d03014364c4b4f445a0bc8792",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3016,10 +3016,10 @@
   },
   {
    "ordem": 25,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-025.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-025.json",
    "total": 20,
    "acumulado": 500,
-   "sha256": "e158ab21027f8c1e1c187da0f0b71d14bd2c2cb2f0fc4e8c108b52f687725cc4",
+   "sha256": "f2444f31c1932a570ea3b52535a1d8477b3fa94eaf83addd2ef6f3b4ec24167c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3141,10 +3141,10 @@
   },
   {
    "ordem": 26,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-026.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-026.json",
    "total": 20,
    "acumulado": 520,
-   "sha256": "13aa2d1765388dd583bc6615d04f33100d545da3fb8157259bcd1c9160ed4237",
+   "sha256": "9c8dea38864d016f205e4d02a68052905ef6df54da1d333954bed332269c2bec",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -3267,10 +3267,10 @@
   },
   {
    "ordem": 27,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-027.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-027.json",
    "total": 20,
    "acumulado": 540,
-   "sha256": "9becf12d9e8721ede3933455f78711531a985d3d687b9fae63d6f145025bacf7",
+   "sha256": "1ce5c8ffc5215aa2c26cb4827cec17b8bb640f36fdd5fcb8a0a3f9780bb7c976",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3392,10 +3392,10 @@
   },
   {
    "ordem": 28,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-028.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-028.json",
    "total": 20,
    "acumulado": 560,
-   "sha256": "929b541edec5c90ceabbd20d4642c1d3efaa28f65df4d09358eda82cf0aa444c",
+   "sha256": "978deb32e4ed9280416f942044814f6812c9d2c3144438c124cbd1b27f4d2ed6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3518,10 +3518,10 @@
   },
   {
    "ordem": 29,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-029.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-029.json",
    "total": 20,
    "acumulado": 580,
-   "sha256": "2ea488ce0a63afbcc9df57b373a1da56ef0f1b98461f8b292e82b1be16123f19",
+   "sha256": "9d1e557017a6e9985bdf4b33d85e4ac6aaf285b1bb3834868fa829996ca8ec80",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3642,10 +3642,10 @@
   },
   {
    "ordem": 30,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-030.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-030.json",
    "total": 20,
    "acumulado": 600,
-   "sha256": "95fa32716e754312289857aae7ac4d0b3634641e4bfeb8596e6368686ec3898f",
+   "sha256": "dc8a5ee2c0cbf7cd4b3024d3a0b16b1c7a73a7988e533693309b33761adab3cc",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -3768,10 +3768,10 @@
   },
   {
    "ordem": 31,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-031.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-031.json",
    "total": 20,
    "acumulado": 620,
-   "sha256": "5d0b0dfe7b63fb2ba8f17ca769de5d6446a0604746f862a618eb9c4595231c5a",
+   "sha256": "fb1883c38d5a1db2166ca79aa5998a3d892a84ae4eae2de683b2a17cd0a91597",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3893,10 +3893,10 @@
   },
   {
    "ordem": 32,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-032.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-032.json",
    "total": 20,
    "acumulado": 640,
-   "sha256": "73a30575a746c039ebf2ed33d0fa0e2b0697e6df23944bab84481e53689fef6d",
+   "sha256": "3afc1ae6991f59589e39c84655db6b0389bbcb2927bf5425da3fa2374dfede26",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4019,10 +4019,10 @@
   },
   {
    "ordem": 33,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-033.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-033.json",
    "total": 20,
    "acumulado": 660,
-   "sha256": "3a3133d52b17e9ba9c9de0d61f0a197450996efa805582d1fd1a6fa5977d2889",
+   "sha256": "9ab8701e43b1297831f7ee0d293a22e93cdb9a8a4962ff96942ce59a6fb8c46e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4144,10 +4144,10 @@
   },
   {
    "ordem": 34,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-034.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-034.json",
    "total": 20,
    "acumulado": 680,
-   "sha256": "515c5a0bcc5ae335fa2b11b8ba1766c80b1194976df3347707c4ab45240598dc",
+   "sha256": "4159680a677cb306d5b66d7ff0911b75a4b1507318b3047b6519e3d5a84c9e4e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4270,10 +4270,10 @@
   },
   {
    "ordem": 35,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-035.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-035.json",
    "total": 20,
    "acumulado": 700,
-   "sha256": "51c3bee758446e6a87527d6d27f58846964060c85e29bb0131e63f0cf19f380a",
+   "sha256": "38fd9e6fdde24b2bd32d12ee0aff3b90876000e54d534a88d0daff0da3a4e307",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -4395,10 +4395,10 @@
   },
   {
    "ordem": 36,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-036.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-036.json",
    "total": 20,
    "acumulado": 720,
-   "sha256": "72feb765cd94eedd91b14b61a2cbeb174891f2f1d314d4e9dbc3a5670d708401",
+   "sha256": "64146b871fd759f5dfd1418ee6c60cf7c045cc7e144771b54c62d85aee169d19",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4521,10 +4521,10 @@
   },
   {
    "ordem": 37,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-037.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-037.json",
    "total": 20,
    "acumulado": 740,
-   "sha256": "7ad63ed194d08d27d814e15ee753621847488188f5ea76b6766459db79bff5da",
+   "sha256": "9cc9de932b2ea1fbb6fb2782d64473828a3eede5efc57e46efc6d26b8af04b74",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4646,10 +4646,10 @@
   },
   {
    "ordem": 38,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-038.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-038.json",
    "total": 20,
    "acumulado": 760,
-   "sha256": "56b9f7b46cacb0c128e49f2472c95ba52516bf7d95bedccc4cd65afb61a7afc0",
+   "sha256": "3a0691252c059b097d02a685eecba0fe351102b9b7e4582a6c43780f1655979f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -4771,10 +4771,10 @@
   },
   {
    "ordem": 39,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-039.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-039.json",
    "total": 20,
    "acumulado": 780,
-   "sha256": "fb56ecb4ae2eff1ff60e54153d31171fdf9ec966d98dc4e03504011655b4b9c2",
+   "sha256": "a724ad9658863a0b6629dd629aa2af9fe74ba958102c24b0ee1f62fced189896",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4896,10 +4896,10 @@
   },
   {
    "ordem": 40,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-040.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-040.json",
    "total": 20,
    "acumulado": 800,
-   "sha256": "d48548ef3fe834a5c62bf188db6253876d9e023ba77175c59fe5ff3ee3cb4094",
+   "sha256": "df58aea9689cdd74026e15d8d7315a366c7baed7b3c84d719f711fa0577e7afe",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5022,10 +5022,10 @@
   },
   {
    "ordem": 41,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-041.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-041.json",
    "total": 20,
    "acumulado": 820,
-   "sha256": "bc7c18da775e223e31e9d9d35bd0cc522bbbfd769a20307b200b4674890297d1",
+   "sha256": "ed7a66750ee667df738e3c3ea2b10795f2c680ebb3f56120e278c54496feda84",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5147,10 +5147,10 @@
   },
   {
    "ordem": 42,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-042.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-042.json",
    "total": 20,
    "acumulado": 840,
-   "sha256": "56b8aa89198aa49695d7cb6cbf0677b8752dae03e75d9c2c30e48993264de499",
+   "sha256": "1cf703c21b362d3425ce373d796ec0829f361c3cae9dfa7bd77cce554ac0ce01",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -5273,10 +5273,10 @@
   },
   {
    "ordem": 43,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-043.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-043.json",
    "total": 20,
    "acumulado": 860,
-   "sha256": "1e0adc0a9e9afef273b5e4a987d3b8accee0314c9dc824c27fcec4bebb631dd1",
+   "sha256": "33e690b79cf73ceef120d290b1db1a5e635694e8a8730d71bd4a409c053c754e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5398,10 +5398,10 @@
   },
   {
    "ordem": 44,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-044.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-044.json",
    "total": 20,
    "acumulado": 880,
-   "sha256": "ac42087a6a8d7373a8b6a94b246654ad2af0ff99ead6689cb5bb6f2aa2b42d0d",
+   "sha256": "f13520fc3f86a86f73446dd4a99f7d7b98e636aaee3be7cecf9efafb7fd7751f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5524,10 +5524,10 @@
   },
   {
    "ordem": 45,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-045.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-045.json",
    "total": 20,
    "acumulado": 900,
-   "sha256": "a1a3f456c163e2099df1dd38f637d45327e1b11d3b565194fd35fc797f018252",
+   "sha256": "c83c966fab4a70ad0aad6f6b46867c0dfe5de2f2cae53b8ece7997205e36fd55",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5648,10 +5648,10 @@
   },
   {
    "ordem": 46,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-046.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-046.json",
    "total": 20,
    "acumulado": 920,
-   "sha256": "b8998b0e8bae04dd831fc27764c26ccef853a4be6c7e3be51f464582b13b05ac",
+   "sha256": "0c3ce6ea70cb2c3745ff383873baee5c190881398cd36ffe7a3da04a401a59ee",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -5774,10 +5774,10 @@
   },
   {
    "ordem": 47,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-047.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-047.json",
    "total": 20,
    "acumulado": 940,
-   "sha256": "18e155f06b5db9dc8eaa6fdec8242cfed0c96b7451a45efdc639510e5ad81036",
+   "sha256": "493a87267d9c35ac65ea52ae4073ccf375fa4a41577d8a7a7cc3370e54e8d51d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5899,10 +5899,10 @@
   },
   {
    "ordem": 48,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-048.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-048.json",
    "total": 20,
    "acumulado": 960,
-   "sha256": "0eba585e5365a2eefdf51dd91137281af4dc540555912186f8a1aca13f6fd05d",
+   "sha256": "883ccd60d502b40fbfc8af5c4645159772c67bff057b10f63496c701246e3473",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6025,10 +6025,10 @@
   },
   {
    "ordem": 49,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-049.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-049.json",
    "total": 20,
    "acumulado": 980,
-   "sha256": "32d199d05910580ddf1a9fa194aec1044787613ccfb851cf93ad39dbe198a19f",
+   "sha256": "9b292997e75d98b7214ca643082bf9c89ba858ddfaf16fb0ca23bbdb168af6c9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6150,10 +6150,10 @@
   },
   {
    "ordem": 50,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-050.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-050.json",
    "total": 20,
    "acumulado": 1000,
-   "sha256": "c67654acd467ae55571dd9481d91a08f5d6375728b1a88c80f29078da3a3c33f",
+   "sha256": "4278db45b63818343a992f0457dda19aaa52d2c619c8e39eaadffa21ae469be7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -6276,10 +6276,10 @@
   },
   {
    "ordem": 51,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-051.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-051.json",
    "total": 20,
    "acumulado": 1020,
-   "sha256": "b71f7a79084dbf867b62ab2ba0f6facb38b4555b8f9a1c9ab7f427e12391f8cb",
+   "sha256": "225d36ed0de8bb78aaedd840a999ca38d6bf535b0819a9b5d405ea254898b384",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6401,10 +6401,10 @@
   },
   {
    "ordem": 52,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-052.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-052.json",
    "total": 20,
    "acumulado": 1040,
-   "sha256": "a9ed2f1029022a371dcb6df26872627504042826da83e8f762a4b3d94954e293",
+   "sha256": "fadf3d4f3e5217c5ff19da67991a19325114c3e87e547120ffcffc36f227104b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6527,10 +6527,10 @@
   },
   {
    "ordem": 53,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-053.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-053.json",
    "total": 20,
    "acumulado": 1060,
-   "sha256": "39ea1b953df8ad4bcb9883b3afb9807662aded5d114ee094703c37a8fefd6441",
+   "sha256": "a8ffc83cc22c0e17e2f9db9061b6775b7cf91d1855631d9e3025478d072f476c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6652,10 +6652,10 @@
   },
   {
    "ordem": 54,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-054.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-054.json",
    "total": 20,
    "acumulado": 1080,
-   "sha256": "924fe76fde7a274bf02f3e28f63b2909cef0129a1c42c589eaab3b8cc0511133",
+   "sha256": "f8db261c86c77b2b05ee7686c246d528d9097f785bb1da843ed6ce3ea74c96b3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -6777,10 +6777,10 @@
   },
   {
    "ordem": 55,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-055.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-055.json",
    "total": 20,
    "acumulado": 1100,
-   "sha256": "103ee16cf40fbd7e9cf9367a3e33b379400f95d49155914320667ec32d2645ee",
+   "sha256": "df33045bdaad730d11f8b6d575d5b8592c5974fbe9db1761293e4d063812dd23",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6902,10 +6902,10 @@
   },
   {
    "ordem": 56,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-056.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-056.json",
    "total": 20,
    "acumulado": 1120,
-   "sha256": "3ecac5bd43e42d7c6739c2946c6b21cf42fddec623595ffd612a8728438ba8ac",
+   "sha256": "796ea1f6491c7b10ba528216447b5fb49ff21ebca17bd81a0de9edbdb42cd035",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7028,10 +7028,10 @@
   },
   {
    "ordem": 57,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-057.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-057.json",
    "total": 20,
    "acumulado": 1140,
-   "sha256": "847c43d38582cd4a267f34bbe25461ca7dd835b5a593053fad8f12ccdafbf81b",
+   "sha256": "fe5276eaa6b39226ef200c1acbeb2c6d34332531ec6f9205c4b6652fbdd13266",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7153,10 +7153,10 @@
   },
   {
    "ordem": 58,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-058.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-058.json",
    "total": 20,
    "acumulado": 1160,
-   "sha256": "d679f6b7a4487cb6193572c47a4199f131731698513a84d795dc33658e72054c",
+   "sha256": "cf2ef8342b7f77b807271302438ea701d9ae45fe65286574e87b07e758a2731f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -7279,10 +7279,10 @@
   },
   {
    "ordem": 59,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-059.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-059.json",
    "total": 20,
    "acumulado": 1180,
-   "sha256": "b60693647b3816842efecdf9920d687f72e0feb575268dc5366e7f4009fbfc1e",
+   "sha256": "0b0f77bd7df441b18c7942bba9f5fe1534216a2fecc3117bacc355642630e3d6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7404,10 +7404,10 @@
   },
   {
    "ordem": 60,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-060.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-060.json",
    "total": 20,
    "acumulado": 1200,
-   "sha256": "7bbdbcc5ac64c0e1b3763f872d7ecd2d8b20281268c6d8d9c81da041e4409ebe",
+   "sha256": "0aa287317fbe9c1e4c14cfe64964c9df0c8dab427e04efc21d3b349c615c8c97",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7530,10 +7530,10 @@
   },
   {
    "ordem": 61,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-061.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-061.json",
    "total": 20,
    "acumulado": 1220,
-   "sha256": "ee01f25ae19be658fec2f068da236a30345edceabcbba1fa831dc3af52b1f408",
+   "sha256": "c128855df34cb64bfd4feb172e563fa838fd484e22c46f4d5c60a23735cddc37",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7655,10 +7655,10 @@
   },
   {
    "ordem": 62,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-062.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-062.json",
    "total": 20,
    "acumulado": 1240,
-   "sha256": "d310a271e5e88ab54a7741cea578262161f58c28585bc6a23a315d468267ebaf",
+   "sha256": "af5f0f0ce139ea8b81fa3ee64e8ae0d13209236370f82ded5ad82224844622f8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -7780,10 +7780,10 @@
   },
   {
    "ordem": 63,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-063.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-063.json",
    "total": 20,
    "acumulado": 1260,
-   "sha256": "7917a24284895a8eedcf32a521d9af8a0f253520fc59fb41f113c47b413162be",
+   "sha256": "cfcfef8f8ac2718accf8a3f6736041a004b8c64b23e17fd088e6fb19ce5c83db",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7905,10 +7905,10 @@
   },
   {
    "ordem": 64,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-064.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-064.json",
    "total": 20,
    "acumulado": 1280,
-   "sha256": "68d05831865ea3db186962866d80288d0fb98ef596f5f5cc82e567a479f08779",
+   "sha256": "a799dfd13b152170e8af29baad6994ace61a55cc2fa017e7b9f0874d2bfbbf5a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8031,10 +8031,10 @@
   },
   {
    "ordem": 65,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-065.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-065.json",
    "total": 20,
    "acumulado": 1300,
-   "sha256": "7899d23aec8da72492af3f300b670e0a186ae5b355074ef3547a58fe828f414f",
+   "sha256": "d0a27574dfca3eaedc5ea46fa71e3f4f8ef72f322ab35249c668a7d69bec8f83",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8156,10 +8156,10 @@
   },
   {
    "ordem": 66,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-066.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-066.json",
    "total": 20,
    "acumulado": 1320,
-   "sha256": "b10fd1234daa61852df99c4ccb47d8af49158cca26144db77f199570eae26f96",
+   "sha256": "cff7651de496f0e250d2feb7751182f4d5fe8bac0c7eb81641a54025a56c196f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -8282,10 +8282,10 @@
   },
   {
    "ordem": 67,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-067.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-067.json",
    "total": 20,
    "acumulado": 1340,
-   "sha256": "f494eaa2217ca2eb17fdcd56cd2fd25213fe439a86f03e41c5fc102be90be6fb",
+   "sha256": "4f6e98e26694dbfa383e456048e6e776aba234faf1c66cd74ed6875a57ebf052",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8407,10 +8407,10 @@
   },
   {
    "ordem": 68,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-068.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-068.json",
    "total": 20,
    "acumulado": 1360,
-   "sha256": "320a7ee48990a476fdeffbf6ad1f33b3ea814ff39f44a2f532583e7c22eecbc7",
+   "sha256": "39d132dba1e9b102a3aa83a1794fde07be3f68e7b16ab0ab56c646ae73798e71",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8533,10 +8533,10 @@
   },
   {
    "ordem": 69,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-069.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-069.json",
    "total": 20,
    "acumulado": 1380,
-   "sha256": "95ed02a607880a0de7fba1e6c927aeb2a958e83ffb348c93ce0cf9076edf48e8",
+   "sha256": "61381dc432fbb09380884e4ca55a563a61b4fc43bc88c65695e4eca8e79fbb5f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8658,10 +8658,10 @@
   },
   {
    "ordem": 70,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-070.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-070.json",
    "total": 20,
    "acumulado": 1400,
-   "sha256": "4712095ef2db13c060ae342100e20c571e2406992185c71e3526c6243dbe7864",
+   "sha256": "4c378ab3e99c042db27328c223748847747652bdb0b84d2c863751ebf64ca13b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -8783,10 +8783,10 @@
   },
   {
    "ordem": 71,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-071.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-071.json",
    "total": 20,
    "acumulado": 1420,
-   "sha256": "4fa4d42b7922fa7b4433ff58d7835557eeb8fcfe2c498b49e061785a96da72c9",
+   "sha256": "4e3d3376e1583c4d934daafa4b6191c6cd1cb713331a6e5a17bc6bd8ffa7e2c7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8908,10 +8908,10 @@
   },
   {
    "ordem": 72,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-072.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-072.json",
    "total": 20,
    "acumulado": 1440,
-   "sha256": "49d9f9eb38cb6b86b6729e9984adc85831a5ff28302ce604593af76d8eb3355b",
+   "sha256": "c3eeb5e664e14c7efaacdb06c050692065f9ca838c43308ce5adeafdc80140f6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9034,10 +9034,10 @@
   },
   {
    "ordem": 73,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-073.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-073.json",
    "total": 20,
    "acumulado": 1460,
-   "sha256": "4641e88d55eae691e8408143d70ef2b364ec13c2f7e117f3558d220b4b54cb08",
+   "sha256": "b4a3ac339c72a6ba0886fc249009d38c04fd94d2d8b237d8d068f69b847fcf6c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9159,10 +9159,10 @@
   },
   {
    "ordem": 74,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-074.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-074.json",
    "total": 20,
    "acumulado": 1480,
-   "sha256": "3437de8183c520972e1317c5fa7cf11314b39066f49a2d472a677477b3f13975",
+   "sha256": "36d6cde003063514fd4baf68fb03c29236a383cbccefbe13c9874122886e9626",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -9285,10 +9285,10 @@
   },
   {
    "ordem": 75,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-075.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-075.json",
    "total": 20,
    "acumulado": 1500,
-   "sha256": "784b5fd42f68cb1c1e5ddb9aec58939fad588cfea775e94487adbde3b1a2f756",
+   "sha256": "55b632a8ea33ca1aeb224d41fe4574fda3a05be1ca06a7f11732da901603c60f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9410,10 +9410,10 @@
   },
   {
    "ordem": 76,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-076.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-076.json",
    "total": 20,
    "acumulado": 1520,
-   "sha256": "6bf92cdde13e05f1b7d3a7e02d57811b53b9178fdeecc814ac2bea32d2a2b7c8",
+   "sha256": "b1250f50804365b72874c37eab135ec2017576ebd0e17a7bccbc9a77d93effbb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9536,10 +9536,10 @@
   },
   {
    "ordem": 77,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-077.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-077.json",
    "total": 20,
    "acumulado": 1540,
-   "sha256": "3118d71b405b4ee7c0a651f5c7e45372a74f3c27d660f468ac1088114496fbd4",
+   "sha256": "ac2e5654f82c43340a1875d832e89b386830bc01406357c55ddfa46630d756c8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9660,10 +9660,10 @@
   },
   {
    "ordem": 78,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-078.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-078.json",
    "total": 20,
    "acumulado": 1560,
-   "sha256": "a4a6e33bde415506f7f5c54dfe79a9c7f45a1359d403d2767a87c7faa946b67c",
+   "sha256": "0c2a8def900642b49ff97ed0e03dd32f0099c94ae2fc93c600b015e58f37c86b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -9786,10 +9786,10 @@
   },
   {
    "ordem": 79,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-079.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-079.json",
    "total": 20,
    "acumulado": 1580,
-   "sha256": "e337ec495b3abc37ca3434b1a20886fa8153fac0d819d2c9ad3c24c70da1b80a",
+   "sha256": "db6386d98f9a5121b465e6202ee18afcb230f50bb0079d902f81b86fdbd6da67",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 4,
@@ -9911,10 +9911,10 @@
   },
   {
    "ordem": 80,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-080.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-080.json",
    "total": 20,
    "acumulado": 1600,
-   "sha256": "ada18be002dfa6632031a202f3c6177c8c29da35de3e07ec26eb4590dd0ec4bf",
+   "sha256": "20e89cd82302832d6a761eb7e18c6ea71662e3f794550ba8cbe6a7a748ca07c0",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10037,10 +10037,10 @@
   },
   {
    "ordem": 81,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-081.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-081.json",
    "total": 20,
    "acumulado": 1620,
-   "sha256": "3c2382d53ead4d7d949b4cdb5350869c4c826a8c2876bbc8b758041ce465b62c",
+   "sha256": "a152ab07ddfd7efb95d9af532f92d906d90e0dae390f39a5c6408e6746866cc4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10162,10 +10162,10 @@
   },
   {
    "ordem": 82,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-082.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-082.json",
    "total": 20,
    "acumulado": 1640,
-   "sha256": "0c19a9f4d2671eedf42ea0c2f6366f00820a9ac3d57321add7f89cefaa732c1e",
+   "sha256": "9f0127067be716b95d76b14b2adbc02cc3021bb03753eae5362dd016967269ba",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10288,10 +10288,10 @@
   },
   {
    "ordem": 83,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-083.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-083.json",
    "total": 20,
    "acumulado": 1660,
-   "sha256": "2bcde43cf283f42d731bd5f1c1814a396840243b25f85daa7082c7a59592c0a2",
+   "sha256": "d0b1a494c1d1d98bfa58fd142d549aed22d92dfda25122db55b91fb8fde2d28d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10413,10 +10413,10 @@
   },
   {
    "ordem": 84,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-084.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-084.json",
    "total": 20,
    "acumulado": 1680,
-   "sha256": "bebbd26bb645bfcc49dfcbb98fa0439696fd4845ea93957ec7cc2e81dc4044e4",
+   "sha256": "25ff1ae80f3ef3cfe17e91f7fd2e40f090ab5cfffdb1ba98cdf005baf2d78468",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10538,10 +10538,10 @@
   },
   {
    "ordem": 85,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-085.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-085.json",
    "total": 20,
    "acumulado": 1700,
-   "sha256": "e547d1b4274e07299f099881016ba42bc84247667400413fc2d14399bcd86526",
+   "sha256": "b388a0e7680987629d0827f0596f20f4705b3d66659dd66a0e03e895524e5091",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10662,10 +10662,10 @@
   },
   {
    "ordem": 86,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-086.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-086.json",
    "total": 20,
    "acumulado": 1720,
-   "sha256": "f6a5d81fc33eed6331030060c6cab6a4a3fe4e657c76d075741d19b1771cdbe9",
+   "sha256": "24c9394272770fcb447c833c87ed888461bd388d849b6a563c0d5b06ee9d38a0",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10787,10 +10787,10 @@
   },
   {
    "ordem": 87,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-087.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-087.json",
    "total": 20,
    "acumulado": 1740,
-   "sha256": "95d7b29a2557b046f83aff282839a488906d4e90559c4341ac9ecbedaa1f3246",
+   "sha256": "e40bbc38f18647bba0f36f485e516375f3fa49af450a4da496255b14cc3e3086",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10913,10 +10913,10 @@
   },
   {
    "ordem": 88,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-088.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-088.json",
    "total": 20,
    "acumulado": 1760,
-   "sha256": "20fd664e65bdc123050ffe79d789846e39702756fb13f04c4f0849d57fb935bb",
+   "sha256": "a3601c4b4096c067a2fc07e8bb6b7d5d9d73e2afba39f368c0036915682ab771",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11038,10 +11038,10 @@
   },
   {
    "ordem": 89,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-089.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-089.json",
    "total": 20,
    "acumulado": 1780,
-   "sha256": "bad293c940bd02e95ebbee5d200cafc6c13710058be88e8e1aca1eaa20b48fc2",
+   "sha256": "bf7b7bc76acc7ac26fe4bd4b25817d1a1ca502a57c80eb9369d8d90e9b2c5f7f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11164,10 +11164,10 @@
   },
   {
    "ordem": 90,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-090.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-090.json",
    "total": 20,
    "acumulado": 1800,
-   "sha256": "7a7877c5afd8e7c9e15508739ba88b91098c7a90d7060eadbf159de715f396c6",
+   "sha256": "29b0e9e9856977a249867e3c2815197492f645ef78792fdfd882c339a4eb00d8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -11289,10 +11289,10 @@
   },
   {
    "ordem": 91,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-091.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-091.json",
    "total": 20,
    "acumulado": 1820,
-   "sha256": "f1a7f3216e4112ec9b7f2b415bf84429ce3e8ca72922f82dec11451c8a5d1bd3",
+   "sha256": "f19f9d7256c17e83aabe84fdf7a214128a2a643940a3decf7040b686bc02c64a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11415,10 +11415,10 @@
   },
   {
    "ordem": 92,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-092.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-092.json",
    "total": 20,
    "acumulado": 1840,
-   "sha256": "9fb06afff21bf2fe704b8e037bf33bd3d6063389b0a86f3a4e20cd6341ced814",
+   "sha256": "970574e55ff65737791deaf3e44913dc9a8b1c0f2b8ca77b343b5f608d5e97a0",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11540,10 +11540,10 @@
   },
   {
    "ordem": 93,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-093.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-093.json",
    "total": 20,
    "acumulado": 1860,
-   "sha256": "a6b6182695a9ba226cafab8177919ee46675adf4ceabf5144a06903766a04bef",
+   "sha256": "6cb0ae2259fb7acad62489d5adeca30a6b52d4587c73c10732c4b04eaa67c3b3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11666,10 +11666,10 @@
   },
   {
    "ordem": 94,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-094.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-094.json",
    "total": 20,
    "acumulado": 1880,
-   "sha256": "8665a7e7dc484f930c65b2fce0688d21581a23a32f428ea3a890194a6a076d30",
+   "sha256": "6cdb67b477f492ae8f8a068557e4fe4e0a0d3248c052d36f978a9f5dd5418d43",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -11790,10 +11790,10 @@
   },
   {
    "ordem": 95,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-095.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-095.json",
    "total": 20,
    "acumulado": 1900,
-   "sha256": "379f69d28b8a66f9d8c7169e658051606509145120acddcd96e5eb1562a56565",
+   "sha256": "e78adc342df223b390d0dccd651ce8559e47c421ceacc0ddb9c004471e0c2678",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11916,10 +11916,10 @@
   },
   {
    "ordem": 96,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-096.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-096.json",
    "total": 20,
    "acumulado": 1920,
-   "sha256": "dd835240a737f53f6aed5fe4d72d5cd56798caa15f0361b13fe21d90b0c317d7",
+   "sha256": "e9bba48e959bd3d7912a703cab38b49d5b4e9df786cf14e780a689d45c221d5a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12041,10 +12041,10 @@
   },
   {
    "ordem": 97,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-097.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-097.json",
    "total": 20,
    "acumulado": 1940,
-   "sha256": "823f097e522f74392cfb0edc1b1ad44aaef5d5002e5e4e05863fff9188644071",
+   "sha256": "aa348341f9a3fd309707e302d4fc522899b3bf5792e9090f73cb2e306c7f4ea5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12167,10 +12167,10 @@
   },
   {
    "ordem": 98,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-098.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-098.json",
    "total": 20,
    "acumulado": 1960,
-   "sha256": "a92688367688602b76de193b31031fd3a74b07cdba9151f65c40e8be5b78c330",
+   "sha256": "62aaed1844f5de452e0e881ac5a27190b10e96787a4bbd65c0123884801a234b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -12292,10 +12292,10 @@
   },
   {
    "ordem": 99,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-099.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-099.json",
    "total": 20,
    "acumulado": 1980,
-   "sha256": "a8e637754ad0ff6d3ac9b52df6ba49b2fffc31634e2b86a40d7e6cda939b6ac2",
+   "sha256": "50ce6d33b2f2a8062aed1b4092005b2e4c8f8dfbda308cdcbf387f500b705a4b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12418,10 +12418,10 @@
   },
   {
    "ordem": 100,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-100.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-100.json",
    "total": 20,
    "acumulado": 2000,
-   "sha256": "724be51e306746cd8ce0368f3928ebd3a4d43a2bbdb14d04d738388e2cc3e538",
+   "sha256": "ee5f5f1f693d85c910a0e8f94ab5d20ddb2ac6131a1a8daad80ef27bc83683ae",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12543,10 +12543,10 @@
   },
   {
    "ordem": 101,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-101.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-101.json",
    "total": 20,
    "acumulado": 2020,
-   "sha256": "fbaf2b256e688415318ef05b3fd9ae538880915c223bb72ec513ebf209a7395a",
+   "sha256": "08250c694ce44e16527fba77872d2f17939f8bc6d92ab9db49a4ca8cf1d83ac0",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12669,10 +12669,10 @@
   },
   {
    "ordem": 102,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-102.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-102.json",
    "total": 20,
    "acumulado": 2040,
-   "sha256": "158e9b0fedee9c387cb7b0d4698d417dd5316046da7960866e99e0cda0f4e2fb",
+   "sha256": "c0a870cb4faec5f45d263cd6e49640c3bfd6483ceffaefbd2d0147be80bbf448",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12793,10 +12793,10 @@
   },
   {
    "ordem": 103,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-103.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-103.json",
    "total": 20,
    "acumulado": 2060,
-   "sha256": "aaaa0ea5391b2f56a848ab6e4e10e211514706532078896101d23af58a62cbc7",
+   "sha256": "6ca94d1914f9296ea192d9eebf3d446965662edcc4610455ac3a3729f648525f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -12919,10 +12919,10 @@
   },
   {
    "ordem": 104,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-104.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-104.json",
    "total": 20,
    "acumulado": 2080,
-   "sha256": "d0dd04714768927d869d3488ba264541ac123577f318a294d38d7c75da813390",
+   "sha256": "ce8f98d98fcad19b62c42aa05f7aed5847c8cae9f7a82eadc39a3331249877d6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13044,10 +13044,10 @@
   },
   {
    "ordem": 105,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-105.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-105.json",
    "total": 20,
    "acumulado": 2100,
-   "sha256": "c865db3706fc07aea15ce492f985148f74bd095f0c216e9f2a86d75d0060ba57",
+   "sha256": "3e8d8c9bf149a95af267033128210124c5b5a9be7e2b93962a8a602d23326ebe",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13170,10 +13170,10 @@
   },
   {
    "ordem": 106,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-106.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-106.json",
    "total": 20,
    "acumulado": 2120,
-   "sha256": "a10b616bb32d21d37fb52c22d609360c4002631a193ebb2183456df052e84f37",
+   "sha256": "c2a8097b1d1bd02399b4835322a6f9965010717b46f30f64dd42fb6e4c49073d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -13295,10 +13295,10 @@
   },
   {
    "ordem": 107,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-107.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-107.json",
    "total": 20,
    "acumulado": 2140,
-   "sha256": "0e36d32342175644e09bc2ebe7713a4bba20bf40c5f64b209f8d8eca37c2e4ab",
+   "sha256": "30a7c483b4691ea5c145727deb0c9acd1e9ec0053f23e1fd1cac68e224afe6a7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13421,10 +13421,10 @@
   },
   {
    "ordem": 108,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-108.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-108.json",
    "total": 20,
    "acumulado": 2160,
-   "sha256": "7f673bc3c4eac5db1ddef65aa92a1f91fa98beaa8732bfcc92e94b7b40ad9622",
+   "sha256": "5683da50a138fba3c0a2cfcdd648415a3c9b7aa30404fd0a017c97b9b7ad502f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13546,10 +13546,10 @@
   },
   {
    "ordem": 109,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-109.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-109.json",
    "total": 20,
    "acumulado": 2180,
-   "sha256": "cc2fc29f59e3088dfab1182be2bde52684878550c8ba70387481c9240f3b8bec",
+   "sha256": "f247d94d5736948b5e4ef295a0f95a2d407be2e88b7fe589ef041ea6efc27d3d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13672,10 +13672,10 @@
   },
   {
    "ordem": 110,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-110.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-110.json",
    "total": 20,
    "acumulado": 2200,
-   "sha256": "43ea3d50f6c47253346dec25cfdb8904644ae8b2bd6d8ef810f676b0f41831d4",
+   "sha256": "2e5c2ad02351a14ba56c27ea8e23e778b43697bc3fbd8d499fd28d773268a6aa",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -13796,10 +13796,10 @@
   },
   {
    "ordem": 111,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-111.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-111.json",
    "total": 20,
    "acumulado": 2220,
-   "sha256": "7cbb607423c22a8ec822dbd843e5e64569fabefc91664f42680c92001ce0d3d6",
+   "sha256": "ffa90813adc983ba0c521691568c1b4f7eaa93de11ef137b49c9f7cce88eb063",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13922,10 +13922,10 @@
   },
   {
    "ordem": 112,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-112.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-112.json",
    "total": 20,
    "acumulado": 2240,
-   "sha256": "51160b54789c3034293f95312810e2115a2ef6a7664cbbfc09b1787f5e4d06ed",
+   "sha256": "b40805abe0e4b89b8edd0b023088722895a57e654e5184bd28ad5d4f0ec279e4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14047,10 +14047,10 @@
   },
   {
    "ordem": 113,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-113.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-113.json",
    "total": 20,
    "acumulado": 2260,
-   "sha256": "dcd2af4970078f1905659e6feb6bdee28bebb3156ce8f2488d4e459e6709b513",
+   "sha256": "418fdcc267807a5ac8c6754d645af52bd5c498731226e00575e69a7c274ad99c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14173,10 +14173,10 @@
   },
   {
    "ordem": 114,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-114.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-114.json",
    "total": 20,
    "acumulado": 2280,
-   "sha256": "24c77dc90d44bd1b94976e2a23d4f1637104fd5d214bccbb2f32b831dc6655ae",
+   "sha256": "54aebe01b9c9e65257346c1442f4f6e0fe4a3cceb6920a2a1b7e20862b083c8d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -14298,10 +14298,10 @@
   },
   {
    "ordem": 115,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-115.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-115.json",
    "total": 20,
    "acumulado": 2300,
-   "sha256": "f6b5bdd9d8dc802bf8f98f41e196f2df688e16ae970bf778cf2667e73561f14e",
+   "sha256": "0741a604af513d142c30354ba4d6e294ac9c7eacf846953d3441df0c3d33b64a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14424,10 +14424,10 @@
   },
   {
    "ordem": 116,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-116.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-116.json",
    "total": 20,
    "acumulado": 2320,
-   "sha256": "f74df700359243d7f100a2110c6c841cbfd416f459c441fd0332ca0900d8bd91",
+   "sha256": "f0550c38dc7f606a3920a2c09fcccb0a70aae02230f7e26b653910641f9027e0",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14549,10 +14549,10 @@
   },
   {
    "ordem": 117,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-117.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-117.json",
    "total": 20,
    "acumulado": 2340,
-   "sha256": "4b4c0f7b49ab546f60153c84efa742d0cce83b71474198d3540e03bceb93b4b1",
+   "sha256": "0fe279d81d5713ff4ed61fc1abff0c92c2ca71a39bb6ee3672b31aa5e6df3642",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14675,10 +14675,10 @@
   },
   {
    "ordem": 118,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-118.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-118.json",
    "total": 20,
    "acumulado": 2360,
-   "sha256": "19587f0ff7b06f6ebb3a135c6c1e422dae544e613d4fb2efa9cafa43e522c259",
+   "sha256": "28e04966ed50abe0f977d39a62eb57b8d82e41013e4b61cd69099df2d04f1944",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -14799,10 +14799,10 @@
   },
   {
    "ordem": 119,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-119.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-119.json",
    "total": 20,
    "acumulado": 2380,
-   "sha256": "d3bcc4459476bb021303049448ed294b15733d25dc3cdac728ee973f3a5f90d4",
+   "sha256": "dd208548ed86b35a2161f969db26a10e5ccbd2dfabe10c2c58a1e820c29e8892",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14925,10 +14925,10 @@
   },
   {
    "ordem": 120,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-120.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-120.json",
    "total": 20,
    "acumulado": 2400,
-   "sha256": "aafbb51e0077f5903646356a5527b5c5488d705731be80e08133e81c8cd87a94",
+   "sha256": "c691d0cfffdb910fd60eac015fc80cb5c41851bc73c19caa149fb4c67e93da45",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15050,10 +15050,10 @@
   },
   {
    "ordem": 121,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-121.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-121.json",
    "total": 20,
    "acumulado": 2420,
-   "sha256": "d8ed49a695caed5c1e66f5f71b7ac006649f2e6bfb151b38e3af1f1960174dc1",
+   "sha256": "19a0e7380999b246e25d5b421ef261711e1029daa074b8f5a3311c5b0e66342b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -15176,10 +15176,10 @@
   },
   {
    "ordem": 122,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-122.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-122.json",
    "total": 20,
    "acumulado": 2440,
-   "sha256": "e8ce5032e7459410d9eea9401f5729240d552b009a316dc63b3477e7215ffe86",
+   "sha256": "8a546ced8953778d3e507601d448b36585fe61a14a3611faef8d08bac4e236db",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 4,
@@ -15301,10 +15301,10 @@
   },
   {
    "ordem": 123,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-123.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-123.json",
    "total": 20,
    "acumulado": 2460,
-   "sha256": "31093070ec638fe0eb60a89098e6b198216b511dc6569ca3732b1c5ce6bd6b1b",
+   "sha256": "9d80aaa33cd815be5750cf7799c69d52652f8aa3dbbba2a633600b3492026745",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -15427,10 +15427,10 @@
   },
   {
    "ordem": 124,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-124.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-124.json",
    "total": 20,
    "acumulado": 2480,
-   "sha256": "475bc48d8a0eea7fe284ab1809d0f150d831060dad739728ecfc252bc12afb39",
+   "sha256": "2f466f9e06ce568d8f5f23ee4d81e2db269246fc6e23ed548871f09f1096ca38",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15552,10 +15552,10 @@
   },
   {
    "ordem": 125,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-125.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-125.json",
    "total": 20,
    "acumulado": 2500,
-   "sha256": "046c65464993ad09c8d03b032195f4018e5669b0b7c96cffa9513b8384538005",
+   "sha256": "e2a6ef30f69c35fa11be3d67bc16ffbf50b1598cd77241962a3f63d966a030f5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -15678,10 +15678,10 @@
   },
   {
    "ordem": 126,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-126.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-126.json",
    "total": 20,
    "acumulado": 2520,
-   "sha256": "7b81c32295551e1c4a13fc556e9932a5fa37f12011e0f354d1f826b8177e4e15",
+   "sha256": "c7ea6c4cc1baa531b0d757322fb56ad4e8562264517bb7a6c895657d28e43692",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15802,10 +15802,10 @@
   },
   {
    "ordem": 127,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-127.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-127.json",
    "total": 20,
    "acumulado": 2540,
-   "sha256": "8ca8347d20221f639b3b7e9d3e1957924745a855aa973a05b46077a81a381eb8",
+   "sha256": "390183153dfdb512ac683e745da6b2e3305d87a7100668f54ade1a21bbce3843",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15928,10 +15928,10 @@
   },
   {
    "ordem": 128,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-128.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-128.json",
    "total": 20,
    "acumulado": 2560,
-   "sha256": "0f02ea634a7fe7912b94c9f3b27811dc44c6f2124c5e5707cdf6ba44707cd3c5",
+   "sha256": "af37668ad0868e2989dad787fa8930b11329b1df7d061b52c00acce5e4a24460",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16053,10 +16053,10 @@
   },
   {
    "ordem": 129,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-129.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-129.json",
    "total": 20,
    "acumulado": 2580,
-   "sha256": "d4ce32f1b4b5e5c7de37078bc0f9651296f0b9a3e4b03c4fa6d298f57ce39ace",
+   "sha256": "a7711fab1de44e5fba2955606a6d69d124f80830a6d1f13176ebd926fc1a4e9c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -16179,10 +16179,10 @@
   },
   {
    "ordem": 130,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-130.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-130.json",
    "total": 20,
    "acumulado": 2600,
-   "sha256": "f078a0c8e34a28b86e2eb0a24fbceb27ad372ec887effb8656ec2bd4c2581b58",
+   "sha256": "3037b357d555f36412e7e575c1b587d0409a78920f9fb9eb924c22843febcb6a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16304,10 +16304,10 @@
   },
   {
    "ordem": 131,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-131.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-131.json",
    "total": 20,
    "acumulado": 2620,
-   "sha256": "35fb365132961e62a41c62ead068f8f1c6dff2090efc13f1eb4c4a215adab96f",
+   "sha256": "a40d4d48ea0a71077e3885f3f0eef7bd7ac39732a5927613a634bdc40e094eda",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16430,10 +16430,10 @@
   },
   {
    "ordem": 132,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-132.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-132.json",
    "total": 20,
    "acumulado": 2640,
-   "sha256": "6955bebca7d2624ace983f5aca2a85fbb3b04a6fc0ee551cbea456f5ff919009",
+   "sha256": "d95cf007f846bed24d50f835e6760d7a6198fad707f7c734deccc9790cd4b5ea",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16555,10 +16555,10 @@
   },
   {
    "ordem": 133,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-133.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-133.json",
    "total": 20,
    "acumulado": 2660,
-   "sha256": "bc0779585bf4ff6495e6200220e53883eda9d2d81285e0fad852ef4b2c5701a2",
+   "sha256": "36de4f784bcf71faa8fe8a6775dae7329ca88d72ccbcf6ecf855e87e1359ad6c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16681,10 +16681,10 @@
   },
   {
    "ordem": 134,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-134.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-134.json",
    "total": 20,
    "acumulado": 2680,
-   "sha256": "b599becaded91f23335158372b385e8132047e6250c86bdad714723ecaba1573",
+   "sha256": "32690fef1c85e93c19d23bca0ed31058a161dc5e873eaf63c1aa5a434b9e337b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -16805,10 +16805,10 @@
   },
   {
    "ordem": 135,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-135.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-135.json",
    "total": 20,
    "acumulado": 2700,
-   "sha256": "4e908da8613051137c0d6721eee090ca8e71a348e85de87c9527e0ab9cd21dde",
+   "sha256": "33f8dbbabc09a8f830a8459bec0c62ad91a11401f86469fd6c526676de8e7fe5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16931,10 +16931,10 @@
   },
   {
    "ordem": 136,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-136.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-136.json",
    "total": 20,
    "acumulado": 2720,
-   "sha256": "fdf3c71b5064dd2f9dba91e42383d37eda69e91b42dba70e77f8ef8dfc519e28",
+   "sha256": "976b235b4d3803f710787f8f5cc60b3ee0aa233e4d1f0d09a7332971002ea57c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17056,10 +17056,10 @@
   },
   {
    "ordem": 137,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-137.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-137.json",
    "total": 20,
    "acumulado": 2740,
-   "sha256": "39cc5c736913407925b4d262bc047c17674d0316ddeb75170ed41fdc9039433a",
+   "sha256": "0a678dd4b407bcda78acfe9de15a08bdf192fe2c003a957ae2b12b59c6fd616b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17182,10 +17182,10 @@
   },
   {
    "ordem": 138,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-138.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-138.json",
    "total": 20,
    "acumulado": 2760,
-   "sha256": "7cc9b90ccc0db37bceaa55f79a5809a4ad22f1a12cfcbb71b74f0a4667c0be21",
+   "sha256": "71f7951f763909c078ac6f0ec63444623199322fef24c9146208e1bf735c023b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17307,10 +17307,10 @@
   },
   {
    "ordem": 139,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-139.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-139.json",
    "total": 20,
    "acumulado": 2780,
-   "sha256": "3c350b4cc14d022d92c89ad92c625aa0e58ba59ea386b102c1d310562f7eb4a8",
+   "sha256": "22c261c2e94a3db2ac9af4e048e7281fa09932b9df7d0188150568c7b52c3da2",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -17433,10 +17433,10 @@
   },
   {
    "ordem": 140,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-140.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-140.json",
    "total": 20,
    "acumulado": 2800,
-   "sha256": "fcd0ad679d10d00b8cff93fbcc52166fca6808cedd18d50603747422ec533af6",
+   "sha256": "5ed7d389ece6999dc88c191a4406a9808b951b7f568fad6f294c021362449861",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17558,10 +17558,10 @@
   },
   {
    "ordem": 141,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-141.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-141.json",
    "total": 20,
    "acumulado": 2820,
-   "sha256": "2836fba54d768c2d3440b6e1302b697ba223bbfffff2a1603be6f60d17f9fb23",
+   "sha256": "8e8a3c32c7eb2f59a24820e95d3bd50b0015d56eeeb4ca4209bca564c2c7877f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -17684,10 +17684,10 @@
   },
   {
    "ordem": 142,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-142.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-142.json",
    "total": 20,
    "acumulado": 2840,
-   "sha256": "942163a019d5351a23b7190439bcc33ccae88b4b115fddb20c60302ee68adf0e",
+   "sha256": "2f89f144ff4a2a6ba01c185abc8fcab2a4fe90e3dfa22e1e065e56f3d911b733",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17809,10 +17809,10 @@
   },
   {
    "ordem": 143,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-143.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-143.json",
    "total": 20,
    "acumulado": 2860,
-   "sha256": "3383bd1c2bf0235917641203af3e5ad52949ece9dd7317f273b07ebf7cc5c44c",
+   "sha256": "b656fec703457b401de433d3cf1f5b6c9d65bbc71c01e40f525f58cc64992cc0",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17934,10 +17934,10 @@
   },
   {
    "ordem": 144,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-144.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-144.json",
    "total": 20,
    "acumulado": 2880,
-   "sha256": "8a91db1581547d89c96b1db44a0ab164e63e0146690cfe3bdb09724d0f090d84",
+   "sha256": "cd5fc8f1b028f8043e443d4fd711e4a6718beb5a1360a1c7e77148a1bb624d5b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18059,10 +18059,10 @@
   },
   {
    "ordem": 145,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-145.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-145.json",
    "total": 20,
    "acumulado": 2900,
-   "sha256": "06cc0128933629ac61f0ef776ea9fa608969ccf89d5d3f2a0e28157007cf3155",
+   "sha256": "6a450492a910b312f5e442cbaa5b2b537e087d7a360962f6af326644d3d02e48",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -18185,10 +18185,10 @@
   },
   {
    "ordem": 146,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-146.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-146.json",
    "total": 20,
    "acumulado": 2920,
-   "sha256": "c273bbec1dd2b67fbcebc1334fb808d2de75d425d225851325b836e69b640eac",
+   "sha256": "b41e1ad833e1345eafb3c1ded15e46cc7aab88c5704020205cb9ebeb77ac2019",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18310,10 +18310,10 @@
   },
   {
    "ordem": 147,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-147.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-147.json",
    "total": 20,
    "acumulado": 2940,
-   "sha256": "efe1384034dfd3d092ff6b5db0d7b3fd138913473b768523c46dc57534e02e6e",
+   "sha256": "3de1cfc86ee683664f5d05cb0ee8caed77778dc15ea4f02b2216067c6a8af71e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18436,10 +18436,10 @@
   },
   {
    "ordem": 148,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-148.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-148.json",
    "total": 20,
    "acumulado": 2960,
-   "sha256": "cd9104950d12a07c782ef393090632a373b2689ca8457620d5425b12d6461e68",
+   "sha256": "16fe7b6f577ef6bc5573926f0a58551a75cdb31873cf3a4fa9c4ded640259012",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18561,10 +18561,10 @@
   },
   {
    "ordem": 149,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-149.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-149.json",
    "total": 20,
    "acumulado": 2980,
-   "sha256": "e597874f4ac8051b1edf84b87179a1f6352b37ca2bbf3988ab6b8c421ded27b1",
+   "sha256": "bf51d4f937c26ef00d15f80e0cb70d3cd01867945df5a6b7349626bde7d39ff7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -18687,10 +18687,10 @@
   },
   {
    "ordem": 150,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-150.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-150.json",
    "total": 20,
    "acumulado": 3000,
-   "sha256": "e9dd24da7a8ce9d932a2daa5911416cd2c4698729240749493ebac681fa812c3",
+   "sha256": "af5a6e2e1eac2c8f1500c2c67d8a2b6663ab2e2803ecd13635da03a499b55481",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18812,10 +18812,10 @@
   },
   {
    "ordem": 151,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-151.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-151.json",
    "total": 20,
    "acumulado": 3020,
-   "sha256": "b997478893fdf628411f0e17ff35cf5e773625d7058ae4265b7306d77beeb52f",
+   "sha256": "5634cc6815e63823a3d145dbd3a09741ac285c4e5321e11ace7b60b12e12f090",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18937,10 +18937,10 @@
   },
   {
    "ordem": 152,
-   "arquivo": "saida15168/pedacos/andradepsageral/pedaco-152.json",
+   "arquivo": "/tmp/top36-saida/pedacos/andradepsageral/pedaco-152.json",
    "total": 14,
    "acumulado": 3034,
-   "sha256": "5bb779e5aadb4b63df81a3ddbfccf577d5032744be28c2b25e9b06cb816761d6",
+   "sha256": "6b048f17a23871600e890c8bdbf2d6a3ae03aa77e50d93b7504855f17f9837bb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,

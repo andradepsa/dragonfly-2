@@ -7,10 +7,10 @@
  "pedacos": [
   {
    "ordem": 1,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-001.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-001.json",
    "total": 20,
    "acumulado": 20,
-   "sha256": "f2b5920dedc61b4c9118974bfc514803e78bef733f46f8c188040db320831cb8",
+   "sha256": "2928d0ec9ab6c9f825605a913f46a86e5d7bf5889325a54620efa83c2c2a1bfb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -133,10 +133,10 @@
   },
   {
    "ordem": 2,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-002.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-002.json",
    "total": 20,
    "acumulado": 40,
-   "sha256": "b0888e6f54b12d2eaac49192ae498320d90b9e7a2fa6c7ccfe8fd7147d911a32",
+   "sha256": "7ede126226102f915015c846a4e552032da7b6577a67fa9a5239e326e1a0ced1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -258,10 +258,10 @@
   },
   {
    "ordem": 3,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-003.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-003.json",
    "total": 20,
    "acumulado": 60,
-   "sha256": "b56e823d80faa2d4cb9b7ca1a0b2b9ea9d7b8f7cfba859b29cda36b57f87a842",
+   "sha256": "8cc49ae9c2c034f38eb38f720bd55391059c81acad0a961dd5808a3630069a57",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -383,10 +383,10 @@
   },
   {
    "ordem": 4,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-004.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-004.json",
    "total": 20,
    "acumulado": 80,
-   "sha256": "a01236be36ab14a097b75052a6c3541f71028857e103a806ce7a06f90ed51d98",
+   "sha256": "b0d72b639dea2c7d5a6f1af46bfec346a6334bab907d32b7a78a15991c09f574",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -508,10 +508,10 @@
   },
   {
    "ordem": 5,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-005.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-005.json",
    "total": 20,
    "acumulado": 100,
-   "sha256": "5f239440364568c7362f78c8ef1ab958f023f4c972db310655f5d4579fad3361",
+   "sha256": "723ee767936093bb3d92de4cfaf0a9f65d86647310cf930adf4dc8b69e8f8b59",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -634,10 +634,10 @@
   },
   {
    "ordem": 6,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-006.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-006.json",
    "total": 20,
    "acumulado": 120,
-   "sha256": "60d9948fa78024de72ac12ce2b3bc4cb7fbed50e766d09f0a989e723b3d50d7f",
+   "sha256": "7d797eb10138246e579ef9a7eac319ba38c709d85c6d028dcc4f1940f6a63630",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -759,10 +759,10 @@
   },
   {
    "ordem": 7,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-007.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-007.json",
    "total": 20,
    "acumulado": 140,
-   "sha256": "f9c2650325c272131d65074ddc8204cb13a2f39b32643f2ae182550b53b5eaab",
+   "sha256": "a4c0a5957135f20d93428d2c0ba0999948918f2226130e63a1571e4f0adaeae4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -884,10 +884,10 @@
   },
   {
    "ordem": 8,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-008.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-008.json",
    "total": 20,
    "acumulado": 160,
-   "sha256": "da13132d0bc889db2126eeaec5823d5844c905a95bed2b3c01040f7a32ff3218",
+   "sha256": "805737aaa288524657ce61cab149c60902cfb8f72119d7bac1a619946a246cce",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1010,10 +1010,10 @@
   },
   {
    "ordem": 9,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-009.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-009.json",
    "total": 20,
    "acumulado": 180,
-   "sha256": "b301c9e5008889e1d02612f80ac8c09e4b288c36792eb43aa0438cb95c9a11f5",
+   "sha256": "12e66d4588fb0ae5d6095aa5d347f9c89a8d1f57830a80b28e16954b4bef4a75",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1136,10 +1136,10 @@
   },
   {
    "ordem": 10,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-010.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-010.json",
    "total": 20,
    "acumulado": 200,
-   "sha256": "b14f189b3b14c5afd6435a571596e373e987a331d9eec65a8b8f629fd6272ad1",
+   "sha256": "7cb470c70599778926131f055b84e02022b09ee4cefb59223d270fa1c2333035",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1261,10 +1261,10 @@
   },
   {
    "ordem": 11,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-011.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-011.json",
    "total": 20,
    "acumulado": 220,
-   "sha256": "f19bf86a2641048e7850913ba0e23708b1586c58dc913317e35f8d611a6376c2",
+   "sha256": "a485b8b7bf159f5bc95560a7eefbe1b823c8036b6064cb8a21c5ea6392ff4d71",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -1387,10 +1387,10 @@
   },
   {
    "ordem": 12,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-012.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-012.json",
    "total": 20,
    "acumulado": 240,
-   "sha256": "a0b07a3f2d56b7d62048e96dd2f87187012d06c8339d6d4e84ef4a4b46219d20",
+   "sha256": "628646c56dedaf16a18ea15ec7505b58316e19e2463f0a09f422a3392a2b2ff2",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1511,10 +1511,10 @@
   },
   {
    "ordem": 13,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-013.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-013.json",
    "total": 20,
    "acumulado": 260,
-   "sha256": "86cb20b9f76d3f355c837ca1c81a4d035a37aadfa41e44cdfe8ccfef1e44c5fa",
+   "sha256": "01d1212c5a354366acf3f9e680510f383b2794f8dbebfdde5cc0fb289c4663e9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1637,10 +1637,10 @@
   },
   {
    "ordem": 14,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-014.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-014.json",
    "total": 20,
    "acumulado": 280,
-   "sha256": "ae6fea83dcaf2832405ec51ff42c05277548921d42add0484ca157e2544211f2",
+   "sha256": "b48633eeff8cd28cf272a6e9b013a80b7b23363a47e6861d941f2e0c45cbb26f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1762,10 +1762,10 @@
   },
   {
    "ordem": 15,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-015.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-015.json",
    "total": 20,
    "acumulado": 300,
-   "sha256": "fdb4fe3adc945d47c2b7a80107ccc0ba4eafd486269677cf89990a5e39797587",
+   "sha256": "f8b09751bc3d9ed5c1ec07eb12901a153284ebbb2435e10459ac1e8b74c7b75f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -1888,10 +1888,10 @@
   },
   {
    "ordem": 16,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-016.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-016.json",
    "total": 20,
    "acumulado": 320,
-   "sha256": "88e10906000aaad6ecbef79ff15746a9996f83a716b051c6d876919cb5d60340",
+   "sha256": "6601420cb29eadfcea4c14d96c337c1d34737b7d687c5e1229ef3020bd6088e3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2013,10 +2013,10 @@
   },
   {
    "ordem": 17,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-017.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-017.json",
    "total": 20,
    "acumulado": 340,
-   "sha256": "d2fe03adf917ed3e55feceb03fc1e213fb4a55db042310984900eccb9bc5d38c",
+   "sha256": "14e97d1fcf0e41eeccde78290ffdad943fc55b3a361211a5f8527d3fbd322e93",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2139,10 +2139,10 @@
   },
   {
    "ordem": 18,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-018.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-018.json",
    "total": 20,
    "acumulado": 360,
-   "sha256": "79c9a5173b93b0e14df7f71da216decbabf7e38969480521192c0f9f0d0aac45",
+   "sha256": "5a81131ab1b2fb284e03b53da7899a07214d234515f1902a606ad8baae5aec04",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -2264,10 +2264,10 @@
   },
   {
    "ordem": 19,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-019.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-019.json",
    "total": 20,
    "acumulado": 380,
-   "sha256": "d6cda48ec08459be0bef1a52763e05e27a23d16b00a8afa240f54998e196dc9c",
+   "sha256": "a7def53556ce4226323b1c334b7c6af23593adfd780f6e3f617fbd7f8d5ca5aa",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2390,10 +2390,10 @@
   },
   {
    "ordem": 20,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-020.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-020.json",
    "total": 20,
    "acumulado": 400,
-   "sha256": "0437caf95b033c8a0329114f911727ef5893e365f2cb8adaf12c10e272955c79",
+   "sha256": "42cf002eb25598aca10bb85e48daefd45c36f075ead8e65c11f30be947fe9d2d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2514,10 +2514,10 @@
   },
   {
    "ordem": 21,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-021.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-021.json",
    "total": 20,
    "acumulado": 420,
-   "sha256": "7d0fbfccf31a5ab8c63f6a3e48a77594f284ebccf7e4250f99d7ae60062f0cfe",
+   "sha256": "809843b7768a254c41e882626737bf621c6ce032d6899f3e3422677d8f513112",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2640,10 +2640,10 @@
   },
   {
    "ordem": 22,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-022.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-022.json",
    "total": 20,
    "acumulado": 440,
-   "sha256": "05bada214f0e5ebd191c9c587a686687e4d7bb83dcaf74a1108c0fa2ce075c3d",
+   "sha256": "d528df0b222abc092a6816dbd38810a745a29b8ee77cfb22ec48c6852332eebf",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -2765,10 +2765,10 @@
   },
   {
    "ordem": 23,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-023.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-023.json",
    "total": 20,
    "acumulado": 460,
-   "sha256": "8a27c30297d658c09cc8a76e147fb163144386417feec1039c99dbc33b45f281",
+   "sha256": "ea864177e0d65764d9e12db75460472c8524025f4d0c7dbd76579732de17fdf9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2891,10 +2891,10 @@
   },
   {
    "ordem": 24,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-024.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-024.json",
    "total": 20,
    "acumulado": 480,
-   "sha256": "73fa2bd325c04fba9499b3cab3fe1e81872d5fd5278013e207606b8c8339104a",
+   "sha256": "7cb998a283ebbce92aefb2aa757d592e0ca84a7b14110b3bc84afbf7f574eb17",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3016,10 +3016,10 @@
   },
   {
    "ordem": 25,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-025.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-025.json",
    "total": 20,
    "acumulado": 500,
-   "sha256": "137df341d30781cfccf7fc21174915fca18e633d313864f69b2178e104da5e30",
+   "sha256": "65cb71e1af38e02abf1aece35335b0dbef61dc45d948e9f854647dbb86915850",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3142,10 +3142,10 @@
   },
   {
    "ordem": 26,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-026.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-026.json",
    "total": 20,
    "acumulado": 520,
-   "sha256": "f9a63352eb424d17a0842655ffb08fda952cddc3becef25910405de52aa919d7",
+   "sha256": "d642154e57a739aac1df3d637b31eecdd77afb17e75835a498113423521e9e83",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -3267,10 +3267,10 @@
   },
   {
    "ordem": 27,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-027.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-027.json",
    "total": 20,
    "acumulado": 540,
-   "sha256": "1bb0fdee39db8c7fabf8b302583e94cdca76ff300db97aae5d6c81b816f983cc",
+   "sha256": "07cca3c5c15a07b4c90ec580accc35ba069b9820bccebd476dfd914869525ec4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3392,10 +3392,10 @@
   },
   {
    "ordem": 28,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-028.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-028.json",
    "total": 20,
    "acumulado": 560,
-   "sha256": "8c316f4654c6cd674d66977188c28f3a33a0903984ee99b89b297c9e694ef69e",
+   "sha256": "dff4ae5d5cbcbcecb121e11afbea9af599de9e4659838ef55c63ce0874cb595b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3517,10 +3517,10 @@
   },
   {
    "ordem": 29,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-029.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-029.json",
    "total": 20,
    "acumulado": 580,
-   "sha256": "d5aa023c7c22c4c469ae1326a99c89b92b453151c767ddc4d7513841f601a66f",
+   "sha256": "07f0c5670a7bf5172a61e3c26d63ccb6c38f398cb40f584f2b98ac790dc68fe6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3643,10 +3643,10 @@
   },
   {
    "ordem": 30,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-030.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-030.json",
    "total": 20,
    "acumulado": 600,
-   "sha256": "ff210bf858d7069891499aa73fb3ef6bd49811a2bf16d7d2a5fbf3971bdf7059",
+   "sha256": "d44657705b65d7643c0726c6114221dfb7ae8e9f5ccc483347636adf41817653",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3768,10 +3768,10 @@
   },
   {
    "ordem": 31,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-031.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-031.json",
    "total": 20,
    "acumulado": 620,
-   "sha256": "f211a132441de6c9f23f1f49f2bdd70bfeb556a0a14b15216fbdfe9cb355b73a",
+   "sha256": "18cd8545dc32c5573a522ae09ea28a083c81bee06ee0481892a671fd12040a4a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -3893,10 +3893,10 @@
   },
   {
    "ordem": 32,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-032.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-032.json",
    "total": 20,
    "acumulado": 640,
-   "sha256": "beac1a4658a74d970742da6cd12a129dfd38521bb9a0b133391c373d11e53945",
+   "sha256": "29f1fd4b131dc76607ebda96df6260bc16f691ad25c00874b3a48cd4415e4c7b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4019,10 +4019,10 @@
   },
   {
    "ordem": 33,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-033.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-033.json",
    "total": 20,
    "acumulado": 660,
-   "sha256": "d0d795da9e769f34bbd82a6ad514a7347b9aa3e42c8161a5e5330b6c3d104a29",
+   "sha256": "0af4e9bd3e3ab85b74105d7c24ee6b0aac11d5273cb709e3a37f4d85ffebdb93",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4145,10 +4145,10 @@
   },
   {
    "ordem": 34,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-034.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-034.json",
    "total": 20,
    "acumulado": 680,
-   "sha256": "525e4ac3e79b94dd8c5babda0d09ab838cc8cc2498073a4ec2bf939c32884041",
+   "sha256": "8430c8237bc71b1a554e291ad37050be7055d76cffa64acf1ff4e0092ebc21ab",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -4270,10 +4270,10 @@
   },
   {
    "ordem": 35,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-035.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-035.json",
    "total": 20,
    "acumulado": 700,
-   "sha256": "d1fdbfd7ea46a17ad1afd4e92d9c610973f1e9fc6e6e888f5e069ff8d0cf7d40",
+   "sha256": "efd8138be1eef6074aaac5143d8baa618a884aeb6b1d8c2a8deeb2f6e7b9064e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4395,10 +4395,10 @@
   },
   {
    "ordem": 36,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-036.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-036.json",
    "total": 20,
    "acumulado": 720,
-   "sha256": "e9caa561466b307893267779ff9cc01102b2e386c9bdf722bc3df895c495d148",
+   "sha256": "d88762b566173d9d3f95bc580a08fa4d838b805fe2a02aa6b5a094a35025e10b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4520,10 +4520,10 @@
   },
   {
    "ordem": 37,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-037.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-037.json",
    "total": 20,
    "acumulado": 740,
-   "sha256": "21428024ee355a3767661a143011a191191bbdb05221b9e19913e4eca7b11a3b",
+   "sha256": "36d6e3a3ab40ce42ac899b3a6d3d51c29c241bdacd02611e854f3a5edaaf2de1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4646,10 +4646,10 @@
   },
   {
    "ordem": 38,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-038.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-038.json",
    "total": 20,
    "acumulado": 760,
-   "sha256": "2b812d0e7ae2647e61edf746acaabb468db05fc2ab9cc4da9b979bca6bb4fe5e",
+   "sha256": "6b7c2508176f064f82c5c15e9fc6ed1baac53fd51dea72cf74e3226f23319cc8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4771,10 +4771,10 @@
   },
   {
    "ordem": 39,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-039.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-039.json",
    "total": 20,
    "acumulado": 780,
-   "sha256": "458b036ead008fa0af39f9f9e5e396a3f7f7fc1b7cd942193b83f81805432580",
+   "sha256": "885e567f74aab1aed9a0bc42a28003b3d94fa9e5c8ea80ea1254fe5d58cd0937",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -4897,10 +4897,10 @@
   },
   {
    "ordem": 40,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-040.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-040.json",
    "total": 20,
    "acumulado": 800,
-   "sha256": "cee7f598ddbeb5390b03ccd0838c9cda64689ebf0941ba03b56de9b509f495cc",
+   "sha256": "d1df36e75bc53fbb001a233c0ffa9748f5c319c6f88973ae82de5959ca63259b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5022,10 +5022,10 @@
   },
   {
    "ordem": 41,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-041.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-041.json",
    "total": 20,
    "acumulado": 820,
-   "sha256": "af2b6a6c9da4c25d7e07a2507a1155a6fb3513e4d1e1e6cac1a86cdabdbc6dbf",
+   "sha256": "a0268aad40bc6151c7e4ff99940be9a6a8126a3eb7eecf3e47aa9229c8f7f879",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5148,10 +5148,10 @@
   },
   {
    "ordem": 42,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-042.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-042.json",
    "total": 20,
    "acumulado": 840,
-   "sha256": "5d36b1ae5bd73539df2aa3ab201dfe7f313b19488760b4b20bb6cfafe6b7d7cb",
+   "sha256": "2d906cedb7de859c505c30ee8040a22f6fd38b59a6fcbd91ac09c40d995ce790",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -5273,10 +5273,10 @@
   },
   {
    "ordem": 43,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-043.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-043.json",
    "total": 20,
    "acumulado": 860,
-   "sha256": "88dd8d8ed0aee7c23ac402807aa176b6575749e9807f43cc6e0291319f94e87d",
+   "sha256": "10f5fe3af7d7f1557e2d298075bd11501e6a7ffb50df0c0e9d2f4fff3367ee7f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5398,10 +5398,10 @@
   },
   {
    "ordem": 44,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-044.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-044.json",
    "total": 20,
    "acumulado": 880,
-   "sha256": "ed3285d65cb64b074de97d2986ec5eb255ec73a1090d03decfeed6a9a0de7314",
+   "sha256": "3854be23ab59901c7628dc90d69d7947b879356418a4b6e6da300f859093bf83",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5523,10 +5523,10 @@
   },
   {
    "ordem": 45,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-045.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-045.json",
    "total": 20,
    "acumulado": 900,
-   "sha256": "a8644563a550f7e41b629e668bd87d22ad4701bf31cc3f2abd85854544628e88",
+   "sha256": "8053c39f560f4f97dec15375316459ba2ef7142b5a1811e6c6b86e6392d557bd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5649,10 +5649,10 @@
   },
   {
    "ordem": 46,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-046.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-046.json",
    "total": 20,
    "acumulado": 920,
-   "sha256": "773d566335f8f319d1648624e3e27e645bd380065b91219921b5e49a90e1ac43",
+   "sha256": "9f219b2e9aecd56deb8ed67a24840b5fd8ebc5b27528992c3ee620bd940db63d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5774,10 +5774,10 @@
   },
   {
    "ordem": 47,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-047.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-047.json",
    "total": 20,
    "acumulado": 940,
-   "sha256": "bdf63ae29a6fee41ad0085a8084706f859854092e5529593b047bc053d5869e2",
+   "sha256": "f941fd1594b29bcb8fe78333eaecf7ef820cd016d1ab06508fe78a860fc3d2fa",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -5900,10 +5900,10 @@
   },
   {
    "ordem": 48,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-048.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-048.json",
    "total": 20,
    "acumulado": 960,
-   "sha256": "654f70099d7a7587263c530ae00ca617da3c9807c4dc35a609f97ccf5e7c1381",
+   "sha256": "e3be68f1b0710852b4870837831a81732cca5760dbc7c87600d4ba12f8a13507",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6025,10 +6025,10 @@
   },
   {
    "ordem": 49,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-049.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-049.json",
    "total": 20,
    "acumulado": 980,
-   "sha256": "a676557037c8c6139d090c267808f9ecec56e2d97acd82689806012dc15d6b6c",
+   "sha256": "66a5328935c0c9619cd5ef9be7719474ab232ccdfb068523acc67930355fd9ba",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -6151,10 +6151,10 @@
   },
   {
    "ordem": 50,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-050.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-050.json",
    "total": 20,
    "acumulado": 1000,
-   "sha256": "5437027789c6e707f4cb6195b6f50c894319fdfe695426c91b98fa6e4f076b3c",
+   "sha256": "d14f1bd4608bff55625906311b96063fc2b7a40641c788b781cb23f05c683268",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6276,10 +6276,10 @@
   },
   {
    "ordem": 51,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-051.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-051.json",
    "total": 20,
    "acumulado": 1020,
-   "sha256": "01a22df2c8cfe57b50c33b452ffc80a588732b2120059e8983ec59ecb53d7024",
+   "sha256": "7f958edbbb03fd9948437eb0f66b0a2d6e966cc5c7c2ef22e543e5b33bdcb0d1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6401,10 +6401,10 @@
   },
   {
    "ordem": 52,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-052.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-052.json",
    "total": 20,
    "acumulado": 1040,
-   "sha256": "9024de6d05cc52b657283550a750b7c50db60fe99de68886c2ec875ed5ec9a32",
+   "sha256": "bd09e338144c35f3fe36726f4262a8ca50c7725dfd70d2c403ef17a07d625075",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6526,10 +6526,10 @@
   },
   {
    "ordem": 53,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-053.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-053.json",
    "total": 20,
    "acumulado": 1060,
-   "sha256": "7bb7269bdb9417a9b73c246d5ecdc30bd7342c2d0a67d5fe34369b5e3b7ad618",
+   "sha256": "26fbecda7e8f927d48014302dce83b6afb486b2a06d23a5b22e791b1c903f6d7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6652,10 +6652,10 @@
   },
   {
    "ordem": 54,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-054.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-054.json",
    "total": 20,
    "acumulado": 1080,
-   "sha256": "577a1cf9176730bba6b36f80b28f5034202ac1540267cc58d931d88098098955",
+   "sha256": "5d9b9777f6e157f91bade882ea696b84d9cf787c95c0b6ee54b17c49ab50290a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -6777,10 +6777,10 @@
   },
   {
    "ordem": 55,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-055.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-055.json",
    "total": 20,
    "acumulado": 1100,
-   "sha256": "9ed105fa7a5fc184e3cb81dbce27a93944df690a07ad6a847e2eb6474bcae26e",
+   "sha256": "95962b411addf4ac731a6b3fa5cb74d86718bb06d49dda4f4e92826415c41281",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6903,10 +6903,10 @@
   },
   {
    "ordem": 56,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-056.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-056.json",
    "total": 20,
    "acumulado": 1120,
-   "sha256": "60021804e41d187ca64fbf1f736a907185862344756a3dbd8c8f05a2fea8b09d",
+   "sha256": "5dd3d575b6e74624673449359fd42365c7ecdc5d2d61749d4d831ca5ee614aa0",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7028,10 +7028,10 @@
   },
   {
    "ordem": 57,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-057.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-057.json",
    "total": 20,
    "acumulado": 1140,
-   "sha256": "d95c62e17e5fe963441e3b37902c5bd978d4207649b8775eca84c4c5a00bd551",
+   "sha256": "d4a7994e2351480452cf5940448d401cc7d34655ae280e0ee2f9a20a36b9e5b8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7154,10 +7154,10 @@
   },
   {
    "ordem": 58,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-058.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-058.json",
    "total": 20,
    "acumulado": 1160,
-   "sha256": "0616da69db2516aeeda0078262611cfe6192916895ae58a94b64909520d84282",
+   "sha256": "b28d6a78acfb241989db95106ab96406830ec55e2282c31c660e8b9705928912",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -7278,10 +7278,10 @@
   },
   {
    "ordem": 59,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-059.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-059.json",
    "total": 20,
    "acumulado": 1180,
-   "sha256": "2b6c2edd87735253898b7ea97dd46f25f24704e4a2db14659d7687f0a2324447",
+   "sha256": "35310aa76fb9357ae544e9950c4c99356f7d0cc82f8033f5320c47c4c858cf58",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7404,10 +7404,10 @@
   },
   {
    "ordem": 60,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-060.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-060.json",
    "total": 20,
    "acumulado": 1200,
-   "sha256": "b5ac9b07b1e5b3d3f595978a8fd7f2e169f3ced9fb29bc6439d9f26b3f72520b",
+   "sha256": "268f959761a3a5deb72cec784772d670d27501fbf001abd730089f68232b423e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7529,10 +7529,10 @@
   },
   {
    "ordem": 61,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-061.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-061.json",
    "total": 20,
    "acumulado": 1220,
-   "sha256": "1c51897a3ca0176066a9c8c9ebec6483fce01548fd23207e558332b9eae56b19",
+   "sha256": "d0094a30a57f56879afdb84f19d12197206635978d66c7295b4f17df3fbee5b6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7655,10 +7655,10 @@
   },
   {
    "ordem": 62,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-062.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-062.json",
    "total": 20,
    "acumulado": 1240,
-   "sha256": "51abddaf985b0173fdebc0fea68261704237438f65ffbec1b071191fb8b1077e",
+   "sha256": "9a220899f592ce898068551496a7bad37c3c5f330a8aaf2af65e05e5c0b30380",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -7780,10 +7780,10 @@
   },
   {
    "ordem": 63,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-063.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-063.json",
    "total": 20,
    "acumulado": 1260,
-   "sha256": "341ca91d061b31c550f361a75ed8fe2a20a2b41eb4a9cddf5083a2c22ee13ce4",
+   "sha256": "691afffca1bfeda52e42ad60dbd22a56818271e4d2331b0bf428b303dce409b1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7906,10 +7906,10 @@
   },
   {
    "ordem": 64,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-064.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-064.json",
    "total": 20,
    "acumulado": 1280,
-   "sha256": "b2096f7a8e298ee25bf2f31cbc4470805b6113d67542d6cf4f0838e7b1d5ed9f",
+   "sha256": "92adb2a35506b0e04167db5e19dae24654d60060eb42ba06f386fb2ba41becca",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8031,10 +8031,10 @@
   },
   {
    "ordem": 65,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-065.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-065.json",
    "total": 20,
    "acumulado": 1300,
-   "sha256": "eee7556957334915e1f190076d819b5e70f420f95241991bf31634d73631e6f4",
+   "sha256": "a27eeb31c36c6751aa7a3080fa7d16b2bc64b503ba3e35d90cb5ab79ad5688a5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8157,10 +8157,10 @@
   },
   {
    "ordem": 66,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-066.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-066.json",
    "total": 20,
    "acumulado": 1320,
-   "sha256": "1025cd32852321aab14ac81b035cb137b0d2f36d8d26b536e342a21201ab5ed2",
+   "sha256": "67a24c0b2167f3e7695df224efee1b2daf5e788bf070a3999c8ef75bd77390a9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8281,10 +8281,10 @@
   },
   {
    "ordem": 67,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-067.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-067.json",
    "total": 20,
    "acumulado": 1340,
-   "sha256": "44ecbef128bfded1dbe923166295a444baa8c351a43bb445fe1b255e1e7457ce",
+   "sha256": "0297f157b4fd92df0409295f87a7b715c19915500eddef0cb8ef3986452eb344",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -8407,10 +8407,10 @@
   },
   {
    "ordem": 68,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-068.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-068.json",
    "total": 20,
    "acumulado": 1360,
-   "sha256": "88c5393dada301eea4b9b543472d245d29b9a55ad498e2b74846eb3c366d3392",
+   "sha256": "940126181a0e8624863e8ecd3842bb94564364302e6229c8f5ba659b09f721c5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8532,10 +8532,10 @@
   },
   {
    "ordem": 69,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-069.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-069.json",
    "total": 20,
    "acumulado": 1380,
-   "sha256": "ec38bbd315aa9cc82f33e5c4f94d130859fb5c413dd245e8d1222a73dfe95721",
+   "sha256": "0d541db86835a964e828121c8db96375a36888a32a65f4d0a4f28b84844b1c44",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -8658,10 +8658,10 @@
   },
   {
    "ordem": 70,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-070.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-070.json",
    "total": 20,
    "acumulado": 1400,
-   "sha256": "79b953254f1d67e1489fa7919efa046b8a720f695ef179d7fa99f17fac4eaf40",
+   "sha256": "0e8d07bb574df36e786a46f1f4659b51696029bb22210dd6e9134f4f9314012c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 4,
@@ -8783,10 +8783,10 @@
   },
   {
    "ordem": 71,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-071.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-071.json",
    "total": 20,
    "acumulado": 1420,
-   "sha256": "93d8acf5cc9a6af6bfe5bf72fea45ea0ab98161de137b645dff7b851bd97b593",
+   "sha256": "76b493d41755e69bcd761ee1ff66611edefc1ee8bed3715a3f1ec427ccb7d41a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -8909,10 +8909,10 @@
   },
   {
    "ordem": 72,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-072.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-072.json",
    "total": 20,
    "acumulado": 1440,
-   "sha256": "20aee5ba2dc4c63c14acb485d57bcef9b5b34b6cc9cee1fd568a72c61888afde",
+   "sha256": "5e29cdc8e62f554c701d9ac8937c31d7dadd8510ca913667c20012a0e281de0f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9034,10 +9034,10 @@
   },
   {
    "ordem": 73,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-073.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-073.json",
    "total": 20,
    "acumulado": 1460,
-   "sha256": "2b139e558a89fafea53e87eac50186dde791e342770ef7468708a60fa47f3bcf",
+   "sha256": "0d4a4cf5911c9fb95eb484f730538c1ccf02077708f104a61281e4a640ad8b57",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9159,10 +9159,10 @@
   },
   {
    "ordem": 74,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-074.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-074.json",
    "total": 20,
    "acumulado": 1480,
-   "sha256": "ae842249c8f971ce687ea61f6604b42a7e4bc6e862bee11ffaf046e7692aed96",
+   "sha256": "538b23c95eec64166a7da85dd9b20ddc552fdc177796adf8abee44fd0d9392c0",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -9284,10 +9284,10 @@
   },
   {
    "ordem": 75,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-075.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-075.json",
    "total": 20,
    "acumulado": 1500,
-   "sha256": "1b9a17826904ba55ea50a8b62e444605c85ea5508219b17a6c0235081ce0dcdc",
+   "sha256": "d8d036e87595723a75f39d727627b0c12a9d04fe52e1eccede2b6197d111c5c4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9410,10 +9410,10 @@
   },
   {
    "ordem": 76,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-076.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-076.json",
    "total": 20,
    "acumulado": 1520,
-   "sha256": "fea560f616b6f2b2086f0acb5b6f5ba1f5e6739a9b1cf6b24f3e666ca78fd440",
+   "sha256": "c74ce55ba4f372cd9c71b81845844d4611b26f10cfa3a8c48c16b6500aebe60e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9535,10 +9535,10 @@
   },
   {
    "ordem": 77,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-077.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-077.json",
    "total": 20,
    "acumulado": 1540,
-   "sha256": "cd2f52838cbbaae22abf8bc97786953f1b9d3b1b32586ef3103642bb4a1a65c5",
+   "sha256": "715fa8636432507e37349974d26496d0faf8ea44338f2975895368756bd9e4e4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9661,10 +9661,10 @@
   },
   {
    "ordem": 78,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-078.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-078.json",
    "total": 20,
    "acumulado": 1560,
-   "sha256": "1e0b45dd66093beab663dda3746258b74be4f278fe031a95da2a98379a48b603",
+   "sha256": "fd0c2c7df9c511409419074bead69f4fcf59eca24ba76ac98bbb5eb64078a352",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -9786,10 +9786,10 @@
   },
   {
    "ordem": 79,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-079.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-079.json",
    "total": 20,
    "acumulado": 1580,
-   "sha256": "768b4aa4bf8dad0a8e64c7a934aa7a9b60c96d804601e2b65479dc23d184562f",
+   "sha256": "ce77eafe83e1c481287e949d6fbe2ee2de444e453ca4493c4a4fae1241c3cc5c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9912,10 +9912,10 @@
   },
   {
    "ordem": 80,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-080.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-080.json",
    "total": 20,
    "acumulado": 1600,
-   "sha256": "c4393d1662357222d1f82e2602c1d1652de11a9ec8c8109eabc5fe47990db442",
+   "sha256": "9e7e1377f54cb21384299f2d0acdd1e44492fa96aac1ffbf836b5fa601f21edf",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10037,10 +10037,10 @@
   },
   {
    "ordem": 81,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-081.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-081.json",
    "total": 20,
    "acumulado": 1620,
-   "sha256": "50438d396f2475fff95287fe35545b3b7adc27d9810f62d293e4acf0c1fe97ef",
+   "sha256": "524cae5d30b292aa0c5af5e5f90e971ddebfa44fb3fef6121005f8fcdff576c7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10162,10 +10162,10 @@
   },
   {
    "ordem": 82,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-082.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-082.json",
    "total": 20,
    "acumulado": 1640,
-   "sha256": "476192f2c2e9e51007ea208e256bd83465e4350b5c4283a53ef57e75d2a7ed52",
+   "sha256": "e4cb9ec6b5b31ff9c9550fdfa5ee642f4af2550832c3129ffd67f27102aa0f6c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10287,10 +10287,10 @@
   },
   {
    "ordem": 83,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-083.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-083.json",
    "total": 20,
    "acumulado": 1660,
-   "sha256": "4f8757e946cd8f9fa28dd23fb64eeff614629433e89445d7d9e6f9093a2197fd",
+   "sha256": "e9374b0820286cb9569b9a427adb4f99fc59b9d124bbf36b04562de091dbe0aa",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10413,10 +10413,10 @@
   },
   {
    "ordem": 84,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-084.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-084.json",
    "total": 20,
    "acumulado": 1680,
-   "sha256": "475673c6e1d004df39876fc07cc1d0575d74e32c628e9f155a7eebee3b848b19",
+   "sha256": "cfc55b897a3a07a46c2a80b538ba1dffe65056e80b24e0f2399846ed13ea67e1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10538,10 +10538,10 @@
   },
   {
    "ordem": 85,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-085.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-085.json",
    "total": 20,
    "acumulado": 1700,
-   "sha256": "862e367f1938e692ce211d3c3c324315d5b9d3f7191d4c6730eecacd2f563a2e",
+   "sha256": "c78764cc94359ff984a28792970ce654409ba0027779344193b09d814f5495ac",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10664,10 +10664,10 @@
   },
   {
    "ordem": 86,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-086.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-086.json",
    "total": 20,
    "acumulado": 1720,
-   "sha256": "c4e3ef572264009ca6b4c3f6b241579510404ca2d70ab173b147c3d8c94d1ed0",
+   "sha256": "bf2553113e09e31feef500d1f5d5b1e4dac0f0a6b1c8878a6d9c3d7d557e3e6b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 4,
@@ -10789,10 +10789,10 @@
   },
   {
    "ordem": 87,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-087.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-087.json",
    "total": 20,
    "acumulado": 1740,
-   "sha256": "5aeccf0cdffe57f2579b26e76b9b6718e881ce0550c80e0e91fd7b355a488283",
+   "sha256": "8dfbc4e0e1e75086291f128361ef63117ad3b5ce794673c9bf4a560bb7e2a289",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10915,10 +10915,10 @@
   },
   {
    "ordem": 88,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-088.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-088.json",
    "total": 20,
    "acumulado": 1760,
-   "sha256": "5bee6672c335df88efac82d4cc9315a30cc77d2e698c1a0551eb85cacc66d2fb",
+   "sha256": "2b9e2f4aa28e81285105cf02d832eecb2caca259f7a88e53f88c160e8d83ece1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11040,10 +11040,10 @@
   },
   {
    "ordem": 89,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-089.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-089.json",
    "total": 20,
    "acumulado": 1780,
-   "sha256": "fd219a6bb96ed73b9ab156d00101c00a814c72a52db26a6c5980aec84010d75a",
+   "sha256": "9b7c25eee4a93d9a35d311a7408db0fd885cd2894aa431db850a8d8255830f3f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11165,10 +11165,10 @@
   },
   {
    "ordem": 90,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-090.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-090.json",
    "total": 20,
    "acumulado": 1800,
-   "sha256": "463ef6977050e59b4f03434e1e6980041cf6bcddc0fbc7eb940acb5ca7c7cfef",
+   "sha256": "9d5d911eb13d20872f296822821a397e01e562f4cc15774b60535849e72469a4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11290,10 +11290,10 @@
   },
   {
    "ordem": 91,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-091.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-091.json",
    "total": 20,
    "acumulado": 1820,
-   "sha256": "46861d7136b5ae19345822d1200324e4dd5a5af722d660396094b76f6f083c28",
+   "sha256": "c520acc685a93842eb2ecc8a14e921366676b8d2a2f1e82cb0beb7cda5fa2f54",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -11416,10 +11416,10 @@
   },
   {
    "ordem": 92,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-092.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-092.json",
    "total": 20,
    "acumulado": 1840,
-   "sha256": "295b169de3efb1c2c88dc9de57f04ce1a3c9fccd5318e651d996956bd356d804",
+   "sha256": "039cccef451d893fb8f24eb9f4e70ba806ff82fa85f77033adcffd5cb14bb581",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11541,10 +11541,10 @@
   },
   {
    "ordem": 93,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-093.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-093.json",
    "total": 20,
    "acumulado": 1860,
-   "sha256": "9248f650e95762126d8b92f689004fa688e5134f7e8e9e2468491a1ce932373b",
+   "sha256": "8745b12d9bd923828b5fb84ae121463d3c513adcd01314e70be7d4895b274473",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11667,10 +11667,10 @@
   },
   {
    "ordem": 94,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-094.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-094.json",
    "total": 20,
    "acumulado": 1880,
-   "sha256": "3add9ee3094a25109bc63b7074eb2b7a5df31b2a0cdf129ea5ac8b2b624515ec",
+   "sha256": "8daf080bd9b2e0313c53c5bc64259854db3671cc6ed093bc09cb82b2c4acc8cf",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -11792,10 +11792,10 @@
   },
   {
    "ordem": 95,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-095.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-095.json",
    "total": 20,
    "acumulado": 1900,
-   "sha256": "59d9cefd10d81b442ba03de0e6a0beee6b7dfd4ae56ddabe3d30e09b34c74832",
+   "sha256": "9e4b679b7a71f666d2e4493a8597e5b403099468cbd75bc2f434919780ec13bb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11918,10 +11918,10 @@
   },
   {
    "ordem": 96,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-096.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-096.json",
    "total": 20,
    "acumulado": 1920,
-   "sha256": "4059d63dd68f4d28170e99fe5dd8aca8fd8b44a00cdd1bc728c158a8ad29d34b",
+   "sha256": "e8be9b5eb1e1a66fc3d5438c328b62bb6cf5195b50e083e832033f83979d9061",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12042,10 +12042,10 @@
   },
   {
    "ordem": 97,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-097.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-097.json",
    "total": 20,
    "acumulado": 1940,
-   "sha256": "26a44ff16366064102b1018fe3c4f28e5146cea51f2f4391f4c24ed7d155b5dc",
+   "sha256": "98f8d49102b6f2b7d3bc2362bba59fd82bdbd0122fa5fc3a46719565d184572c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -12168,10 +12168,10 @@
   },
   {
    "ordem": 98,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-098.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-098.json",
    "total": 20,
    "acumulado": 1960,
-   "sha256": "7b808acfb6ddbc124e7951134ffe1eccc6b751cda84c8d8a9f22015dbf185ac8",
+   "sha256": "0a03046b0679d83804bb89e9cee512b34448100cd710676d2f63039e625c63de",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12293,10 +12293,10 @@
   },
   {
    "ordem": 99,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-099.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-099.json",
    "total": 20,
    "acumulado": 1980,
-   "sha256": "94569bcc626079d5671a71471069f5c1c0e4d289239a0ba1e5afc6aa6b2f2df4",
+   "sha256": "ba70015beccfa1161bc7fecc2ae57c94768574d6e371a1a7ea2c5cde01da53ac",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12419,10 +12419,10 @@
   },
   {
    "ordem": 100,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-100.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-100.json",
    "total": 20,
    "acumulado": 2000,
-   "sha256": "f29603944b4e12c6f309da7e3353266edb00b13d5a0f1a2c64753e584fb96242",
+   "sha256": "1daa83bf04b8d679d0ef599097317ee68017b496e2fec557429cbc69f1b1d3f1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12544,10 +12544,10 @@
   },
   {
    "ordem": 101,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-101.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-101.json",
    "total": 20,
    "acumulado": 2020,
-   "sha256": "0a777548bf29f73be25ef102fb951c623c0b2c506b70095d9bae4920148aae5c",
+   "sha256": "45e6d42d87234f4814b50ace166ffca8e2bb753d415aaf6ed7f94fb45b2caaf9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12670,10 +12670,10 @@
   },
   {
    "ordem": 102,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-102.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-102.json",
    "total": 20,
    "acumulado": 2040,
-   "sha256": "b8dd61a13ee393dc54a18cc70533f04c3555e79b0480ca59195ed1854ce2c034",
+   "sha256": "86db08f9d93f3b4c55ad767ddc815998618773064f098b9542cd9f76c780f5fa",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -12795,10 +12795,10 @@
   },
   {
    "ordem": 103,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-103.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-103.json",
    "total": 20,
    "acumulado": 2060,
-   "sha256": "5ad00fc98d25595261953d72fcd52ee8e8291ede8f94951e93ffa14fdaf8a32b",
+   "sha256": "6c38968dfcb2a50f4589090495e0bad3c6aa5a00e2cb5b4bac3c13b47d422079",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12921,10 +12921,10 @@
   },
   {
    "ordem": 104,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-104.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-104.json",
    "total": 20,
    "acumulado": 2080,
-   "sha256": "cded630564279d23df5e30a08f7218c6e0a6c2773dc010487126672b66088201",
+   "sha256": "b448fbcd2e7210cfbdea023a0a693ed40373936115f8b1953df3d30192486c82",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13046,10 +13046,10 @@
   },
   {
    "ordem": 105,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-105.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-105.json",
    "total": 20,
    "acumulado": 2100,
-   "sha256": "fa6fc4216ff49eb283c414b857801b8a8e53268b4168aedbd15e9f5e774c6c1c",
+   "sha256": "47bc218573cefefe797931b33283580b11db8d59348bef832ef3156b9d64ca49",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13171,10 +13171,10 @@
   },
   {
    "ordem": 106,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-106.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-106.json",
    "total": 20,
    "acumulado": 2120,
-   "sha256": "c10231435fdbb1abc094cd44365e33456f8d63a2f6de2922b2c75b4e4defe29a",
+   "sha256": "5a09a6f59914e142e2383b45e1f5915cbf432bbbdbcbbd8acc63e270a3e54cea",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -13296,10 +13296,10 @@
   },
   {
    "ordem": 107,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-107.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-107.json",
    "total": 20,
    "acumulado": 2140,
-   "sha256": "6422fb102f714fdbdc7597d3530cdd688f22259321d98814a3c1b45c2169ccfd",
+   "sha256": "cbc0324e3e692cd35dbd78133aa2a094ad344f5248463cfc1a74b2a05fea2c47",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13422,10 +13422,10 @@
   },
   {
    "ordem": 108,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-108.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-108.json",
    "total": 20,
    "acumulado": 2160,
-   "sha256": "89fbc76e7e6481dfed46c43514fb659da55d19b77a0b55ffd2ef0ea248ff6cc5",
+   "sha256": "313c8411caa34a52476585039652f56f471f8cc467f9f8a26e455d67e92a6129",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13547,10 +13547,10 @@
   },
   {
    "ordem": 109,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-109.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-109.json",
    "total": 20,
    "acumulado": 2180,
-   "sha256": "b211c302e99f2bc77e7616dec285a6082b0cf1098831a74e3b632b92dff701a8",
+   "sha256": "e26dc6399a891c7705c976ebd2bad982c07db5ff18d38630cf960efbcab03ac7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13673,10 +13673,10 @@
   },
   {
    "ordem": 110,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-110.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-110.json",
    "total": 20,
    "acumulado": 2200,
-   "sha256": "232aa87995a52afbd5b75c70a9c10347325851120d531705ac4617f6a15908bf",
+   "sha256": "1bca12235d5248cbcb0d8869c9a3fc1212823dcd918f2e97adcc85eac3aa4843",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -13798,10 +13798,10 @@
   },
   {
    "ordem": 111,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-111.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-111.json",
    "total": 20,
    "acumulado": 2220,
-   "sha256": "3af364825c5225784b2c2013b8242ef67a40d95218ecafd13962a4da799edc38",
+   "sha256": "f05805e50d8b30534ab9952a8ce4affc9bd9adccef51280c40db06af3e0f6dcd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13924,10 +13924,10 @@
   },
   {
    "ordem": 112,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-112.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-112.json",
    "total": 20,
    "acumulado": 2240,
-   "sha256": "41387369418fc0f4b98a94497236b0d3f4e73c51127853518b02e716f0685961",
+   "sha256": "83f6c664ecc63feb5f1760f7de6bf9aef1b12a7bf84fee4924f974fe4acb4e85",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14048,10 +14048,10 @@
   },
   {
    "ordem": 113,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-113.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-113.json",
    "total": 20,
    "acumulado": 2260,
-   "sha256": "7a4931517c9c5e2123813416448fd9deb19ac0aa38b00a415224244445d4f00e",
+   "sha256": "b96700d06e409983355b68b734cf4fbcfa4a8f21f42ab86fa4dac9f8632b0cf8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14174,10 +14174,10 @@
   },
   {
    "ordem": 114,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-114.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-114.json",
    "total": 20,
    "acumulado": 2280,
-   "sha256": "9ee3ae726feafcfb7c8526f67f9d38ba8da2f64a3527caffc50ba3d0fc417902",
+   "sha256": "aa49eefb9ce4494dd9c174c352c9992920f8f571dc27e86b392afa2fca3dc56f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -14299,10 +14299,10 @@
   },
   {
    "ordem": 115,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-115.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-115.json",
    "total": 20,
    "acumulado": 2300,
-   "sha256": "ea6acf5102aafc7732ee06f7f2dc2f8208cf183c0d9c1272728ffd75b5ddefb0",
+   "sha256": "caf78fde4ccb1879598572a07ebda35e1c2fffeebdd2914b06ddbd909c8cca51",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14425,10 +14425,10 @@
   },
   {
    "ordem": 116,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-116.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-116.json",
    "total": 20,
    "acumulado": 2320,
-   "sha256": "51b9579308b9978f2d18c7bff8fc4a71eb0063cca300979f0bb1348f0ea7887f",
+   "sha256": "bdbe6a47f35884764a70571ce66b6e2fad96e78635088e1b37d7372ad8476428",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14550,10 +14550,10 @@
   },
   {
    "ordem": 117,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-117.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-117.json",
    "total": 20,
    "acumulado": 2340,
-   "sha256": "a3a3f087b723b2ec17661c71050c73b5cb259396d530e4689b97af2b1c43de07",
+   "sha256": "6ca6d3945f3eb52f75ab090a9834e36bc4be2268ef83bb8efa092c4f6087e993",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14676,10 +14676,10 @@
   },
   {
    "ordem": 118,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-118.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-118.json",
    "total": 20,
    "acumulado": 2360,
-   "sha256": "93767d55f7e8cdffbd3537bb5e2f65f7d874bf4eccd5dac5e62f9f9694cc3f4a",
+   "sha256": "0d44c7333125fe5c9c788e8ade44821d9809f754bdf77dd949d16931a0e65665",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -14801,10 +14801,10 @@
   },
   {
    "ordem": 119,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-119.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-119.json",
    "total": 20,
    "acumulado": 2380,
-   "sha256": "cd506bb00f8a4ef55054d454b7f188894107c66c73f380ec68fb08bcaa09510a",
+   "sha256": "28624d698f3bb4238f53a462f411f5bab9caafec210d39fe04b5edabd3de8f5f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14927,10 +14927,10 @@
   },
   {
    "ordem": 120,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-120.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-120.json",
    "total": 20,
    "acumulado": 2400,
-   "sha256": "e5be02e555c8471e0f8d96cbe8337ade6698c0b3a9a54bc67ab467e663c30771",
+   "sha256": "3ccdef819ba0f6b8c9816aa112e0279f66a2186937532a292520c9109d42bf56",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15052,10 +15052,10 @@
   },
   {
    "ordem": 121,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-121.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-121.json",
    "total": 20,
    "acumulado": 2420,
-   "sha256": "4aad75ccf273437c83860a6c02bc4aa0426586873e89bff45c431a8f80aa27e6",
+   "sha256": "9ba5ad6f3597fc665beecd2b3f8958a0272ac381de83f834359ff54533eb4646",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15177,10 +15177,10 @@
   },
   {
    "ordem": 122,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-122.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-122.json",
    "total": 20,
    "acumulado": 2440,
-   "sha256": "7aad45b58eaf0968410e57ec0b810ba0587541ed865e7f3e5bb3ac2295d5cd54",
+   "sha256": "9b4fdabe610ebe282ede556809aead6c6db893c4276df3011f31e635fe4ac970",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15302,10 +15302,10 @@
   },
   {
    "ordem": 123,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-123.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-123.json",
    "total": 20,
    "acumulado": 2460,
-   "sha256": "8c745abad7200e725f3dc0bb61126e39b83ae63024146cb968272b5f25f871d4",
+   "sha256": "20382df82c4008c1d2b0b699aaea820be60dd88ad51c402fbefd0616c2eb8cff",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -15428,10 +15428,10 @@
   },
   {
    "ordem": 124,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-124.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-124.json",
    "total": 20,
    "acumulado": 2480,
-   "sha256": "fb6cfb43887fa9e8bfb205ea4b46024071a518fc7ea5bf6af6336eda4ee00958",
+   "sha256": "aa45eebdbabde7374b5733ea21b0a904c8eb980754bab27b9599d965c2636290",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15553,10 +15553,10 @@
   },
   {
    "ordem": 125,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-125.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-125.json",
    "total": 20,
    "acumulado": 2500,
-   "sha256": "43949352de7568ca34ca174ada24cba4b238044334d1898b253b512d1002feef",
+   "sha256": "3cea2a8c23e9c5973ada192aaf43217a5ec6d40d39ee942d38efeac1c175c6f7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -15679,10 +15679,10 @@
   },
   {
    "ordem": 126,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-126.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-126.json",
    "total": 20,
    "acumulado": 2520,
-   "sha256": "be56343063b02592e5536543c9259f4d86348fea6e5b0829403cf48d9bc80646",
+   "sha256": "57faf2b8f96345e50e74c11549dcf5d13de856c50313533f249239fd70a3a249",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15804,10 +15804,10 @@
   },
   {
    "ordem": 127,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-127.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-127.json",
    "total": 20,
    "acumulado": 2540,
-   "sha256": "df64ce4f7e7eeb0694036ecb9972129e2a09022faf1d1bff0d163b7b80162aa4",
+   "sha256": "20a6365882a812abb33e9e1c48f296508c0d034d912d9462454ca8d5773fec52",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15929,10 +15929,10 @@
   },
   {
    "ordem": 128,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-128.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-128.json",
    "total": 20,
    "acumulado": 2560,
-   "sha256": "41b3055015aa3b8dd183df601c5b99903d32f467dcba390df7cea09d4ec05bfe",
+   "sha256": "2274318ed99b3e8628900e4f7af0ae0d8ea039eef0e7aab88b673e8f9b83a670",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16054,10 +16054,10 @@
   },
   {
    "ordem": 129,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-129.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-129.json",
    "total": 20,
    "acumulado": 2580,
-   "sha256": "dc8b2d6170b0093bb36bce1b2c0bc53000befc6fdb00316363bc4d03ce9f71d2",
+   "sha256": "1e8ee106c57d12d31f3358445ff6665269bd55d227352f08292bb4bea68491a4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -16180,10 +16180,10 @@
   },
   {
    "ordem": 130,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-130.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-130.json",
    "total": 20,
    "acumulado": 2600,
-   "sha256": "59765cb0e1519fa71c33d0515563416842b2f3e8d55aa933d956b800196952d0",
+   "sha256": "e3493d89c964dfa4ca38ac8fad3b7a6036d11fbdaf06f56c713c9b4c0455e0de",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 4,
@@ -16305,10 +16305,10 @@
   },
   {
    "ordem": 131,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-131.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-131.json",
    "total": 20,
    "acumulado": 2620,
-   "sha256": "6f19abf37dac98b769528da5dec7910394c54838c9ea75a655f16fdb102cc7d4",
+   "sha256": "b370126104e5c47fa0a460c974eefedcad118c01e862e7ff0259055eed35587c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -16431,10 +16431,10 @@
   },
   {
    "ordem": 132,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-132.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-132.json",
    "total": 20,
    "acumulado": 2640,
-   "sha256": "eb7e889a36329fe9e4c3a195e1271b15286086d68528466cec5d793beba55910",
+   "sha256": "e05c269bc9d5f9afd991f59f8154882b064100690817707f74cad1db86d737ec",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16556,10 +16556,10 @@
   },
   {
    "ordem": 133,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-133.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-133.json",
    "total": 20,
    "acumulado": 2660,
-   "sha256": "cf1089bc4ee6e27cc682f0b7c06e17782efacf20f59e24a411697cf43abdfa10",
+   "sha256": "f0cad015de483607caefcc565267d77cfa14a6ab11e06bf6727e8a7bb14194d1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -16682,10 +16682,10 @@
   },
   {
    "ordem": 134,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-134.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-134.json",
    "total": 20,
    "acumulado": 2680,
-   "sha256": "d1ad6d9c381bec8ffaa5d24130805db17a212567d988232be5b724d401816a98",
+   "sha256": "e4ccd5b3cbec6e88a27dc407f8d950a3c76d0b3c576f98202bc8e2566b54a541",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16807,10 +16807,10 @@
   },
   {
    "ordem": 135,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-135.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-135.json",
    "total": 20,
    "acumulado": 2700,
-   "sha256": "3ee0eeb116f5ecab701207534a6f9748ea9e5da78e9f456fa5498a87283be9d8",
+   "sha256": "3136bdcc0bb7916a556df80f34eaaebdc8eea0082c3c859649fcd12dd756fadd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16932,10 +16932,10 @@
   },
   {
    "ordem": 136,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-136.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-136.json",
    "total": 20,
    "acumulado": 2720,
-   "sha256": "b873314d69026a5f6a8f2471b5fd9647fa7a869692838704e2846522bb22b318",
+   "sha256": "e93602d93086805135ee84b7d1df3fef5735c34b5be2ad117acbf5b4c769cf64",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17057,10 +17057,10 @@
   },
   {
    "ordem": 137,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-137.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-137.json",
    "total": 20,
    "acumulado": 2740,
-   "sha256": "9e1829f5823e3996436c59f0428085ad6b8c6db37d7c0e374a17f4946649b66e",
+   "sha256": "406b2eba38300634d247554001538e20666b226c339e6e53bab5b45c70eb95d2",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -17183,10 +17183,10 @@
   },
   {
    "ordem": 138,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-138.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-138.json",
    "total": 20,
    "acumulado": 2760,
-   "sha256": "baf4ccd34815d07c80bb45b9d44dc73f02f59ddb30c2583b9e1e988ea21b2db4",
+   "sha256": "5887e4d29d6817f112f93e4f5934fcc1af4a70375f9f77da0a7437404dcb2997",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 4,
@@ -17308,10 +17308,10 @@
   },
   {
    "ordem": 139,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-139.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-139.json",
    "total": 20,
    "acumulado": 2780,
-   "sha256": "2fba5642aa09c5f0e478e00a1fa8260e5f3ac9619d2008ee10d3dc0a9d84550b",
+   "sha256": "17f4a7455567595b5d475b18b94635b1dd977b02ade728d4e6673f1cddd601e8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -17434,10 +17434,10 @@
   },
   {
    "ordem": 140,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-140.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-140.json",
    "total": 20,
    "acumulado": 2800,
-   "sha256": "d6523e800fbf264c915cf0d51bc7d963b96a5a85ea68c15f60534b1a65b082aa",
+   "sha256": "a206332399f761a8b712fb885a6cdb274d2a214912b2520d3df99bbb8e285a10",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17559,10 +17559,10 @@
   },
   {
    "ordem": 141,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-141.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-141.json",
    "total": 20,
    "acumulado": 2820,
-   "sha256": "91b7f9ae3419b2257bf258f22aca9aaef954d09a6147309edd6bc17e691c172e",
+   "sha256": "73d41fe690bdd5b23166f3162c7dae0144c521c9f69cdec8a71abc892fbdf932",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -17685,10 +17685,10 @@
   },
   {
    "ordem": 142,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-142.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-142.json",
    "total": 20,
    "acumulado": 2840,
-   "sha256": "74e967029d7b2ba737081b72f07f4bdf33bea65c2eb1b798441f9d6104751c0f",
+   "sha256": "5273d6d2bf49bc0a0f24529cae2015a64fa0de96c8dfdb5361329510e67dda63",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17810,10 +17810,10 @@
   },
   {
    "ordem": 143,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-143.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-143.json",
    "total": 20,
    "acumulado": 2860,
-   "sha256": "27a3290f151161831dd7c2b86e6370c9328ffdd04c042fe9e731f6e59b189bb1",
+   "sha256": "f93a604d8b754ebc83b9dbf16548e377fd6280d7c9678f565bd349900be115c8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17935,10 +17935,10 @@
   },
   {
    "ordem": 144,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-144.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-144.json",
    "total": 20,
    "acumulado": 2880,
-   "sha256": "35659f06e7819f6ce6d436b9f8051fc75257b6bb9beb57d701511f824223c7a3",
+   "sha256": "fe3d7c00f5c25c0a9e6d930d5729fdc5c34cfbcede7b341a0fdcd3f212d76102",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18060,10 +18060,10 @@
   },
   {
    "ordem": 145,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-145.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-145.json",
    "total": 20,
    "acumulado": 2900,
-   "sha256": "0a69540c6dbeb98cda6dc2682be22542be94f59ccf8f10096a7fa50cb811848d",
+   "sha256": "7f5ff5cee5d462e1613b02263d98edd1c5465a11b5919d8a53e7d977877833ff",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -18186,10 +18186,10 @@
   },
   {
    "ordem": 146,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-146.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-146.json",
    "total": 20,
    "acumulado": 2920,
-   "sha256": "91cda5c028d45ceffe204e2fa3b9ee8f785d98301322e7f337f6858a3d01fae1",
+   "sha256": "c1565edf78e3bb2b5b2a9d9d0d88e3f202ebf1fd161bb8ca9370b39c04c988e9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18311,10 +18311,10 @@
   },
   {
    "ordem": 147,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-147.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-147.json",
    "total": 20,
    "acumulado": 2940,
-   "sha256": "d0e3557b652a1a3d06833e75ea0e302f914e0146ab0895a85586ac76dfb48cfe",
+   "sha256": "0f55d7472b998a437896bbc832e1acfa09f11589ec0172231a64aa428ddcbd38",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18437,10 +18437,10 @@
   },
   {
    "ordem": 148,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-148.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-148.json",
    "total": 20,
    "acumulado": 2960,
-   "sha256": "1eeac83609ac6e9d3f9c708857fb92c7da05582aa11c029065cacf2f7966b45c",
+   "sha256": "82c6b86e1c63d7449818eb67732eba01e9e9ecfe61e4ff674610a9eca6ae0937",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18562,10 +18562,10 @@
   },
   {
    "ordem": 149,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-149.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-149.json",
    "total": 20,
    "acumulado": 2980,
-   "sha256": "1229ee17804a552eae55105987261f52f0d75cacfd1d375067d7ce426f2929fd",
+   "sha256": "bd10adbc5ec74175af42964ad848a75386b8abbe62d4eab80c9f889886dfaef4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -18688,10 +18688,10 @@
   },
   {
    "ordem": 150,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-150.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-150.json",
    "total": 20,
    "acumulado": 3000,
-   "sha256": "28cee262525e3bfd84f1a96d8a7268dea46199090fa261bc8d863447d4c999f7",
+   "sha256": "2382361927a3505f537853398ea33027f2b1238adc5f3dd59f2fcafb9f6b6eeb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18813,10 +18813,10 @@
   },
   {
    "ordem": 151,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-151.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-151.json",
    "total": 20,
    "acumulado": 3020,
-   "sha256": "83d87f663906974473c60a87c57383e44df6e0b6a80f94c2a980014ace25098d",
+   "sha256": "39e9c6d7a682b8ec5feadbf9a1c9bf2e6adff45f7d5999fab79a1ff163b30e4a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18938,10 +18938,10 @@
   },
   {
    "ordem": 152,
-   "arquivo": "saida15168/pedacos/revistazen10/pedaco-152.json",
+   "arquivo": "/tmp/top36-saida/pedacos/revistazen10/pedaco-152.json",
    "total": 14,
    "acumulado": 3034,
-   "sha256": "d836df263a4484fefa8d43279f32a57e94a8e4b2dcb28bee1c73f0c724f85350",
+   "sha256": "f2881af33a2eb91db1ec74e0f2cb60f38b0a2d858cf2f257bb5708d872dc14b3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,

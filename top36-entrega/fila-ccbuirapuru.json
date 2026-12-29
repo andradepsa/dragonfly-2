@@ -7,10 +7,10 @@
  "pedacos": [
   {
    "ordem": 1,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-001.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-001.json",
    "total": 20,
    "acumulado": 20,
-   "sha256": "5e531d4de4df9d9d117745293efae47dd4f7827701150fdc3a505e524952b00c",
+   "sha256": "93d4e6ae988373917d00ad8c42b5e2185b17aead69c20b520fe02b06b6da4d70",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -132,10 +132,10 @@
   },
   {
    "ordem": 2,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-002.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-002.json",
    "total": 20,
    "acumulado": 40,
-   "sha256": "7b44276165ccd5982191f2d9c886f5f9dde617dc7ac949dc9a6b587e1241ea4f",
+   "sha256": "042368f3ef274bb2c2df469fa2cc3cd11ef7a940bd50c036be3729d078610213",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -258,10 +258,10 @@
   },
   {
    "ordem": 3,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-003.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-003.json",
    "total": 20,
    "acumulado": 60,
-   "sha256": "1448e5481387a3a228b2ae029488a8ff37fe3cc741df7406c80600a79f2be945",
+   "sha256": "4d9a68e0921bda1948f1a402c2ffae7d611fcf54fefefd7ff4f6b7ba824df1ed",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -383,10 +383,10 @@
   },
   {
    "ordem": 4,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-004.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-004.json",
    "total": 20,
    "acumulado": 80,
-   "sha256": "18c43522bf0914b4d98e8b53c029e85216224e9b1dfaa7fee85e687e7c9e8c9e",
+   "sha256": "f786ec60518346740ee41836e2ac10e155af12e20ac41a4680f44a45f3321053",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -509,10 +509,10 @@
   },
   {
    "ordem": 5,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-005.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-005.json",
    "total": 20,
    "acumulado": 100,
-   "sha256": "814dae4d8e48519960a080b70803b677b2ba6a52d667ed61bceebbc9e0f0aeab",
+   "sha256": "79b6a7c20558b8f92ee941901a4ef20febb8fb51878123d2f59d93006c660049",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -633,10 +633,10 @@
   },
   {
    "ordem": 6,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-006.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-006.json",
    "total": 20,
    "acumulado": 120,
-   "sha256": "a5cdc51981deb382c9f4a845290d3933c4722a41e4aaeafe8bd4c25d14c02f57",
+   "sha256": "02f45d4c3c5871c9a69b1d82c2568af153afc74f0bf6d78628b6da49937e644f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -759,10 +759,10 @@
   },
   {
    "ordem": 7,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-007.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-007.json",
    "total": 20,
    "acumulado": 140,
-   "sha256": "3446a1baeabfcf0d30463b46b39842511a3c142c4e2fc1540955ef2a33e02eb2",
+   "sha256": "829b583847ec0bc788bbe5fb47c1c18adafc4a916c0b253b23cbc1a9710f2b00",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -884,10 +884,10 @@
   },
   {
    "ordem": 8,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-008.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-008.json",
    "total": 20,
    "acumulado": 160,
-   "sha256": "573b3d0ddb2103c7d0d3ff946a6caf59827bc9231c8687f93f3176473a848ab3",
+   "sha256": "bc04dec5f1c3183f78df607ddab074d6386f5ee1ed4b0d0254bd8c4dbeeb7c21",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1010,10 +1010,10 @@
   },
   {
    "ordem": 9,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-009.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-009.json",
    "total": 20,
    "acumulado": 180,
-   "sha256": "6378618e5ca87c0a51ef44cb4ae760610bb49b2125618e0ee4d7b3b5b43d97ee",
+   "sha256": "ba36102f394305f4740daf43c7fa745a03dd78f03d9650ced8f904a396d50785",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1135,10 +1135,10 @@
   },
   {
    "ordem": 10,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-010.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-010.json",
    "total": 20,
    "acumulado": 200,
-   "sha256": "db1a9d9c1090cb7634220e090a8b72f2f5e000114593f0729e860fa6984b5469",
+   "sha256": "1ee95919038de11b378962ad50b0ee0fdffd340544535afe82efdf020d035343",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1261,10 +1261,10 @@
   },
   {
    "ordem": 11,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-011.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-011.json",
    "total": 20,
    "acumulado": 220,
-   "sha256": "362091c6998d8fa81e7cab5fa75f97b3f65c0b42ba00f07554e4bff864a8de2a",
+   "sha256": "8306fa4c6a9e41c68a72dab0f1f258206bc432385d8656f57193c4cd1846eb80",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -1386,10 +1386,10 @@
   },
   {
    "ordem": 12,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-012.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-012.json",
    "total": 20,
    "acumulado": 240,
-   "sha256": "7d8c591cf8008b5fb585f3bd8c7df807529014e12c7a8d0ed2a47bf403ebad58",
+   "sha256": "94e142aba2ce6a4880fa326e0df3e0d3a2d95da8a4dd0b109df35108cd3cec29",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1512,10 +1512,10 @@
   },
   {
    "ordem": 13,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-013.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-013.json",
    "total": 20,
    "acumulado": 260,
-   "sha256": "e62c5063d07b3b2ae011bd5f1db6a713971ab2dd63641c8b5f3ff1c2d0e5454a",
+   "sha256": "18c237833ae6623a3d41c0492d6d72a539f2de8b2065f52d853568324ec11adb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1636,10 +1636,10 @@
   },
   {
    "ordem": 14,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-014.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-014.json",
    "total": 20,
    "acumulado": 280,
-   "sha256": "89a8cafe986aee7baacae694221640936cfe9f7113c0175b7661aa13f7453eaf",
+   "sha256": "035fc58d26ae3e3af339818010c445c22509f56165806a2780af0dad4c1d6176",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1762,10 +1762,10 @@
   },
   {
    "ordem": 15,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-015.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-015.json",
    "total": 20,
    "acumulado": 300,
-   "sha256": "e6f5e4ffe668d3c43694c6113a816dce9b63f2c2765d3cdd8bd6cf89745f10ce",
+   "sha256": "fadd7a29ab8a00102ef7a740ef30baa8c3260dacbfc47bb5cc0781e4f7e8087b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -1887,10 +1887,10 @@
   },
   {
    "ordem": 16,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-016.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-016.json",
    "total": 20,
    "acumulado": 320,
-   "sha256": "5422911570d0081a2029952ccbb061e5293e0db26fbd2cf0837e2237f0d5cb52",
+   "sha256": "db30da56bbd7f983a4ca70a1380785188af70e86eefbebb6a2a482cdabed19af",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2013,10 +2013,10 @@
   },
   {
    "ordem": 17,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-017.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-017.json",
    "total": 20,
    "acumulado": 340,
-   "sha256": "139feef2d9fb920f199dfe6eb6d802675b8e6f8054d5adda3ca7dfb77d8517fd",
+   "sha256": "f380678830330a45da37735ab05d7b3f132da0b8a04d4a4268488d66137058fb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2138,10 +2138,10 @@
   },
   {
    "ordem": 18,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-018.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-018.json",
    "total": 20,
    "acumulado": 360,
-   "sha256": "f6fb1db621321789ab79de900b004bf8122ad7d11cda07da59178622b67aa5a7",
+   "sha256": "4f2dfa9faaab8a7fe35b8360e6137a83163679eece9946170643e19b8b95a826",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -2264,10 +2264,10 @@
   },
   {
    "ordem": 19,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-019.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-019.json",
    "total": 20,
    "acumulado": 380,
-   "sha256": "83cf578a2b75f6d4a00130991fdb6f6498c1d27aaf9b9f3bdf24ebeb12f2a9fb",
+   "sha256": "bec54333f4062bc6d370a8bfe9815eae0e7bfddcffc638fba327c4c41256c1c6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2389,10 +2389,10 @@
   },
   {
    "ordem": 20,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-020.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-020.json",
    "total": 20,
    "acumulado": 400,
-   "sha256": "a6a9f3433ccaa77b77950fa6752173cb083c3b0deaf8844e8ff3299cc07e6569",
+   "sha256": "d9980ac9fba2b2d8b7726f7b85b9f58f0ef7cef047b584074d01e6f96fe3f0a4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2515,10 +2515,10 @@
   },
   {
    "ordem": 21,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-021.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-021.json",
    "total": 20,
    "acumulado": 420,
-   "sha256": "56c5956ac2b8515849accec47676e19ac4f53cf484a4a6b79613ed5526e8cc1c",
+   "sha256": "f5660e937ee6cca6dadfd7682334cd0b38176642e17409e615c8da3de2a8a76d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2639,10 +2639,10 @@
   },
   {
    "ordem": 22,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-022.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-022.json",
    "total": 20,
    "acumulado": 440,
-   "sha256": "d8b3a4d266c4bfe003fc587e538335c91b6d635d7de1c4efafb9afa40984ec82",
+   "sha256": "459e15bb8f32231700b5a86efc777f090ceac3b30f101eae620c2095e7f4fe67",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -2765,10 +2765,10 @@
   },
   {
    "ordem": 23,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-023.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-023.json",
    "total": 20,
    "acumulado": 460,
-   "sha256": "9fe4dfd78ae3ab91dffde5c98353e16753a256d388a339e192d79581297eb21b",
+   "sha256": "16953cfefeb3a700082b04c8afc92624c1d9a0c32c655683b4cb9e937e6d9ae9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2890,10 +2890,10 @@
   },
   {
    "ordem": 24,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-024.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-024.json",
    "total": 20,
    "acumulado": 480,
-   "sha256": "e1474b1074354efba15b2098b6fabee47f2795e83f465afab9b6e4aa1fc874d9",
+   "sha256": "50180297f644d4e282a56efd9a0ef7cd5173c1a4dfaa811b425405e5d534a559",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3016,10 +3016,10 @@
   },
   {
    "ordem": 25,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-025.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-025.json",
    "total": 20,
    "acumulado": 500,
-   "sha256": "a604a3739eb115b79bce65d09473bd83c30f6d2a57a4c679c90eb2a3392e9e10",
+   "sha256": "40c1a37696101ca0fea9c15ab007dcee5331b87e7f97cdb1010cbc7910095ed7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3141,10 +3141,10 @@
   },
   {
    "ordem": 26,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-026.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-026.json",
    "total": 20,
    "acumulado": 520,
-   "sha256": "0d83b81d07f82d7668528c6ec646141cf0f67a107a539c41caf9b46762c467e5",
+   "sha256": "944ebca6c1a93c32b9c746839ec0af447bc4f45b9e6d57d95cf0713f98b83ab5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -3267,10 +3267,10 @@
   },
   {
    "ordem": 27,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-027.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-027.json",
    "total": 20,
    "acumulado": 540,
-   "sha256": "4b389cf5aecb73fd05037cb7c5b3106321a6ab3751885a7d0790c2bf67a47eab",
+   "sha256": "554b1976bb216fbb170c11b9a21d559d53ecbc978b6618eba9e28c458d71864e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3392,10 +3392,10 @@
   },
   {
    "ordem": 28,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-028.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-028.json",
    "total": 20,
    "acumulado": 560,
-   "sha256": "db193baebed146fb2aed8d06b3f43bedcd21e9b05a363a4e8a1078130ac64826",
+   "sha256": "65ca8419feb70bd5b7b85fa8f54e9e6977088ed181aff25d2acca2478acd21a8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3518,10 +3518,10 @@
   },
   {
    "ordem": 29,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-029.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-029.json",
    "total": 20,
    "acumulado": 580,
-   "sha256": "74d8f69dad573119971ab027e200d684484e6e9d2dd027bc1c98cd8db3bc7879",
+   "sha256": "344025d541080ef9c42d2b72fecf550b75f6e63689a4c7d19db56f94e35c3548",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3642,10 +3642,10 @@
   },
   {
    "ordem": 30,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-030.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-030.json",
    "total": 20,
    "acumulado": 600,
-   "sha256": "85833f5d77eb2bf328164fd131a4ec6c094ad33b3d65deac3c93988fb96b34e7",
+   "sha256": "f22b8475441fcd98e2b67521104280ee2ac390e6d3c5bdbd8f6c661d76b1f686",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3768,10 +3768,10 @@
   },
   {
    "ordem": 31,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-031.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-031.json",
    "total": 20,
    "acumulado": 620,
-   "sha256": "2cccfd03e9d592b4519552f931116f59983d5380bccd7d8b469aa457323e8407",
+   "sha256": "7fc6a2cf1a585fdf4cd1192ecea8cc76d7aa02d779b1c2ebe7c3da2e7920788b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -3893,10 +3893,10 @@
   },
   {
    "ordem": 32,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-032.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-032.json",
    "total": 20,
    "acumulado": 640,
-   "sha256": "487699de056a2dccd19bbb5c891ec78b7891426a9353ba87f15a8450792b39de",
+   "sha256": "fe4057e35d1af1785407c5c66cae7355be1474ba9c1871c3afd5b477f964a02e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4019,10 +4019,10 @@
   },
   {
    "ordem": 33,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-033.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-033.json",
    "total": 20,
    "acumulado": 660,
-   "sha256": "2372aeaf485f3993b32055b7acd67926d5d3338a96e62329f7b1f8803da5ed84",
+   "sha256": "547f4ad2c25f2a95aa069d482ac044c4df894e1d81f9a6f29856a564af81a4ce",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4144,10 +4144,10 @@
   },
   {
    "ordem": 34,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-034.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-034.json",
    "total": 20,
    "acumulado": 680,
-   "sha256": "506f6af6c7f1c91cddeafcba0e5fb5d881df33a79f834bb76067efcc6cefd97c",
+   "sha256": "7e1d80294f4389d57a3b1899961620723c9832460eb823d9ca236d7a6325ab52",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -4270,10 +4270,10 @@
   },
   {
    "ordem": 35,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-035.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-035.json",
    "total": 20,
    "acumulado": 700,
-   "sha256": "eb7d1bf8391975b95d0b1948358188e846f430dce6f2c2a3226460335e54f33a",
+   "sha256": "6ff4cd1e52839694b2f20640817c98dac8390138c6c3d671e38d8eaa66fa5e04",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4395,10 +4395,10 @@
   },
   {
    "ordem": 36,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-036.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-036.json",
    "total": 20,
    "acumulado": 720,
-   "sha256": "326752af3f930ce78e82d3b57c753d81605f30d344c00572ef48d0f058b73fcb",
+   "sha256": "a40d060dfb4d7172075cb0723ef78c5e219580d919d508f1afa724b08c63fcad",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4520,10 +4520,10 @@
   },
   {
    "ordem": 37,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-037.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-037.json",
    "total": 20,
    "acumulado": 740,
-   "sha256": "96b192c6fe6b2cb65def554760a7cccf6c03bcac48e3e0c6542753666a6bd545",
+   "sha256": "694fe62718719406523caabc1bc25d04df3eecad955bc45726eab6b369447345",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4645,10 +4645,10 @@
   },
   {
    "ordem": 38,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-038.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-038.json",
    "total": 20,
    "acumulado": 760,
-   "sha256": "ecf8d72145ba953a1f7eff133a292742f775df574964279b4ef3d4bfe32a647b",
+   "sha256": "15523d5c7448e76a845587dd7d7abbe62cdd387b0dc645cf51ba02d605f56d11",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -4770,10 +4770,10 @@
   },
   {
    "ordem": 39,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-039.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-039.json",
    "total": 20,
    "acumulado": 780,
-   "sha256": "854cb14d3d0c9af9d7f19b272d9e4a7aa2961ef57d982dc62fd4b31d3a2297f5",
+   "sha256": "2294d8292f3462e6dfbceb7204e6b2acfc6972ef6de8acea7133e53c237c3fab",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4895,10 +4895,10 @@
   },
   {
    "ordem": 40,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-040.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-040.json",
    "total": 20,
    "acumulado": 800,
-   "sha256": "2596bacd6a5ea9c3028696ef8eda30a29268a2a2737f6c229b044ac13c12f57a",
+   "sha256": "7b16e4922706cd29f8175ed722b25dec38ddaa3a1a89f0e603ebe86b54e64a33",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5021,10 +5021,10 @@
   },
   {
    "ordem": 41,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-041.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-041.json",
    "total": 20,
    "acumulado": 820,
-   "sha256": "d510982a348849d5c221cb52974d2f476b81a74f93683dff1a156c8efed76bb9",
+   "sha256": "0d2715a7be1c336fabe89671e818e37e8fa2513c7b0e8e668880680ef54a732d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5146,10 +5146,10 @@
   },
   {
    "ordem": 42,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-042.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-042.json",
    "total": 20,
    "acumulado": 840,
-   "sha256": "0776389ed0ede2d5eff7845ac8891459ce99ea44ee458ae51d66f744a7f50cda",
+   "sha256": "955f85e94d4b3e13193c5fca465faab008cf388f1dbc88b54bdff2787a46071b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -5272,10 +5272,10 @@
   },
   {
    "ordem": 43,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-043.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-043.json",
    "total": 20,
    "acumulado": 860,
-   "sha256": "a06171f0d831f7cbba64c5c51595ceb2ff2631433473794cd4cc28c806f24663",
+   "sha256": "9a96c85514b626deb2133186fdb06a392a03d5c94e1ef8d467ee0381c606e8da",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5397,10 +5397,10 @@
   },
   {
    "ordem": 44,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-044.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-044.json",
    "total": 20,
    "acumulado": 880,
-   "sha256": "1b506fa7e6c4fcf35e455fd6ba168ca2ec1f1ef7b4d6b1c9a3354182a98f5a32",
+   "sha256": "73abc43629064d443ce6b8cbc4d3217dfffa0a0808c22d6c91b322f884705d8f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5523,10 +5523,10 @@
   },
   {
    "ordem": 45,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-045.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-045.json",
    "total": 20,
    "acumulado": 900,
-   "sha256": "f7682edf02d2160a5561c10d68bd3412b6e026d6f7bae433ca5c577a3acc86a4",
+   "sha256": "c01a85f4262175983b946f84f95d2b4e1c44c9326214904db9dfba75ec4a7adb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5647,10 +5647,10 @@
   },
   {
    "ordem": 46,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-046.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-046.json",
    "total": 20,
    "acumulado": 920,
-   "sha256": "3b0a646c8c83eaeaef124e920461ac0d80afc784aeafa8ea15fe73875d1fd8b0",
+   "sha256": "9411057c9c746558dca9ba54262bae47bbbe2331833be04c16a24f81c33f6a91",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5773,10 +5773,10 @@
   },
   {
    "ordem": 47,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-047.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-047.json",
    "total": 20,
    "acumulado": 940,
-   "sha256": "6dcd5b5f11df0c63f5929763ddbf9acbf4abd7c416621f0982cfce5b0f29242d",
+   "sha256": "24f96c7986051b20d313363447ac22e183b2e57edd854729139cb16eb4a60cd1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -5898,10 +5898,10 @@
   },
   {
    "ordem": 48,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-048.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-048.json",
    "total": 20,
    "acumulado": 960,
-   "sha256": "3f238b0f7f640bdc6b8d77e972fc4030db33dd3454293f355682bbcb8079d16d",
+   "sha256": "e87e85d9eb8c5a1db37c34695ea611a6908bcfd993304ed3cbac1b11f454e86a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6024,10 +6024,10 @@
   },
   {
    "ordem": 49,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-049.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-049.json",
    "total": 20,
    "acumulado": 980,
-   "sha256": "0fca4e75dbc08912683a0d8176011405678e6f356171e46d0ef59e71ea3433cb",
+   "sha256": "b3bd937ce4f96dee4062a010b2b59e33c3534407c5ad1413cf35d792a7dee986",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6149,10 +6149,10 @@
   },
   {
    "ordem": 50,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-050.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-050.json",
    "total": 20,
    "acumulado": 1000,
-   "sha256": "b7aed4fb6752d4ce1662834c53f29031b56697c8ed2717980a5e006b16e5f9b7",
+   "sha256": "eba149d605ac4d1e047d92ff1049d3501f51d94d68cdd06a36c3c3b4bc15d08a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -6275,10 +6275,10 @@
   },
   {
    "ordem": 51,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-051.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-051.json",
    "total": 20,
    "acumulado": 1020,
-   "sha256": "91ed95900a191c5db0b8a6625f12e6132e1a6e32225b0d28ef372b2db81380c0",
+   "sha256": "89e419a6e8f5eaf42af7da5f5b53b5862f7d5d688a49f1a033298c26d1ed884b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6400,10 +6400,10 @@
   },
   {
    "ordem": 52,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-052.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-052.json",
    "total": 20,
    "acumulado": 1040,
-   "sha256": "7edaba1e2711810e9aa250d8d414b3028b3c6ecd212d14b76518a5c67c6e5945",
+   "sha256": "0cb315945217bd11190e451166c09f2788eab7d67f504dbe4d98c6f17eb544ae",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6526,10 +6526,10 @@
   },
   {
    "ordem": 53,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-053.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-053.json",
    "total": 20,
    "acumulado": 1060,
-   "sha256": "d15bf2c61993444cd0b887ac347cc2dd3bdd420749106d04f5daa916660540e9",
+   "sha256": "8fb24a78508803bfa7dd60e8ea5d177ed8a235547b62337e2bceff7125100064",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6651,10 +6651,10 @@
   },
   {
    "ordem": 54,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-054.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-054.json",
    "total": 20,
    "acumulado": 1080,
-   "sha256": "7e5f7d45b2431fb9b650b51930347c0ecc22344ec43aa7591eeb7482d0da099e",
+   "sha256": "14a4b6b84e07b97fd24996635fdbcef0aaeb585c485677fac6dfa538421808d3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -6776,10 +6776,10 @@
   },
   {
    "ordem": 55,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-055.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-055.json",
    "total": 20,
    "acumulado": 1100,
-   "sha256": "585579ec644aaa3ec2a65d8f9f81b7e5b347e233f1bbe0457e20bdf8d552ec97",
+   "sha256": "b7f931b610cd48f8249731039741c01692b55b36317b73f448071e1e3a34f030",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6901,10 +6901,10 @@
   },
   {
    "ordem": 56,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-056.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-056.json",
    "total": 20,
    "acumulado": 1120,
-   "sha256": "827a7f9c86338509a26819a98bf556d11b32582b467cfc784fee5739bc085511",
+   "sha256": "579d4281d8ed2ba53a759673818e5c02208726004c24af1b9642788d743f580e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7027,10 +7027,10 @@
   },
   {
    "ordem": 57,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-057.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-057.json",
    "total": 20,
    "acumulado": 1140,
-   "sha256": "d1481f1f858fc4ad319d4b509ba53dff0142068a565c5c51f11f095d9e05fe11",
+   "sha256": "7b3e0c47c3b92bc61c5b8291e0664c7ede89c83188b94fb71aea2dc90ffda60a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7152,10 +7152,10 @@
   },
   {
    "ordem": 58,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-058.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-058.json",
    "total": 20,
    "acumulado": 1160,
-   "sha256": "905aa52778cbb97a91e6687ff80b25f41a85112a1b790b111ed20c6934d6ce62",
+   "sha256": "1586f816e2162c6936e180085777124206ed71b9f42b95b4d1485a9b33163bbc",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -7278,10 +7278,10 @@
   },
   {
    "ordem": 59,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-059.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-059.json",
    "total": 20,
    "acumulado": 1180,
-   "sha256": "14ce416dede3346bf81238da92d34b7dd2c4b91e60a513cf54f2b8d637ad88f1",
+   "sha256": "3989eac16e2ed011dbfb54593d2256dae178eed6dbcfa0c033bc7270a926474d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7403,10 +7403,10 @@
   },
   {
    "ordem": 60,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-060.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-060.json",
    "total": 20,
    "acumulado": 1200,
-   "sha256": "8779f27a5cf93d57abd85bebfb3961a5517cd1f23ec50446f3d416e5e5de40c4",
+   "sha256": "72027ca8974afdb9fe7f7c63bb9ea67931276f38b627a9f492ae5666b5442d0e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7529,10 +7529,10 @@
   },
   {
    "ordem": 61,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-061.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-061.json",
    "total": 20,
    "acumulado": 1220,
-   "sha256": "72af7b036c0bff25b5e8b19aa41704ce866354bb9ebd46241339855253e31b81",
+   "sha256": "bda58be38b600d8f429cae7a6596638d65c0d51a608b766972b496965ef0a579",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7653,10 +7653,10 @@
   },
   {
    "ordem": 62,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-062.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-062.json",
    "total": 20,
    "acumulado": 1240,
-   "sha256": "90a0c3027e852d25dd25ae2c53a32642c104e54f127de53054fed5a890516bde",
+   "sha256": "e6958e5ac4a29ea6d89eb1097b827b358130208bc3f106a2d7027ec703aec366",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -7779,10 +7779,10 @@
   },
   {
    "ordem": 63,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-063.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-063.json",
    "total": 20,
    "acumulado": 1260,
-   "sha256": "b2e41c21715004550dcc149b3d4ae590aa0e7f626398fe21bf59518d16640cad",
+   "sha256": "b6aeda7f1e0ed50d11030314037525af2a4fe9afdd4ded60079b5f3b2ead3ecd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7904,10 +7904,10 @@
   },
   {
    "ordem": 64,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-064.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-064.json",
    "total": 20,
    "acumulado": 1280,
-   "sha256": "1810cec64ae1a4f88dd14651cb95e04a18520ef55ee11aac4bfe363707202e35",
+   "sha256": "0e1ec7462bbc8397b117547461184865a5c074edb574ab2534285d9110aab7d4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8030,10 +8030,10 @@
   },
   {
    "ordem": 65,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-065.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-065.json",
    "total": 20,
    "acumulado": 1300,
-   "sha256": "fca95919e2d5cd53f2cc6e0c7a9dddf58ee0a08ef6997dd7697420dad936f20b",
+   "sha256": "62b32339e4e08acd6819e8babc3fa6cd56b66d027dc212b8c039012e2d481619",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8155,10 +8155,10 @@
   },
   {
    "ordem": 66,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-066.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-066.json",
    "total": 20,
    "acumulado": 1320,
-   "sha256": "10032fb43e94e627ab8f2fd482a6ebcd503d8af276800aef26f79464cd064286",
+   "sha256": "9d235e7fe1ac1e72a92583417378267572a47dfc2d478eaf4f46fe0a084d8282",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -8281,10 +8281,10 @@
   },
   {
    "ordem": 67,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-067.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-067.json",
    "total": 20,
    "acumulado": 1340,
-   "sha256": "75ca60738935f4feb38754c0cad3172ccf4d8f6b2e73f81efa5a4d55a8c062d2",
+   "sha256": "2df7e323f5df597400d3f1bc4d9f86d4accbcdf0f0eaef218c30b60a87e191a7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8406,10 +8406,10 @@
   },
   {
    "ordem": 68,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-068.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-068.json",
    "total": 20,
    "acumulado": 1360,
-   "sha256": "b945eea9ae2a0fadd9b7f533a56735678ed50708e4727be8b11eff9a401ffc10",
+   "sha256": "8c864e2a98e1f342cf7ce28d13026990a98bfdba5aa528dc877eeb978b09be93",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8532,10 +8532,10 @@
   },
   {
    "ordem": 69,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-069.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-069.json",
    "total": 20,
    "acumulado": 1380,
-   "sha256": "d0170898f8e80836b11c9816728c0e443f6883eccba764265cff52ab029327b8",
+   "sha256": "f6b34537ed99a98499c306be7cddf918513c80e2ea0c40d97b63b96a3cc24707",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8657,10 +8657,10 @@
   },
   {
    "ordem": 70,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-070.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-070.json",
    "total": 20,
    "acumulado": 1400,
-   "sha256": "8cb30dfc3a8e6c4bb9a298f84e291df8a3327700a069b9efd012ddb61cef8350",
+   "sha256": "d49a2c26be8b756a7fb3eb117e98b93206f5e71afb841fe9c82176b29aa2204d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -8782,10 +8782,10 @@
   },
   {
    "ordem": 71,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-071.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-071.json",
    "total": 20,
    "acumulado": 1420,
-   "sha256": "46af5bf8055d4e225efe8308ee98a1c205d6fe9169bd8319ce06e579c1aa3f06",
+   "sha256": "b50e28db911fe5f470f82762ba985ec4c06d149e2c0394bf194047399ffe4a40",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 4,
@@ -8907,10 +8907,10 @@
   },
   {
    "ordem": 72,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-072.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-072.json",
    "total": 20,
    "acumulado": 1440,
-   "sha256": "b482946db9e312db7ef750cb7f64fd8c9bde0e6ef0643cd0aeb57bfd8b93e456",
+   "sha256": "a17b45bada7b9855d57f3baa8d7a1345c06c0d8d4021fda23ad226c4050f0b22",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -9033,10 +9033,10 @@
   },
   {
    "ordem": 73,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-073.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-073.json",
    "total": 20,
    "acumulado": 1460,
-   "sha256": "edcd3b4c2ace4001c214e21307c61c06832681be84c7f782d90f516b4e2e15f8",
+   "sha256": "b315db567dc8ad00cb16b5e434f943ca4d6b187a48201f00933bc8759b15ba4e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9158,10 +9158,10 @@
   },
   {
    "ordem": 74,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-074.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-074.json",
    "total": 20,
    "acumulado": 1480,
-   "sha256": "c4a6c0d0d2b97a655c007d82270e91da13a8b1b030c8328b9e0384f1eb9abdfa",
+   "sha256": "c0632ea2b50b894bc470ae174b166c23adcb038fc1279831bd0509e880d2536d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -9284,10 +9284,10 @@
   },
   {
    "ordem": 75,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-075.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-075.json",
    "total": 20,
    "acumulado": 1500,
-   "sha256": "c10db003ac82a7603e02a769f9c40fede14870d821ddf379b09aee26ff939fc9",
+   "sha256": "6f99df7656930f9572b7efd8c217d7c9f53351a895993923bf5538eab85c256f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9409,10 +9409,10 @@
   },
   {
    "ordem": 76,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-076.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-076.json",
    "total": 20,
    "acumulado": 1520,
-   "sha256": "67c68d63c366cc65ec11855f29985ffe6457ce67cdc0d57bf1cb42ccf5e94737",
+   "sha256": "fce26935e61f257291ea3ab434efb1d2166875ba2458aae8bf113e8cb9d6cb89",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9535,10 +9535,10 @@
   },
   {
    "ordem": 77,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-077.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-077.json",
    "total": 20,
    "acumulado": 1540,
-   "sha256": "62b34033e3059e675b6cee912cb1d94aa3558510f74aff8ab0396228b781bf09",
+   "sha256": "4260b5c0a9aff02821b10431d53ed8200ae866038c015f6472f9c5c71124c58f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9660,10 +9660,10 @@
   },
   {
    "ordem": 78,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-078.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-078.json",
    "total": 20,
    "acumulado": 1560,
-   "sha256": "a8144734ae219a25fb442df5d4efddd3b8bb7b9428bd19457dcc16a3ccfb29c6",
+   "sha256": "703c18fbbcc62e1bb0768d9d357d7d4ebb1449d0aa66b4dfc7a3d66272e13f25",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -9785,10 +9785,10 @@
   },
   {
    "ordem": 79,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-079.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-079.json",
    "total": 20,
    "acumulado": 1580,
-   "sha256": "1ba1860b58ecdf95b449bb46f206ad0a99c0b6078310ba5050b990251b525c97",
+   "sha256": "a11293d7a3ff7d7793a3cf2d916ee5853fb785640609620f8c5aceffc3d0c3d6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9910,10 +9910,10 @@
   },
   {
    "ordem": 80,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-080.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-080.json",
    "total": 20,
    "acumulado": 1600,
-   "sha256": "98a3fd37e089dad15523d78b79e0c6b0b5af8cccdb7b5c55eb37811ef3a834ce",
+   "sha256": "5cca8e3afc550a3d4d5ea27f01cc20817005bfb7bf68150236894e5cbecc5da1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10036,10 +10036,10 @@
   },
   {
    "ordem": 81,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-081.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-081.json",
    "total": 20,
    "acumulado": 1620,
-   "sha256": "ae41a2a2a3ddbef458f98c4c8ba6b09b6773b85b0b8cf8f532a6d329883b2565",
+   "sha256": "6c15ffb310db9cad7f15a25839b04d024f18a35ed5dee06598da9c6750eda0d3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10161,10 +10161,10 @@
   },
   {
    "ordem": 82,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-082.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-082.json",
    "total": 20,
    "acumulado": 1640,
-   "sha256": "fbf3f2fd297a12a08836b88131aacdc139cb5971542c13b3e5667b165cb66f3a",
+   "sha256": "a3e5d310e4c825e16dc6d5b82c281984bb47a0634527d8441792ebd7357453ae",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10287,10 +10287,10 @@
   },
   {
    "ordem": 83,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-083.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-083.json",
    "total": 20,
    "acumulado": 1660,
-   "sha256": "3194f65399f00a56a7401dc94beb008af67efe3d8e735f8771d742d441c746a7",
+   "sha256": "21101f7ad15c9ba2583b104e7cf7befaf5e349bfb4cdc8181deb14a213c834a7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10412,10 +10412,10 @@
   },
   {
    "ordem": 84,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-084.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-084.json",
    "total": 20,
    "acumulado": 1680,
-   "sha256": "5dbb3db7f9713405926717a1f1f3cdd3e8287420c70dd6de3055abfb29d071fb",
+   "sha256": "155fd366dcbd6b3e07ff5dd7480e0b26f767ff23728be7e9987b16f41a72e6d3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10537,10 +10537,10 @@
   },
   {
    "ordem": 85,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-085.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-085.json",
    "total": 20,
    "acumulado": 1700,
-   "sha256": "e6a0b8aeff316e6bd69b17d7e0e295f8ceee0df30e1e402183c8cf863b00fb05",
+   "sha256": "eb74a4ad7a2f898ada2231de0e761e41fb20c5cd40c6d7d570cbea60e6c8e9c8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10663,10 +10663,10 @@
   },
   {
    "ordem": 86,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-086.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-086.json",
    "total": 20,
    "acumulado": 1720,
-   "sha256": "b8b9868f2972886f7a669f3dd9d7b86b5843ba067de9b279e5600e31ad70d201",
+   "sha256": "3ddb7bdaf497a11d1773043e2dad98df5c8b8dee3758178abd4fb14905aa3fc3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10788,10 +10788,10 @@
   },
   {
    "ordem": 87,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-087.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-087.json",
    "total": 20,
    "acumulado": 1740,
-   "sha256": "e3491f66da8dbe9be5abf9e7f5b20b095ce1a208f80ad404a9aa72602f8bf7a4",
+   "sha256": "c0c5e593bb7c52319a1885086df30e63f88c8ed201801fdccd1272460ced759f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10913,10 +10913,10 @@
   },
   {
    "ordem": 88,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-088.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-088.json",
    "total": 20,
    "acumulado": 1760,
-   "sha256": "49d5bc3ab696868735a0c828852728f75241f1505827226682dddd54a80d7fca",
+   "sha256": "990b5a9593bf0d0f2552d3d8c5b31b16aa727ebeac79c56d77fef3aa4370b0e6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11039,10 +11039,10 @@
   },
   {
    "ordem": 89,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-089.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-089.json",
    "total": 20,
    "acumulado": 1780,
-   "sha256": "4728b030b0978a376a92291d462dc8dfe5fb5cae724e99acd544b63f84ed5d00",
+   "sha256": "1190a3b834bbf39f5a870bc1584fee90a763afe6ec5a8f0edacce4b2054a870a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11164,10 +11164,10 @@
   },
   {
    "ordem": 90,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-090.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-090.json",
    "total": 20,
    "acumulado": 1800,
-   "sha256": "61b68c5643a417058294230749b86ce92a3f8c4323c5676fda46d541b14d7b12",
+   "sha256": "016c371711508009fe008d56e1cedc3cf45f2230b2297c1d9c8457af4c914684",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -11290,10 +11290,10 @@
   },
   {
    "ordem": 91,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-091.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-091.json",
    "total": 20,
    "acumulado": 1820,
-   "sha256": "1b24d23ec856b0afa4017c2bff93e0e1e6058ec3db86ee4e131bb3ab50cb4a63",
+   "sha256": "7cc124847577a08cc99216f133dd56970535600817aa50a31e68294b22bb4dbc",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11415,10 +11415,10 @@
   },
   {
    "ordem": 92,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-092.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-092.json",
    "total": 20,
    "acumulado": 1840,
-   "sha256": "c10c1cfdde8f1eb100e714d40b224958b51925c91729bf7492b7672352b5d20d",
+   "sha256": "6d916cad2980eec143f9293f8382cd6a74764611d077739e48cbc13602837729",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11540,10 +11540,10 @@
   },
   {
    "ordem": 93,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-093.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-093.json",
    "total": 20,
    "acumulado": 1860,
-   "sha256": "610fb7038678f795f451003b822d0e415b89cbfacde9c33317a1eaf8853b45cb",
+   "sha256": "fe002d5f8863143f31d047b1a05626fa369dbdd9f71948d02c25ffca02bab436",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11666,10 +11666,10 @@
   },
   {
    "ordem": 94,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-094.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-094.json",
    "total": 20,
    "acumulado": 1880,
-   "sha256": "ba3c1e7d0db75751ff6dfea79a953a62ae70845900db5b776dc2484cb75945cf",
+   "sha256": "53f3841f0503eb872ffd67c228155c7bc3db488cf1499bfe66ae19345e209738",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -11790,10 +11790,10 @@
   },
   {
    "ordem": 95,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-095.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-095.json",
    "total": 20,
    "acumulado": 1900,
-   "sha256": "fc386ec9d9fce00e3bcc81923c0776012e37577e19d95c74724d124324f6e094",
+   "sha256": "8581e12ad97724a37b2ab3fc1d8e3cc8eb3935968a3445507c12c68c47783585",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11916,10 +11916,10 @@
   },
   {
    "ordem": 96,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-096.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-096.json",
    "total": 20,
    "acumulado": 1920,
-   "sha256": "51b66857b201f31100c4b21a097b9384032fa4c3e0fe34daecf7253adc8724f4",
+   "sha256": "c61fad1bccb720dffb16a092970e912878a830750618492d72879d71d0286039",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12041,10 +12041,10 @@
   },
   {
    "ordem": 97,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-097.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-097.json",
    "total": 20,
    "acumulado": 1940,
-   "sha256": "a85e503595333dae7c3617c60b415134abac72f1a03b83f4a080db637fe1dce1",
+   "sha256": "1f9fa18b2e7eb45754d6cecf0db37b9498790e99763ca86a91c29bce2e8d394b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12167,10 +12167,10 @@
   },
   {
    "ordem": 98,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-098.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-098.json",
    "total": 20,
    "acumulado": 1960,
-   "sha256": "54db6b8c61002a6160d26ab55af77635985fd6867bb467d64b4627ab3a8cfcfd",
+   "sha256": "3a62982fc6ebae89d6b61b2694eaeed5588bb66fa068b6d5088a084f8d6b9be0",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -12292,10 +12292,10 @@
   },
   {
    "ordem": 99,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-099.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-099.json",
    "total": 20,
    "acumulado": 1980,
-   "sha256": "be3e1c100c9cd8bf859e474f85d87ce8d3abf952c14fcf4ede403c4c73bad0c7",
+   "sha256": "b9677ef8b4f93c681617048dc92423b4d50fe2c52ae232f056c3bb4035590843",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12418,10 +12418,10 @@
   },
   {
    "ordem": 100,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-100.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-100.json",
    "total": 20,
    "acumulado": 2000,
-   "sha256": "5dfb6fd508fbf20ca38ac02eba6af15e60979409262ee5d01f1190d17c29b7d0",
+   "sha256": "551423566ac66aec08aff74d3e08af09ff4c155b3bd17e1f002af686aea45a85",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12543,10 +12543,10 @@
   },
   {
    "ordem": 101,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-101.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-101.json",
    "total": 20,
    "acumulado": 2020,
-   "sha256": "af4ec9715c0d1f7a716af3c2ada61b517ffe2cdba147551d0e6c87cfacb6f4af",
+   "sha256": "d2d8f83a5f951fce25b1b29bb5f9967def02f13035d92591104182b8b864d75e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12669,10 +12669,10 @@
   },
   {
    "ordem": 102,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-102.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-102.json",
    "total": 20,
    "acumulado": 2040,
-   "sha256": "fdc01e3fb0c62f132eb873313b92096b6c2ad269944973e548e56e4c939b3214",
+   "sha256": "b17012d9eaa1033df781949baada470bb0a5f05e58682a21b86438880067fb63",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -12793,10 +12793,10 @@
   },
   {
    "ordem": 103,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-103.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-103.json",
    "total": 20,
    "acumulado": 2060,
-   "sha256": "c14800c9ed2ebea035a3d46d2f260f6009a791338adc871ce08836d168ddaab7",
+   "sha256": "21fcd85072091abf03b0bf302385bcb3f3a2abc89ca24b88decea2e398cb85b1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12919,10 +12919,10 @@
   },
   {
    "ordem": 104,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-104.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-104.json",
    "total": 20,
    "acumulado": 2080,
-   "sha256": "faf88c81198d07405ce1906f8e3030a2a6488236aeb839ee600fbc40e4e9072e",
+   "sha256": "c0f8a9653f1d3afc6836d9856055b709cd22a26b12e2e74a73d8916cacd8800a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13044,10 +13044,10 @@
   },
   {
    "ordem": 105,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-105.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-105.json",
    "total": 20,
    "acumulado": 2100,
-   "sha256": "5d1b4f3e20d08f22b582ba0ca57271243fcdb9fc4e9076ae375db8e80e9310a1",
+   "sha256": "3a2b765b9bada74e4fa2a3f898fc5e910b05a23c0154fd506c4f429b2e7f796c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13170,10 +13170,10 @@
   },
   {
    "ordem": 106,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-106.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-106.json",
    "total": 20,
    "acumulado": 2120,
-   "sha256": "67faa8fbfd6c130561a3f5cb63d1ca59341e0d28399b7f65becad80ac8479191",
+   "sha256": "b66d0b8e2b1697755453a03ad99b53946e84bee8cd9f2d43ddd89bc84c55c321",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -13295,10 +13295,10 @@
   },
   {
    "ordem": 107,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-107.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-107.json",
    "total": 20,
    "acumulado": 2140,
-   "sha256": "c83fb9b2cb3a93e5ec52999107c78fd8133f553b5372ce68cbebf418f523804e",
+   "sha256": "ec87084c5c1f8c951635aaf6b75958f2cce205b2714449da38b9ae0ae09ad56f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13421,10 +13421,10 @@
   },
   {
    "ordem": 108,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-108.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-108.json",
    "total": 20,
    "acumulado": 2160,
-   "sha256": "3043680131e6a804d171da3cd3e579af05dda13e70cbf74d7a56140066433d01",
+   "sha256": "5d31be7c7ad5dc39c92e6ecda75658db393b13fb04baf346cf77e4b0bcccc8dd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13546,10 +13546,10 @@
   },
   {
    "ordem": 109,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-109.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-109.json",
    "total": 20,
    "acumulado": 2180,
-   "sha256": "a6715a3ec0e47c26c946d2bb4cc421c710f8ffe2dbeb3cfd7c16ba5c93620e87",
+   "sha256": "cfd0363bb7fa960ffda548e084bce983383a0001030e5e8fcb45b26301f0483f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13672,10 +13672,10 @@
   },
   {
    "ordem": 110,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-110.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-110.json",
    "total": 20,
    "acumulado": 2200,
-   "sha256": "14f0b4d1b58df7436b6778880b2ed4ea5883dfa5d235c08334083878eb9988dd",
+   "sha256": "95006e7673a7032023a906ab5011ff6ea6e004c6622fe07fbc3194b352cb88b6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13796,10 +13796,10 @@
   },
   {
    "ordem": 111,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-111.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-111.json",
    "total": 20,
    "acumulado": 2220,
-   "sha256": "c61544b9bc7d6b2785f975739dbc10685d8a9dca97d1d5e2a4dafb9a9feb4924",
+   "sha256": "cc6d6e34cfadc98ca2d8407c2be174145202e66acfa15c2ea14289ec88e55208",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -13922,10 +13922,10 @@
   },
   {
    "ordem": 112,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-112.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-112.json",
    "total": 20,
    "acumulado": 2240,
-   "sha256": "6b50b0d9019f5dd22557ff9f8913261fa84f92352bd7032633cba0649eed52cc",
+   "sha256": "502e9c5aeaf360134545474c923e45394d08f034ad545fa7283d1251c79ebc68",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14047,10 +14047,10 @@
   },
   {
    "ordem": 113,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-113.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-113.json",
    "total": 20,
    "acumulado": 2260,
-   "sha256": "b85f1d00e6d1e468bf08402b45256da57a637228b82a21860b8ed586f5858d94",
+   "sha256": "78884f700ccbd576de74f3f6422ba9a0d2c5026bfc7561f1ae8406b5cd2aed95",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14173,10 +14173,10 @@
   },
   {
    "ordem": 114,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-114.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-114.json",
    "total": 20,
    "acumulado": 2280,
-   "sha256": "56f41eb394a511999be0bebeb9e82d6476591819cfa731ca3b37cea649c989ad",
+   "sha256": "0f183a74ab512e31729c321c9ecfa63c4a5380f63d78f225aaab609ee176bd3d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -14298,10 +14298,10 @@
   },
   {
    "ordem": 115,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-115.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-115.json",
    "total": 20,
    "acumulado": 2300,
-   "sha256": "feda717fff3a2ab45392ca01538bdea32e8039de842d901346c5902eb12c87f8",
+   "sha256": "88476e081c8cecb1b9631b084ed95b1f1f938dd0866a22e5d23de29e20899def",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14424,10 +14424,10 @@
   },
   {
    "ordem": 116,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-116.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-116.json",
    "total": 20,
    "acumulado": 2320,
-   "sha256": "87fe660213ad273d348e7f0cffb491743e532a2fee6cba1c02d31c3449f0c439",
+   "sha256": "2671b33d423882491f67ed9136bb9d4617a88c3c3faca156d67d73a289773e5c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14549,10 +14549,10 @@
   },
   {
    "ordem": 117,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-117.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-117.json",
    "total": 20,
    "acumulado": 2340,
-   "sha256": "6a5846d4ffd58d744b43b31296cfbabddd0c83315a7ba297ff54f8c707ad9c4e",
+   "sha256": "414bc00c9a3ae2fe0f09b7437f77fd2847071445fce9200df6b9700c8642522d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14675,10 +14675,10 @@
   },
   {
    "ordem": 118,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-118.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-118.json",
    "total": 20,
    "acumulado": 2360,
-   "sha256": "845d93c797a2709f387370a5ee4aa972215a7970287c373cb61b752dd0259cac",
+   "sha256": "49ce2a4931341e01ec1b31ac13d0be97adfe08664a1773cd98ec527d2da30cb3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -14799,10 +14799,10 @@
   },
   {
    "ordem": 119,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-119.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-119.json",
    "total": 20,
    "acumulado": 2380,
-   "sha256": "80a9c9d02d731bceb0f4adf1f47a321c15aa2ed74f85e1c854ed7ed1d30c139e",
+   "sha256": "9924a46b36ab6b79c32a0e0c14421d0728fb3a14001605a72b0f298157f36ba8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14925,10 +14925,10 @@
   },
   {
    "ordem": 120,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-120.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-120.json",
    "total": 20,
    "acumulado": 2400,
-   "sha256": "71634947816dbe2df230fa36b6b73c418209f4422fb7c7977cbb045d7e0191d4",
+   "sha256": "c78abb328d4a68bf1b7f37101f2e4b670bbc30087d958e797da85245d5673beb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15050,10 +15050,10 @@
   },
   {
    "ordem": 121,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-121.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-121.json",
    "total": 20,
    "acumulado": 2420,
-   "sha256": "ba8cf5fa09d49b736b8414f63c7e2a0dfa6161402fa9c9c2b670182d17a321f0",
+   "sha256": "a617e1e676b032f85317ba58e9762abb52d3c8350407dbb4d5bd9d1fbe49309e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15176,10 +15176,10 @@
   },
   {
    "ordem": 122,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-122.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-122.json",
    "total": 20,
    "acumulado": 2440,
-   "sha256": "5a1ce084211ff84863543079c0443373b848d045c0f153951b0a161de8cd0837",
+   "sha256": "2efb0052584a3bb76aa2e297c9826031424a39f4bfe3b84ae4fe21efe3094cc3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15301,10 +15301,10 @@
   },
   {
    "ordem": 123,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-123.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-123.json",
    "total": 20,
    "acumulado": 2460,
-   "sha256": "30dff4a9330548fc3004acc6f980dacfdbb413d71463be398c8a0203b213c92a",
+   "sha256": "3e8a99c62779cd4f43e708c4ed5dfa1b026cb680ecf9c670adc04a9b2758c58e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -15427,10 +15427,10 @@
   },
   {
    "ordem": 124,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-124.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-124.json",
    "total": 20,
    "acumulado": 2480,
-   "sha256": "1864ade461d78352993f02324b16b3702893e4200ea18de79eec9ece5b7a6a3c",
+   "sha256": "88307054acba53352ace0737a48f123372b4152e4533bc453a0a5ced16bc905d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15552,10 +15552,10 @@
   },
   {
    "ordem": 125,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-125.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-125.json",
    "total": 20,
    "acumulado": 2500,
-   "sha256": "77ab1f5c5b7423ddbc318ca76a719d80b4b9ea8b852a8a50854af4034ddfe3e9",
+   "sha256": "79222ddcbd67e0aca930a9feb19f96bb449d3306ff8df8a52937c0e6cab9e5be",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -15678,10 +15678,10 @@
   },
   {
    "ordem": 126,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-126.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-126.json",
    "total": 20,
    "acumulado": 2520,
-   "sha256": "2417c28093f3a08db4e98c3a14d89984acecd73e1b4847160c159619fe140c41",
+   "sha256": "839915d9d7a4e2a9a41a994b874a10b49f80236163073834c23020a8f7af959a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15802,10 +15802,10 @@
   },
   {
    "ordem": 127,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-127.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-127.json",
    "total": 20,
    "acumulado": 2540,
-   "sha256": "b5ca6480ac2975b430038b52fe0e585cee2767a64691cba672b2ad70e35dc45a",
+   "sha256": "e05c263d89877e4a72128dc1958d028cafb81d18a42db849a88d5b853f6e3bc4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15928,10 +15928,10 @@
   },
   {
    "ordem": 128,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-128.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-128.json",
    "total": 20,
    "acumulado": 2560,
-   "sha256": "2d9500ac6481e7ad4e2be3c368838edfe1585d911ea0c51142d2f2092597c2de",
+   "sha256": "feb39fbcedcb123e0e34339d2b7b42ce0801c30aa568982446e7a667f2de2cec",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16053,10 +16053,10 @@
   },
   {
    "ordem": 129,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-129.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-129.json",
    "total": 20,
    "acumulado": 2580,
-   "sha256": "8e6844dc03c25c149ab5948c16758924864ff030617f35f4fbc3d749f00a632c",
+   "sha256": "20e19932a035e7af490938400f1fe95e6e6bbc8e9c13f471255e34532bdde775",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -16179,10 +16179,10 @@
   },
   {
    "ordem": 130,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-130.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-130.json",
    "total": 20,
    "acumulado": 2600,
-   "sha256": "a93f1ce6510857873b38ab4f033180fbc9f2773cd7d64ae680a6cca53b8a386f",
+   "sha256": "450d19c9d2921cb58b681f1b739492420ad0e348c051594aabb28d5250ecc9eb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16304,10 +16304,10 @@
   },
   {
    "ordem": 131,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-131.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-131.json",
    "total": 20,
    "acumulado": 2620,
-   "sha256": "f55edf2c9bda667f8a0ca0a01be85598c678805c4782dadc5ea09e8fcf1fb947",
+   "sha256": "677a95d816a8c9e7e3b76cea5a006411962e13ef2b8d278047b64ff0cdb975f6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16430,10 +16430,10 @@
   },
   {
    "ordem": 132,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-132.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-132.json",
    "total": 20,
    "acumulado": 2640,
-   "sha256": "26d686d35a52ed0f78b45f089e1379953b469905e98b6df53875af70f05a8dca",
+   "sha256": "a34f149db6412fddcf9f652dad619313f9706371021cef503f5e5731139dd04b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16555,10 +16555,10 @@
   },
   {
    "ordem": 133,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-133.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-133.json",
    "total": 20,
    "acumulado": 2660,
-   "sha256": "ce06413aa42c7956d5cac3eb485c798dd664cd9eb4dbec8ff2772f57c19eb247",
+   "sha256": "77717f1c5fc306af3f813e556b72b779cd5359345bdf9dad1056c92aca539e7c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -16681,10 +16681,10 @@
   },
   {
    "ordem": 134,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-134.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-134.json",
    "total": 20,
    "acumulado": 2680,
-   "sha256": "f2bbde67eee274a167acfc0fa060220da460af1b41ba804d3bfa81242d191907",
+   "sha256": "eae238a6f32cab824d6d2a25bf66d2c0ac01d7d798e87796f89059116d0a44bb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16805,10 +16805,10 @@
   },
   {
    "ordem": 135,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-135.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-135.json",
    "total": 20,
    "acumulado": 2700,
-   "sha256": "0aac33486f6ea77c99deec5c41ddabd926fe851b58c2b0a847760e776ecbaa14",
+   "sha256": "b0dbffe69f90b5996c1d58cda732ea22abcb6f731d4bf13e86752e8f1419e813",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16931,10 +16931,10 @@
   },
   {
    "ordem": 136,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-136.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-136.json",
    "total": 20,
    "acumulado": 2720,
-   "sha256": "01097f41fcc697b94c37badb1c55a739493b45716709fab8f675544fc85d089e",
+   "sha256": "4ef3a044dfc6743283d1db09e82d535671ca5f286e368d663d338885022cb09b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17056,10 +17056,10 @@
   },
   {
    "ordem": 137,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-137.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-137.json",
    "total": 20,
    "acumulado": 2740,
-   "sha256": "b52399ea06f9b837dac1f4eee4fd35366842a2d1492fd90a69d427e7e4f06363",
+   "sha256": "0a20550d9c9e7bd1d992ba5bc6da43ee20bed37568f1b1d3f8c38c1937d06ea5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17182,10 +17182,10 @@
   },
   {
    "ordem": 138,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-138.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-138.json",
    "total": 20,
    "acumulado": 2760,
-   "sha256": "d0b6dc6ba71732f8422576bf7cd059adf82971aa3afffb6fff0599707cbb8d2b",
+   "sha256": "4ebe095c84005a7db5f44d1711b257b9c676c991066ec951b401f6cb5cd195f5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17307,10 +17307,10 @@
   },
   {
    "ordem": 139,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-139.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-139.json",
    "total": 20,
    "acumulado": 2780,
-   "sha256": "14723c39c209add44f2529f3accb0311ac768f422fa7882775b93ac3aacbd0cc",
+   "sha256": "7101f39c402226529c920c5a11a7a47bf305f6cd23e37cbc5808af94e3acb79d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -17433,10 +17433,10 @@
   },
   {
    "ordem": 140,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-140.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-140.json",
    "total": 20,
    "acumulado": 2800,
-   "sha256": "b813356c9a2f8ad1f6304f449f3ae065a247daefb0238cacbc79459c592a4d20",
+   "sha256": "80d47790925279a668f1523c7cb8e4a875f0088fceb900bc462674f6c2ce3fe7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17558,10 +17558,10 @@
   },
   {
    "ordem": 141,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-141.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-141.json",
    "total": 20,
    "acumulado": 2820,
-   "sha256": "b9bc3152a7982f319533c9e905744e7daa31590b64ab6e1b94344faf72649d7f",
+   "sha256": "2b081b300f4f3d6f0125786bf633f972137be0d161dbc3ef64082379360228bc",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -17684,10 +17684,10 @@
   },
   {
    "ordem": 142,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-142.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-142.json",
    "total": 20,
    "acumulado": 2840,
-   "sha256": "af2b88be86186178689f1beb39206c383f08979ec5f9eeed8d6b9f3b2ab0ac99",
+   "sha256": "f72e3b6b52957736b80b47f5788e22c52b327b26efbdf77223ad408cf84b6daf",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17809,10 +17809,10 @@
   },
   {
    "ordem": 143,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-143.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-143.json",
    "total": 20,
    "acumulado": 2860,
-   "sha256": "5f1f6c96078f8dc7fd2b51f631209b2999c0a5269c6dc59dc48df83341c938aa",
+   "sha256": "e8f87ba42013364312db82d65f836b9c7d2fe2fda7ada4ec43179c4dee73536d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17934,10 +17934,10 @@
   },
   {
    "ordem": 144,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-144.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-144.json",
    "total": 20,
    "acumulado": 2880,
-   "sha256": "d5bc0590b5c12b653b8aae3869f734d6a608e727dc363535c4c82e3a9a24c2ef",
+   "sha256": "69b80193aa8e0b540d7916ad4b189c8e459bc87ea528df7f419edd5171d8f614",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18059,10 +18059,10 @@
   },
   {
    "ordem": 145,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-145.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-145.json",
    "total": 20,
    "acumulado": 2900,
-   "sha256": "9ae71e0a2bca398a85893e7e7da2bc713e2bb4f61de694bf1ea0a1fa64c6338f",
+   "sha256": "51405c13a42a5e5eeea128c257f0116cb713ef0664efdadb3c05907b32afb460",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -18185,10 +18185,10 @@
   },
   {
    "ordem": 146,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-146.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-146.json",
    "total": 20,
    "acumulado": 2920,
-   "sha256": "edcbf9912dd042b3828bbe359ee567b50bc2a85892d14d73317d80846d15833f",
+   "sha256": "d86d835d61fa762c6a0ccbdd0bdfa622061ac26d26930effba4ea869e9b9a57e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18310,10 +18310,10 @@
   },
   {
    "ordem": 147,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-147.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-147.json",
    "total": 20,
    "acumulado": 2940,
-   "sha256": "0b7dc15c95afbb4816f9058e0dfede89d8b88b1e529026b98e1ba8027ef829e3",
+   "sha256": "f747938a450b71648fb66910a452fee35dfbef0efb637143e269841e360e80f5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18436,10 +18436,10 @@
   },
   {
    "ordem": 148,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-148.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-148.json",
    "total": 20,
    "acumulado": 2960,
-   "sha256": "a658e9c36bc2c7ea564f9710a666cb245c4744ec5396bf55122764e53b3f1751",
+   "sha256": "ff649a6d50178cbf9b9a7e2888e83465ded8db56b2f03c47d78fcaf7fd0cedc5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18561,10 +18561,10 @@
   },
   {
    "ordem": 149,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-149.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-149.json",
    "total": 20,
    "acumulado": 2980,
-   "sha256": "cd484929e045780a5ac4845534da9811af46871c4b7c50eb1e0507be7439ee64",
+   "sha256": "acc061efcecd023bfe076352a2ce087634e505ef94ebe14a9dccc18a4443171e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -18687,10 +18687,10 @@
   },
   {
    "ordem": 150,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-150.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-150.json",
    "total": 20,
    "acumulado": 3000,
-   "sha256": "862ec029fd956f9ae371d3ff251f8d67bfad6bc21af4f75f01fe55f08a53b012",
+   "sha256": "7302971cb84e6cddc524495741cef14f035ed5b4177962b728d9270a1da6f0df",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18812,10 +18812,10 @@
   },
   {
    "ordem": 151,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-151.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-151.json",
    "total": 20,
    "acumulado": 3020,
-   "sha256": "857590d957f33588820918d5f16f4061ac766149baa7b7b8fe9867bf919be08d",
+   "sha256": "424319b2ee569bc5ba6d91aa4c20eb1034d07001fa824d9d6e4e5fbc7841d451",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18937,10 +18937,10 @@
   },
   {
    "ordem": 152,
-   "arquivo": "saida15168/pedacos/ccbuirapuru/pedaco-152.json",
+   "arquivo": "/tmp/top36-saida/pedacos/ccbuirapuru/pedaco-152.json",
    "total": 14,
    "acumulado": 3034,
-   "sha256": "369a8c2a0e03fc9c857f53f86a336f215f96fa9293c96105711cefcb6b8a68a0",
+   "sha256": "86451166eae734e5ec8d7f7bfd7da5b3cb85bff5bd8b3fd141d904d87b14de3e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,

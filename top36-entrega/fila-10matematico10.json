@@ -7,10 +7,10 @@
  "pedacos": [
   {
    "ordem": 1,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-001.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-001.json",
    "total": 20,
    "acumulado": 20,
-   "sha256": "c8ac4bb8ad556385bcf65ddaedbff05591ebdbc3c96a3d33a8132efd02beccee",
+   "sha256": "aead9d0407c69eabafa35d5aa25613e1708e6121089f6f5baa2da050c2781eb3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -133,10 +133,10 @@
   },
   {
    "ordem": 2,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-002.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-002.json",
    "total": 20,
    "acumulado": 40,
-   "sha256": "8483b5680d10af0b15f1e9824475790fec66982716001d0951caeb3ac212b9e5",
+   "sha256": "c66e58b4f8bc51de85252e6832151082cdef6c2a82b394076221bdc3715655c8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -258,10 +258,10 @@
   },
   {
    "ordem": 3,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-003.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-003.json",
    "total": 20,
    "acumulado": 60,
-   "sha256": "6f24eee507854fa7ca1c4130f5790ea49e932387671d2f8f230d35e94e9da071",
+   "sha256": "fe34ee9724a87f5665a9ac7dab93769edee180459e779972326c460081dbc113",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -383,10 +383,10 @@
   },
   {
    "ordem": 4,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-004.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-004.json",
    "total": 20,
    "acumulado": 80,
-   "sha256": "3899c559df0ef7676a7b4905f239d34f6124fa4a4ca2f78f9e2a15a52a2e8fe3",
+   "sha256": "2a8be8c9423299e81c8b5f7ce80564aa62576f872fafa71b5afcad349b5333d6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -508,10 +508,10 @@
   },
   {
    "ordem": 5,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-005.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-005.json",
    "total": 20,
    "acumulado": 100,
-   "sha256": "a74ad24c295aaa851fa2c8c3df147864227671f6bea59b5bf888d8838b633bca",
+   "sha256": "5b95f633d966c37eb9d017eec21b83568f08399e740cdac2d10b9e4ba9cacc64",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -634,10 +634,10 @@
   },
   {
    "ordem": 6,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-006.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-006.json",
    "total": 20,
    "acumulado": 120,
-   "sha256": "4ab899d4b4d49e924a90cb553c74662c793934bdba9d8ad297118bc584706680",
+   "sha256": "0af0189acdf74f212dc64b927861c68c59b1f270fbf2c810eb00af9ce35049ae",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -759,10 +759,10 @@
   },
   {
    "ordem": 7,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-007.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-007.json",
    "total": 20,
    "acumulado": 140,
-   "sha256": "03060a5186aeb305f27213a0a22c56737aa11b8adc4c5c03b4faeb0598c34460",
+   "sha256": "4f6e0e3054b2d2ff5db5b95e06568bcf00733e0d3be5671c6cb6c2b262378784",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -884,10 +884,10 @@
   },
   {
    "ordem": 8,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-008.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-008.json",
    "total": 20,
    "acumulado": 160,
-   "sha256": "6b1c997054476e1e2096f882b5eb727fb869ac42c3a69a500a1d56b21c7e6be2",
+   "sha256": "fb958b99993475516884ae8d0ccf30eb3f13d886fd950f508eb974df325cf5b2",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1010,10 +1010,10 @@
   },
   {
    "ordem": 9,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-009.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-009.json",
    "total": 20,
    "acumulado": 180,
-   "sha256": "25221e49946dff040c233200658ce0bca8273e36724bd1c8f5ec7f2fbd0b89b3",
+   "sha256": "e06af068019f82eed4d2b16e7abc594c8cce6c90d6a88269083c2fc225eed77e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1135,10 +1135,10 @@
   },
   {
    "ordem": 10,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-010.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-010.json",
    "total": 20,
    "acumulado": 200,
-   "sha256": "a235e711932275b8ef8e03d8b6c99f8383536a4f48d003a54ff6c0f2f3ee4a5e",
+   "sha256": "7e644ded4e2fbae669de68aa8d16216ebd1a96589ae99f04b59ef6f038b0191d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -1261,10 +1261,10 @@
   },
   {
    "ordem": 11,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-011.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-011.json",
    "total": 20,
    "acumulado": 220,
-   "sha256": "8c6a6d51a65bd58a34a3866610710157cc5fd9499cad2834e66b187ce3ede135",
+   "sha256": "641d9f75e5583c8bdd577b88deab3d7c9ab9aec63effd5e178d69843a0d10cc6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1387,10 +1387,10 @@
   },
   {
    "ordem": 12,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-012.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-012.json",
    "total": 20,
    "acumulado": 240,
-   "sha256": "8acc9a84aa0add92106eb57bae999c71b59feabe9705f7e65714c580da22b9f2",
+   "sha256": "36e9e4d2caa231f2759050e02ee8f3595562c993b22663715e7f65995ef68f32",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1511,10 +1511,10 @@
   },
   {
    "ordem": 13,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-013.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-013.json",
    "total": 20,
    "acumulado": 260,
-   "sha256": "24c73db5461b5c11ae5d4a326a33a58234363fdca69c297affc3616b9b3f8fa9",
+   "sha256": "84a95d038ac79b31cf14d2623e289a2e668bb867c211704737f5893384fcacf3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1637,10 +1637,10 @@
   },
   {
    "ordem": 14,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-014.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-014.json",
    "total": 20,
    "acumulado": 280,
-   "sha256": "942cc8e7586d7bfa65852ed39dc6047b1eef032c2f9c444f72a21096858e8bf9",
+   "sha256": "8842018fe06743ccc77747de3d6d9b2f6ccb059a599d1164a92ac68c1e0b1ee8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -1762,10 +1762,10 @@
   },
   {
    "ordem": 15,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-015.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-015.json",
    "total": 20,
    "acumulado": 300,
-   "sha256": "eef04920f86b2199b3c882e983917ecf4c6d4e9a3f64f2c773d4d386dc84a890",
+   "sha256": "dab664f7b224dde0fc52c7afe5c44dd3bacbecfdd2f25187bd6488a4196306d5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -1888,10 +1888,10 @@
   },
   {
    "ordem": 16,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-016.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-016.json",
    "total": 20,
    "acumulado": 320,
-   "sha256": "548142c7aa4ef738141e834714a4579643f8f814743feb48b0bdfa6d17579e9f",
+   "sha256": "080afd16f3e13154679cbf53ba4aabbee95f1370325f3c65414db4e51052e48a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2013,10 +2013,10 @@
   },
   {
    "ordem": 17,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-017.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-017.json",
    "total": 20,
    "acumulado": 340,
-   "sha256": "41a48f105bb3ff9b3ed8a04702f0b519631c93727efaf88701f3dfcf1ad98c4d",
+   "sha256": "d234ae7a1eead23ce45477d4170f846d5bfa590b88f883435069b80e3c55e3b6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2139,10 +2139,10 @@
   },
   {
    "ordem": 18,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-018.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-018.json",
    "total": 20,
    "acumulado": 360,
-   "sha256": "78a59cb6a66806675238a2ed67967a59e4d0d5826c30039be262194bf0336966",
+   "sha256": "670800b14b3d464df436330e6303f88bdaa85013a34330018021cfd472622855",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -2264,10 +2264,10 @@
   },
   {
    "ordem": 19,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-019.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-019.json",
    "total": 20,
    "acumulado": 380,
-   "sha256": "bd12bafaa0ef3e1dd8bbdcf1b942c8377d8ef7cfd42fa3065cebb20be84da129",
+   "sha256": "eead9e979617d770565a19c9001992b410d31fc94edeafd0d90a2a17f7b149f5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2390,10 +2390,10 @@
   },
   {
    "ordem": 20,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-020.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-020.json",
    "total": 20,
    "acumulado": 400,
-   "sha256": "4b37d53b39c9265ed3c967d1ab3226d1cbaad7ad8bad6681f6c4a50d2cc96ecb",
+   "sha256": "5b9f15a38b5f83f59a28a1988cb180127bb46fd496d93f0cc0530ca16c3dc14d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2514,10 +2514,10 @@
   },
   {
    "ordem": 21,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-021.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-021.json",
    "total": 20,
    "acumulado": 420,
-   "sha256": "06d2b66bd96f8082b4a1ef5cf041fe17d74b3eac6ae0059f775a5c1f434ee349",
+   "sha256": "3fae697c64c18c7d4049765216bff1873ef1f86ad56b8b072c17753f0bb52ec9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2640,10 +2640,10 @@
   },
   {
    "ordem": 22,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-022.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-022.json",
    "total": 20,
    "acumulado": 440,
-   "sha256": "ae451cbb043f16a966b10706b40d9929aaa6d2651756748c6e9b0704062822c2",
+   "sha256": "5ac8d19350c0e41adf710bf5019307b5cd3b3d299cf4e9b58bbc96a91a1d26e6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -2765,10 +2765,10 @@
   },
   {
    "ordem": 23,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-023.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-023.json",
    "total": 20,
    "acumulado": 460,
-   "sha256": "fdc4ae533c04b2c8c19095a2bf22fc6c4d476102bf0eb1e254fd453d70b89928",
+   "sha256": "787880c82de7e1fa8a1c551f9ee36937cbc7b34cddacbd11b84f4234ae57649e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -2891,10 +2891,10 @@
   },
   {
    "ordem": 24,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-024.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-024.json",
    "total": 20,
    "acumulado": 480,
-   "sha256": "2a7429cb17ab9af2b4693fd23cd340369ffa09d4ff28cf83fc84a03c1ebe87f9",
+   "sha256": "6140e83c446096317bef77d77deabb36a1f15bbbf1ac279e7d4244530bbe6b87",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3016,10 +3016,10 @@
   },
   {
    "ordem": 25,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-025.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-025.json",
    "total": 20,
    "acumulado": 500,
-   "sha256": "1487fdaa1ef0bc42d9ac52d8890742335e05f1760256f657d793f0d026fbf905",
+   "sha256": "9482e7f899a0eb0fd07545a107f7e99725727933ef38dabe8077c8bf89a16d13",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3142,10 +3142,10 @@
   },
   {
    "ordem": 26,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-026.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-026.json",
    "total": 20,
    "acumulado": 520,
-   "sha256": "676301d886ebfd3525a0801072d2ad5513789a51d3bb8f322256a9e150223a47",
+   "sha256": "3e68acb7b7f5f6fc2967c3ae30a98c400441bfe8845121f9c4327b437a568f16",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -3267,10 +3267,10 @@
   },
   {
    "ordem": 27,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-027.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-027.json",
    "total": 20,
    "acumulado": 540,
-   "sha256": "2d3cf2058f2ae9575c51670125a9c765c5cf0c9443bc3a033080337daebaf817",
+   "sha256": "7c732fea2d35cb90d903e9ee19d17a0a75e9eca1e711505a258148a70830d49d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3392,10 +3392,10 @@
   },
   {
    "ordem": 28,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-028.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-028.json",
    "total": 20,
    "acumulado": 560,
-   "sha256": "a43ea132c853d35cef41a78558fa2b71be0384f00657f808b59e67950683ae9b",
+   "sha256": "04d588ba58ffd2d2d8440f676ac3be94539116e38e559b16fed2e9a76fe941f4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3517,10 +3517,10 @@
   },
   {
    "ordem": 29,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-029.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-029.json",
    "total": 20,
    "acumulado": 580,
-   "sha256": "1c322c77a0b5dc1abe671adc6587dcfcad89fe91b02256238494b8421f74ac35",
+   "sha256": "470088ad58217cbf2e70e92ec4726f430fd38ecf50d539d9cc039156134aba40",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3643,10 +3643,10 @@
   },
   {
    "ordem": 30,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-030.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-030.json",
    "total": 20,
    "acumulado": 600,
-   "sha256": "3130dd024147918070d2a3649d74a0640a5727a8d9089967efec154fce02d9f8",
+   "sha256": "321fb9f9ef5935dbdacadaa9921b536b853570ffe6a8bc3c5be5299c300efa8c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -3768,10 +3768,10 @@
   },
   {
    "ordem": 31,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-031.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-031.json",
    "total": 20,
    "acumulado": 620,
-   "sha256": "63e89c8a470146f9a9d527349ebb7950e6cdfd91b7d7476d61aac45b7522b261",
+   "sha256": "891608b311a41c7f73851ab6cd93a066f9ef41dcb1c3ca75d42a2a3831f6ccf3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -3894,10 +3894,10 @@
   },
   {
    "ordem": 32,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-032.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-032.json",
    "total": 20,
    "acumulado": 640,
-   "sha256": "53887480085b741dec3957cd81fb11fd298e8c8f146e45b65ea9c21ccb54cc37",
+   "sha256": "afe929e2bab346fd17c4d5326afd9a071aca2dd09ea26e3d281cd2f016668a3e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4019,10 +4019,10 @@
   },
   {
    "ordem": 33,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-033.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-033.json",
    "total": 20,
    "acumulado": 660,
-   "sha256": "7b5363836258574e4ded8640ab885f99356c39310e7dd0a1e90de77b72c0983a",
+   "sha256": "818f284e345dda31fa62a987dfb7c5d9877089e1aff67cc3526789e267c86e51",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4145,10 +4145,10 @@
   },
   {
    "ordem": 34,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-034.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-034.json",
    "total": 20,
    "acumulado": 680,
-   "sha256": "57d4dd26639d6285bdc9edb5006daed864ec68f323c505505712259485c1dfba",
+   "sha256": "48d98db98f4d53c9e909ed870c8fe30f2944560e21d8899d0b72c973978e497b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -4270,10 +4270,10 @@
   },
   {
    "ordem": 35,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-035.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-035.json",
    "total": 20,
    "acumulado": 700,
-   "sha256": "2a5f420f8bc2fdf38869e1e8b60ff759b9d748339d2a648e6261bad30e83c451",
+   "sha256": "239bb90a1b153ed47071a6196405a3c357440355cf587e95806c1c177cc71a4d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4396,10 +4396,10 @@
   },
   {
    "ordem": 36,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-036.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-036.json",
    "total": 20,
    "acumulado": 720,
-   "sha256": "1a90d7a77715afe56788756cf983d01c8c2d05d69d2923d836f1684a52f320e7",
+   "sha256": "3898828c16f982bec33569f4e9f309977eb66cd3bf20cdd18466ef0309f6d77c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4520,10 +4520,10 @@
   },
   {
    "ordem": 37,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-037.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-037.json",
    "total": 20,
    "acumulado": 740,
-   "sha256": "989947a6501065e742ad4184a372794d0d6dad0737347f1a0862d17d6e140fb2",
+   "sha256": "686f17874d50b1d6989a31d6811ed2d4e08f726086c71c2ccedfa57861656c4c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4646,10 +4646,10 @@
   },
   {
    "ordem": 38,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-038.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-038.json",
    "total": 20,
    "acumulado": 760,
-   "sha256": "a706a52d39e7b488b9f5c2bb0e8162092fec544772f9b283d517cd53a76b6f47",
+   "sha256": "6b21bb843a725b37a48c09bfd4dffb5848bcc1cd1ac27d1f144b867fb06ff154",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -4771,10 +4771,10 @@
   },
   {
    "ordem": 39,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-039.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-039.json",
    "total": 20,
    "acumulado": 780,
-   "sha256": "99e6d31bcd8cf749e503ae8cda4130aeaedde037b065b58eab93ebc0ebdfc097",
+   "sha256": "b713318dbd842ec1554166151a52b1509ac53896ff7e9faa10231bcd96b536fd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -4897,10 +4897,10 @@
   },
   {
    "ordem": 40,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-040.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-040.json",
    "total": 20,
    "acumulado": 800,
-   "sha256": "8e5ed591ed59dcc1400b09e330d55ca3840a39a2e1aea021343c5c707c7adc13",
+   "sha256": "4e67ed71e220e8c11e0ece7aefe33868a32e4f86700f59d0c6f49fd9ca1fe725",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5022,10 +5022,10 @@
   },
   {
    "ordem": 41,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-041.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-041.json",
    "total": 20,
    "acumulado": 820,
-   "sha256": "df0bf22885269719e349b6b861fbe436a83f8178203eebe1175b142a9f4edb30",
+   "sha256": "56ae856442108c956d41cbf7013400d7bb473905cf8e779eb9c518386967916c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -5148,10 +5148,10 @@
   },
   {
    "ordem": 42,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-042.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-042.json",
    "total": 20,
    "acumulado": 840,
-   "sha256": "836ea5f9637f1ce8b66b1c8ca2758ee34b1645fe640e628634b901a293217bdd",
+   "sha256": "cf337293ab877c77835b243aff628579a02728da84f591b609815dd86637e3f6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5273,10 +5273,10 @@
   },
   {
    "ordem": 43,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-043.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-043.json",
    "total": 20,
    "acumulado": 860,
-   "sha256": "86d0a8719766ee771bf95a6bd9aeb2eb1f892c8800b29abf75217a8d19e85b75",
+   "sha256": "96001837bca9e45c421f8e9964973d255e799674d8119339d94c86ad05bfb698",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5398,10 +5398,10 @@
   },
   {
    "ordem": 44,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-044.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-044.json",
    "total": 20,
    "acumulado": 880,
-   "sha256": "c9b01fda387cf3bc2d1d9064dc3ad1d4d16f15275e17a73f8337ea96168d9509",
+   "sha256": "85938ec7cf39d5c24c8a0ff05b3241bd4fb4080f389e45e06b21f2bfaf94cf06",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5523,10 +5523,10 @@
   },
   {
    "ordem": 45,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-045.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-045.json",
    "total": 20,
    "acumulado": 900,
-   "sha256": "56fd35b87425fa539e61ba0ab6bd93f473f9dff507b6d7311311f9a64057b352",
+   "sha256": "87887b8876760d61b4bf9a67eb468e189406ac09f7113ed77a81e4dee1b701be",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -5649,10 +5649,10 @@
   },
   {
    "ordem": 46,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-046.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-046.json",
    "total": 20,
    "acumulado": 920,
-   "sha256": "a67f18f5a6fcdf2433e085977722ff8ddcc17ba9676a337e1c94fcad16c7fa0b",
+   "sha256": "3eeff1048b42c218cb5b5c05caa7a61ba21a7a7fa1cf4ac52f1eb7817946d13d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5774,10 +5774,10 @@
   },
   {
    "ordem": 47,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-047.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-047.json",
    "total": 20,
    "acumulado": 940,
-   "sha256": "ee8bc153dc90676048661570d8683b623eeff3e4971127ac24c5891b9e890089",
+   "sha256": "6fd2cc533f4d0b4371e271cab80e2a5e84a9231f442e03edffc61f61d7ac84f7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -5900,10 +5900,10 @@
   },
   {
    "ordem": 48,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-048.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-048.json",
    "total": 20,
    "acumulado": 960,
-   "sha256": "f0128fb088643e5abfcabbe10176dc54f2943295819ad8349f8257a9d00dd8f9",
+   "sha256": "d6bdcd53366ab1de11666042f31cf6f41ca76b6a5e2c1800833c75417a8d546f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6025,10 +6025,10 @@
   },
   {
    "ordem": 49,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-049.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-049.json",
    "total": 20,
    "acumulado": 980,
-   "sha256": "1efea55d8d3c446b7d116d90b6a318692fda5d348d74df524a9dedc1f2274c68",
+   "sha256": "666ad03b70616820c5d5bc60af9fe1103a92514b6b831abdc6208732e5e2e9d8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -6151,10 +6151,10 @@
   },
   {
    "ordem": 50,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-050.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-050.json",
    "total": 20,
    "acumulado": 1000,
-   "sha256": "007a9d527757dfe2d16e2be37bbb5e4138a4cb51818ee906ce537cc6eaf28a78",
+   "sha256": "61de2525a8913a45c811200d44b83c4eebd7d4b9eccadcbaf03ec22107863ae6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6276,10 +6276,10 @@
   },
   {
    "ordem": 51,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-051.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-051.json",
    "total": 20,
    "acumulado": 1020,
-   "sha256": "b967197f5378a9429fa95a3ba7f194e682293aaf142a7628e7d754ad1e5ed96a",
+   "sha256": "5b0a354ebc76b2d0361a51005552b7dbd3653471c9577cf3891f1ae36f630ef8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6401,10 +6401,10 @@
   },
   {
    "ordem": 52,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-052.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-052.json",
    "total": 20,
    "acumulado": 1040,
-   "sha256": "75e065517f91990cd2b4ae1b64d75d5edc725070d2d665b93b271797ab5f3a1d",
+   "sha256": "d8746c748dfe4510e15d31229984823bc4e30f7ddca274ad312f4d372b91946e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6526,10 +6526,10 @@
   },
   {
    "ordem": 53,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-053.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-053.json",
    "total": 20,
    "acumulado": 1060,
-   "sha256": "116a8f25620809aa34729ac651496c70b3c14eabdce4c84c07fd2cee52f36584",
+   "sha256": "b1669f67c947bef13694370a708fd952269fae9ee64cb93edd85f808dc659ebe",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6652,10 +6652,10 @@
   },
   {
    "ordem": 54,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-054.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-054.json",
    "total": 20,
    "acumulado": 1080,
-   "sha256": "ce558f86f95cf13811874a501b9ca4f26c6c6a86c56a95d98fdb7e87c96fc96a",
+   "sha256": "9048c6b57f4555f3f01c6f35a29d519054b7a441eea0f045f35a056c79461a26",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -6777,10 +6777,10 @@
   },
   {
    "ordem": 55,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-055.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-055.json",
    "total": 20,
    "acumulado": 1100,
-   "sha256": "8418a345c1cb90366968b4ba0eec1d2c67439a7e662b3d36e392047c11c8bef6",
+   "sha256": "3fb69503f2acf2d72daf4adb89ef942ee1a51e9d738c4fc8409eadde282606cf",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -6903,10 +6903,10 @@
   },
   {
    "ordem": 56,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-056.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-056.json",
    "total": 20,
    "acumulado": 1120,
-   "sha256": "39f97bad11cfb4bdddc46f76c6c320910da3fe338139332ff29cf4c81fbb7688",
+   "sha256": "9982230f1135d3cf7ff2166fd735ff2634f7cb28fa959f6366a75b9cf47bc6cf",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7028,10 +7028,10 @@
   },
   {
    "ordem": 57,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-057.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-057.json",
    "total": 20,
    "acumulado": 1140,
-   "sha256": "080fe711ab4c5a721d8ba0eb4f693e059e2617957739eead63fcc53e3e41a6d8",
+   "sha256": "9728f191f04dd109bcace0cbc791d2528b86fa4db3cbee7868a3ead057371992",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -7154,10 +7154,10 @@
   },
   {
    "ordem": 58,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-058.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-058.json",
    "total": 20,
    "acumulado": 1160,
-   "sha256": "4f4efa230a489eaeed50a6a5b1ef9fd6e10c4def31afd3dff31eb0d82eab0b11",
+   "sha256": "c768575c4b1ec43e765849fae8dbaa4d2ca8e9a866940da68370969c220047ee",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7278,10 +7278,10 @@
   },
   {
    "ordem": 59,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-059.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-059.json",
    "total": 20,
    "acumulado": 1180,
-   "sha256": "0cecdd205398518f8cca6a3e73c0aeb910e51799a371b01c226957c81d32b06b",
+   "sha256": "4abaa97097e8443447b4939f25849cded50cca03a81f669b4e4377f9230fbe4c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7404,10 +7404,10 @@
   },
   {
    "ordem": 60,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-060.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-060.json",
    "total": 20,
    "acumulado": 1200,
-   "sha256": "485e6e935c4ad2fcdcf2179d0ab918b2990f2fc25026ff0c056f4fe8c160d028",
+   "sha256": "f84dec0821b4cab35ed4a53db888e9b0eb62e2972d55be2f34d0d2ae662f33d6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7529,10 +7529,10 @@
   },
   {
    "ordem": 61,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-061.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-061.json",
    "total": 20,
    "acumulado": 1220,
-   "sha256": "e6bc651ef58f6a908d354f0d13819a18576df067073946539168ba4ce002f189",
+   "sha256": "b232fc3c3d50b2fc8f6d787f52bebe4fb972912ddbad5ff392e7364b5aa784df",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -7655,10 +7655,10 @@
   },
   {
    "ordem": 62,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-062.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-062.json",
    "total": 20,
    "acumulado": 1240,
-   "sha256": "7bb8a0b2c5972fb2d3e7396ca52ae99d16fe0a978924dcaeb8700384ea8ad6d0",
+   "sha256": "2904aa8995e2b076fd929fc5e5a9b57e6dfee3af7f8ad1f3600c4e60aa21e1c5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7780,10 +7780,10 @@
   },
   {
    "ordem": 63,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-063.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-063.json",
    "total": 20,
    "acumulado": 1260,
-   "sha256": "6cd972e44bf012453e7b2e82ec8622c6cd02fb854705b30e2d2a1d5701dc1ba9",
+   "sha256": "cf13272cc66564cdfffeee2a1cd698bb152153e39116bbbf03056a489d71d585",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -7906,10 +7906,10 @@
   },
   {
    "ordem": 64,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-064.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-064.json",
    "total": 20,
    "acumulado": 1280,
-   "sha256": "17530cded3e4e2f34f489b3c9269e77052580b016d10f133823fbda3b092a371",
+   "sha256": "5510f4a123ad4268f890d1305cf6955eecd2391efbf9f5212be3acb132d0add4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -8031,10 +8031,10 @@
   },
   {
    "ordem": 65,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-065.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-065.json",
    "total": 20,
    "acumulado": 1300,
-   "sha256": "1b426725662fa36c8e3da8bd4b96f9c9698f24377a038dd14e3a3c1e65421a1e",
+   "sha256": "3cc9c33499fae4109f914ba491ba393239e38962831fd8c0d3b1725e1a5da5c7",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8157,10 +8157,10 @@
   },
   {
    "ordem": 66,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-066.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-066.json",
    "total": 20,
    "acumulado": 1320,
-   "sha256": "c5d2f43ecb7433191f84c06f1a9f189daa799f96e0add48d24f9ab1d8c88f1a5",
+   "sha256": "b2cdb8d42b28267400027223b5cdda14dcb4c2eea173a8efbf83200eb522e617",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8281,10 +8281,10 @@
   },
   {
    "ordem": 67,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-067.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-067.json",
    "total": 20,
    "acumulado": 1340,
-   "sha256": "8945cd4d19df217ed9f987ebe20eba353723abfdbf10b270b1a3d0d4fac3f145",
+   "sha256": "3f898dd0591203bf25e1a4b18c5e5331595089ae0258be8c099a215a46494d79",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8407,10 +8407,10 @@
   },
   {
    "ordem": 68,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-068.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-068.json",
    "total": 20,
    "acumulado": 1360,
-   "sha256": "923bf9046c4ea770d5cffedb4d777d7d815cc73670c6359109a87a3bd89e68a6",
+   "sha256": "f98146e2ee705a6e9c5390b0b312191c2e7ed687c27bd57809b35ea99cd580f9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8532,10 +8532,10 @@
   },
   {
    "ordem": 69,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-069.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-069.json",
    "total": 20,
    "acumulado": 1380,
-   "sha256": "6a7413d477bab77b9fb62fee5d58ca03c02101136776c70efa760a7b9487a5d4",
+   "sha256": "6d71897ffa3e55277fc2601a2ee90015180089553a6e0f8f5ad833cd022bd4d1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -8658,10 +8658,10 @@
   },
   {
    "ordem": 70,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-070.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-070.json",
    "total": 20,
    "acumulado": 1400,
-   "sha256": "28c285768c1bd565fe644ec5dab597478d5d256559cec7fd0ad25b74267ff3ab",
+   "sha256": "6601b67e13e14e9a477777dedee6d65f309dad7f99df62bc4a70a965420ca736",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8783,10 +8783,10 @@
   },
   {
    "ordem": 71,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-071.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-071.json",
    "total": 20,
    "acumulado": 1420,
-   "sha256": "b9dc22888b9d28f77762c50ce1fc65d38f4bf751e832241369f66a1a6cd33f70",
+   "sha256": "6514f06189427166f41085e84e352a4744ac0b325ce27465b5a04709af3fd546",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -8909,10 +8909,10 @@
   },
   {
    "ordem": 72,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-072.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-072.json",
    "total": 20,
    "acumulado": 1440,
-   "sha256": "b31550267c8124e35b74dfad9a7a1653b32f94b0f9737a983dc128e74b4fb3f2",
+   "sha256": "f21f8ff761bb2109121c541e060f0d867b2345684ff7c6b7def5f7e37c4e999a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -9034,10 +9034,10 @@
   },
   {
    "ordem": 73,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-073.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-073.json",
    "total": 20,
    "acumulado": 1460,
-   "sha256": "16c288d5db489e7e883565f56177b06f39aa31d47229c719f9f3790f49f01682",
+   "sha256": "3b42d2494f07e35117e27a9854107eb09aa0f6c25318ecf4fd37541aa4095912",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9160,10 +9160,10 @@
   },
   {
    "ordem": 74,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-074.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-074.json",
    "total": 20,
    "acumulado": 1480,
-   "sha256": "8cbf75b7509e2d74c6710bd2dbcb1421cac66f71f3903e0a52cb2eb570da8ec6",
+   "sha256": "5bdf083086e7330a3dededab0afb95dcf900383e55df7df6e67062da43ce722c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9284,10 +9284,10 @@
   },
   {
    "ordem": 75,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-075.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-075.json",
    "total": 20,
    "acumulado": 1500,
-   "sha256": "bdb0d4a866d9c39c6b50082324bb32fb66e71dbb6841d84ba23de1e69a42da1c",
+   "sha256": "dbe643e49abfe89ac13e2d9d280c538e9ddf4f32f7eda8612d786bfed027ab50",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9410,10 +9410,10 @@
   },
   {
    "ordem": 76,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-076.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-076.json",
    "total": 20,
    "acumulado": 1520,
-   "sha256": "4260dbc0586423875783732f1b3483b31051fef984fc666d30c35770096ecfc4",
+   "sha256": "989f3362b484d85a1abd58bb14175ff5457db870e6ff925fb86d5466047532fb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -9535,10 +9535,10 @@
   },
   {
    "ordem": 77,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-077.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-077.json",
    "total": 20,
    "acumulado": 1540,
-   "sha256": "e32129485490e5c7e9f4ea86f1507c961e1daba517bf7c7dc763bd0026a6b69f",
+   "sha256": "5c0034deff506b033ee40d98854de27fbb6fd5590957ad559baf81c1a31d9ee6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9661,10 +9661,10 @@
   },
   {
    "ordem": 78,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-078.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-078.json",
    "total": 20,
    "acumulado": 1560,
-   "sha256": "ef271763b36d367bfb47b8a4dcb77e85c1f989e6084b690a4065812685dae2ae",
+   "sha256": "8cfa7f9060a5ca0a5f879a7378ea38357f96369ffc0ec1cac32c21e241f7b25b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9786,10 +9786,10 @@
   },
   {
    "ordem": 79,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-079.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-079.json",
    "total": 20,
    "acumulado": 1580,
-   "sha256": "0ed2f12a470c9c939a3b901493f5cdd83151f75e97f1ad6ff9a33782830c1bb9",
+   "sha256": "2a837300dd2743849582f6f13abf4caa25634ef59d54907cb25d609122611b5d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -9912,10 +9912,10 @@
   },
   {
    "ordem": 80,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-080.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-080.json",
    "total": 20,
    "acumulado": 1600,
-   "sha256": "88cd150c417c4d4d07d8cf258d87173fa8d188a1530d9a61106fa9bc6342891c",
+   "sha256": "320e95d880579714bc94294bacec8a1d109e983498f7f3f2b1cc7b447722d32a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10037,10 +10037,10 @@
   },
   {
    "ordem": 81,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-081.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-081.json",
    "total": 20,
    "acumulado": 1620,
-   "sha256": "a8b48c61b838b0a2be40e35fbb0c50656cb01fd6117c41f3b08d36e6da6cfb6a",
+   "sha256": "73b4761dbf2d790b6f96ea8e8f7a13371929628058fd5e7964476cb02a8434c5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10163,10 +10163,10 @@
   },
   {
    "ordem": 82,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-082.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-082.json",
    "total": 20,
    "acumulado": 1640,
-   "sha256": "a72d1dbe6f96abefc3ac7124b1cfc13e5afc05907a8c1f31849730ab8cc19397",
+   "sha256": "0625cd3a4d2df757669f2f86867f885305a11ed95847443cd30d5b804997bdb9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10287,10 +10287,10 @@
   },
   {
    "ordem": 83,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-083.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-083.json",
    "total": 20,
    "acumulado": 1660,
-   "sha256": "362b88dccd4b0250aaaac4b0449f372a2c8b504eb2bba66913baccc263eb9c14",
+   "sha256": "4cba1bd0a992dc03ff7168809ed6d9921de75e2643b71e73b59798c6d788213c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10413,10 +10413,10 @@
   },
   {
    "ordem": 84,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-084.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-084.json",
    "total": 20,
    "acumulado": 1680,
-   "sha256": "d28b1425fd17a1b5448b27ca22576578ba85df4e954160aa36748453f3bea958",
+   "sha256": "8701b2100fc0f2498a6b9dca8c2d431d4c932431f5334fbbd2a0cdf82404252e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -10538,10 +10538,10 @@
   },
   {
    "ordem": 85,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-085.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-085.json",
    "total": 20,
    "acumulado": 1700,
-   "sha256": "2533124e68da350508c7b103986c5837703a7708984ebd3fb759f4e4a915d450",
+   "sha256": "e9de4242390521ab9ad2894363671f88acdba7a92de855eadafc19ab8b292299",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10664,10 +10664,10 @@
   },
   {
    "ordem": 86,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-086.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-086.json",
    "total": 20,
    "acumulado": 1720,
-   "sha256": "d010fc0201620b166238b0301bcb6d1fddb9888056ee6c35d7471c32757419a1",
+   "sha256": "7e146fec235f7a9a6c7f2e28ece356eb0ec88ec54b0e1563b0bba6421b120abb",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10789,10 +10789,10 @@
   },
   {
    "ordem": 87,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-087.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-087.json",
    "total": 20,
    "acumulado": 1740,
-   "sha256": "f37a3e8bf49a53360716d60dd984c99ac0e7e62d3444ea147a1be9cd773ca08d",
+   "sha256": "903f8800114b3a2a1ee3251c276510f1ea05e777bc82ea957fdccfd387e0d207",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -10915,10 +10915,10 @@
   },
   {
    "ordem": 88,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-088.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-088.json",
    "total": 20,
    "acumulado": 1760,
-   "sha256": "eff5afebab20c883cbb33e1fca45e83cc12598d948e4fb6578aa9594b0d7da8b",
+   "sha256": "e79562946610c5116845b6708685128e15be5056f4b247a5075a357d4db1b36c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -11040,10 +11040,10 @@
   },
   {
    "ordem": 89,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-089.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-089.json",
    "total": 20,
    "acumulado": 1780,
-   "sha256": "1d28a5eae1d4b302b06b583e3626e548aec0ba46ceb0d0089c21cda193e5f10d",
+   "sha256": "0ef7395fbf17ac9033077dce87bbc2dd052b6f1b51605237a3bd0debb3fbc0bd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11165,10 +11165,10 @@
   },
   {
    "ordem": 90,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-090.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-090.json",
    "total": 20,
    "acumulado": 1800,
-   "sha256": "5af4c6002e9a63ef2042d710c5b90b25be65e2eb2cd899d4e22c53e5bdf32f57",
+   "sha256": "bce35fd7a22e85846182f7ec2adcb012552a5f5cbd5de1f26c6cdc747e4225be",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11290,10 +11290,10 @@
   },
   {
    "ordem": 91,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-091.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-091.json",
    "total": 20,
    "acumulado": 1820,
-   "sha256": "107fad6fb04731819fc3d0d5b4ddd2be4732dd61f2ae6e449204b8ac8b541253",
+   "sha256": "54fc634462dae4459f33aed8cfbec1164dc9940d439e6d24a6330b65714db630",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -11416,10 +11416,10 @@
   },
   {
    "ordem": 92,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-092.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-092.json",
    "total": 20,
    "acumulado": 1840,
-   "sha256": "fead027f3f8f4c2ccce102e5d93b68334a5dd41b066ba8f1ec8074e7a5795fc6",
+   "sha256": "279063e0e4ee3f20fa7b699440bd959c3c5463663f4cccf1636d0e59eb92fda8",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11541,10 +11541,10 @@
   },
   {
    "ordem": 93,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-093.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-093.json",
    "total": 20,
    "acumulado": 1860,
-   "sha256": "042013941533b9babb833bb28d5d54b10c083dd335e136cb4983d65484525ca7",
+   "sha256": "14732176a48093863c02b21f569145a2caf1933d6116f34aec426df51551b649",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11667,10 +11667,10 @@
   },
   {
    "ordem": 94,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-094.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-094.json",
    "total": 20,
    "acumulado": 1880,
-   "sha256": "e08e06cedc928297df5958b0016d7cfaa5628d565041d2cc07e6363d34a9be87",
+   "sha256": "b96baee29a9d5c1a4e3154928447bae5cfc7767108f02ff9389d01f62ce39470",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11792,10 +11792,10 @@
   },
   {
    "ordem": 95,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-095.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-095.json",
    "total": 20,
    "acumulado": 1900,
-   "sha256": "5683e1835ccfd413210f0cb088a46a8216876b9ecb97c7ea006bac0fc8df083f",
+   "sha256": "ea675106bfb1d74f0d3ea9fa443b0750302c210122396a89d1c3e2c42e6e4eef",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -11918,10 +11918,10 @@
   },
   {
    "ordem": 96,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-096.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-096.json",
    "total": 20,
    "acumulado": 1920,
-   "sha256": "4e6417ee2c9db4af80f0582d04be0121997ec31c5d7723c92a02cefd3f47aff6",
+   "sha256": "5478570dc0d14430128576281b66398fe0b145404ec3f29059d97a46d9d69e9b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12043,10 +12043,10 @@
   },
   {
    "ordem": 97,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-097.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-097.json",
    "total": 20,
    "acumulado": 1940,
-   "sha256": "4e5d5f2679189bb20d9795fccab48ebb2cbe17884c834231b5bbcb52e443370f",
+   "sha256": "d32030d6687e2ede2f85a65a4bd214eae1faac4a2ecbaf570ad5da83f8c9db2f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -12168,10 +12168,10 @@
   },
   {
    "ordem": 98,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-098.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-098.json",
    "total": 20,
    "acumulado": 1960,
-   "sha256": "fa4b840609ec12291fbd8fb5ff33d0388298ba699911560fef542e1423878fba",
+   "sha256": "15f30823eaaf922a81ec8aa57e6370326cb0b7ddc0a97b099ef6b5b15a0b7d0c",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12293,10 +12293,10 @@
   },
   {
    "ordem": 99,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-099.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-099.json",
    "total": 20,
    "acumulado": 1980,
-   "sha256": "a722d5e2a6ee921c68376f360bbb086fae591d4783d46cb65b5c5a89feeac8d3",
+   "sha256": "fea310ef2f66db195bfaafff3aa7d985989238430cc94ce10a799d5e9b160c2e",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12419,10 +12419,10 @@
   },
   {
    "ordem": 100,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-100.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-100.json",
    "total": 20,
    "acumulado": 2000,
-   "sha256": "653dfb2b8b3ead116ac20c74dc96372c10d2118a9102fc7cf6368ea47d9240db",
+   "sha256": "f88f1624cb9b4f9f07cef34e23609f3a8c2fa39f91648752ab54dc9feeaa4770",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -12544,10 +12544,10 @@
   },
   {
    "ordem": 101,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-101.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-101.json",
    "total": 20,
    "acumulado": 2020,
-   "sha256": "a242baa0509c271af6b23d0344011c00a9a5c23eac0b2a8b5e73066ba705cb4b",
+   "sha256": "303f5926b3f460e3af74d8987217d32330c018b34d047aff828de312efa4fdfa",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12670,10 +12670,10 @@
   },
   {
    "ordem": 102,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-102.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-102.json",
    "total": 20,
    "acumulado": 2040,
-   "sha256": "910a8c3c4aafbf79f097c8db2b6c4cf49c6b702e86d757b91ceee6e46c3aae0c",
+   "sha256": "39931b9511115ec8cd2320a5f472c0093f6c3ea9209bcc21380a9900de8e8640",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -12795,10 +12795,10 @@
   },
   {
    "ordem": 103,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-103.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-103.json",
    "total": 20,
    "acumulado": 2060,
-   "sha256": "9a7776b262e069241c3814167909a50041b378bac8e8700bca85877ba8e4fb17",
+   "sha256": "4cbb233e3a66319464c653c41d8c65dfd4146195824a0abbda4e4e2ddffb4126",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -12921,10 +12921,10 @@
   },
   {
    "ordem": 104,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-104.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-104.json",
    "total": 20,
    "acumulado": 2080,
-   "sha256": "d5b729ecd93f31bf24ba0a88d2e615ce8963a5d3e6d4392c4f99b7e1fdac38cc",
+   "sha256": "10baab83047514914e624e245643703cb34c475900b9128ad71a791379c57dce",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13046,10 +13046,10 @@
   },
   {
    "ordem": 105,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-105.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-105.json",
    "total": 20,
    "acumulado": 2100,
-   "sha256": "7dd4b9e798b36ba5224b4c082e25e3ac754a802484029ee71e09704428e1b421",
+   "sha256": "0b1497783e6896faceade56a471fe270680bcacf88125621485283b62c6657cf",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13171,10 +13171,10 @@
   },
   {
    "ordem": 106,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-106.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-106.json",
    "total": 20,
    "acumulado": 2120,
-   "sha256": "ac56a5b422b7a8793c811685e0e0783d11cef71559d4cd01eb615c1e676ef910",
+   "sha256": "969ce275550e64708fdcad64bdee331712fc9227a81bf31110a17d4236e6cc6d",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13296,10 +13296,10 @@
   },
   {
    "ordem": 107,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-107.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-107.json",
    "total": 20,
    "acumulado": 2140,
-   "sha256": "3eda288375c7ef15c6fedcf416407b5aca1493c644bd124e0fee089b2e71bddd",
+   "sha256": "30e5f39f55f065a404de9514b5a5945a8489de671ebef5f8129807972c54ddfd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -13422,10 +13422,10 @@
   },
   {
    "ordem": 108,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-108.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-108.json",
    "total": 20,
    "acumulado": 2160,
-   "sha256": "0845005fd00eaee8e16f94e1f172e12e7dc83d52a2a44691b5d9aaf8a04769d3",
+   "sha256": "10027c809457e57cdf88003611c9c0a20a05ea1a1643fe294a586001ed416da1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 4,
@@ -13547,10 +13547,10 @@
   },
   {
    "ordem": 109,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-109.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-109.json",
    "total": 20,
    "acumulado": 2180,
-   "sha256": "9ddae05f3fdd379edf519f86a15b326c49bbce61b335274482c3f328bd4f1e93",
+   "sha256": "4e89d7b169704fe52995d803bc3ea19e4c5114b8421871efc201743095302d1b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -13673,10 +13673,10 @@
   },
   {
    "ordem": 110,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-110.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-110.json",
    "total": 20,
    "acumulado": 2200,
-   "sha256": "dbe64906c131c05e41fbfbd59542090e3fa67ce7a4f910305ad1a354cb60e9b6",
+   "sha256": "4b25340dd391f1102e5daa89f7fadb914abf8607cd3f52cb0f9096d00a1913c9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -13798,10 +13798,10 @@
   },
   {
    "ordem": 111,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-111.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-111.json",
    "total": 20,
    "acumulado": 2220,
-   "sha256": "4888929423e686640aa4ce97b35f4307936cb05894b826cedff9bde9735e692c",
+   "sha256": "acd0fa48d135ed010465c5d18082f2cac1414e52e4217ff432a18bdf84ac5142",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -13924,10 +13924,10 @@
   },
   {
    "ordem": 112,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-112.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-112.json",
    "total": 20,
    "acumulado": 2240,
-   "sha256": "cc276cfecdb5de12d7c5713247915f3545883981dd9d4ec1a14455d042aa9196",
+   "sha256": "70c43b6fdcaf7c934b29a2ed6f3c66485273e36934721d1653adf02e3e159ad2",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14048,10 +14048,10 @@
   },
   {
    "ordem": 113,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-113.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-113.json",
    "total": 20,
    "acumulado": 2260,
-   "sha256": "c84b90a196d87facd25386ab34faa364f3c250ad1ccb3b51ab95e6ee2adfa2b9",
+   "sha256": "a60713167397bbeca884259e9e0dc459f15f01c51f5fac7ca06b9a7c247882a9",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14174,10 +14174,10 @@
   },
   {
    "ordem": 114,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-114.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-114.json",
    "total": 20,
    "acumulado": 2280,
-   "sha256": "a096091facc62e56bc589236fb96236c3f8f1a2efc08463b8e42660a6190f5cf",
+   "sha256": "d10851200268234efd79632e2f78afb394677b0a9c6be56663924cafe977e5bf",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14299,10 +14299,10 @@
   },
   {
    "ordem": 115,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-115.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-115.json",
    "total": 20,
    "acumulado": 2300,
-   "sha256": "4ee97a0cde4f076cc26fd62ae719676659f3ceb36111fc448fa33d582d6f49f0",
+   "sha256": "612d4ffdf916a7c6922f52c73145d71722f005437979e9becc74ecfaadfae70a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14425,10 +14425,10 @@
   },
   {
    "ordem": 116,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-116.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-116.json",
    "total": 20,
    "acumulado": 2320,
-   "sha256": "854fbbdebc351bb663b680eb1e7cf7f31049767566ce6c923eaead718d96a2b0",
+   "sha256": "9bb2d5d3b0fe5801a82a5cbff04751c8c834e16cf523eae3251134ea0a17547a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -14550,10 +14550,10 @@
   },
   {
    "ordem": 117,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-117.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-117.json",
    "total": 20,
    "acumulado": 2340,
-   "sha256": "8e5b94250f828b0ecc2a8b4f15c4d9436b20593dadfe5573d9046d19a7fe4e40",
+   "sha256": "72b2674c6877f5606a965e88870858e1d970fd511fa6b24603fc4bb4e31336f1",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14676,10 +14676,10 @@
   },
   {
    "ordem": 118,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-118.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-118.json",
    "total": 20,
    "acumulado": 2360,
-   "sha256": "3a76708d2758da496bbe0b0c79082835e6435b3c655524bd6c62b4f304252de2",
+   "sha256": "408349eed0c9f79edf0ef6fce9a8a38949654d1832e66e9da6a34e114c0f6968",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -14801,10 +14801,10 @@
   },
   {
    "ordem": 119,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-119.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-119.json",
    "total": 20,
    "acumulado": 2380,
-   "sha256": "d011bb0da6126a34eb8b436be454ca0497bf10a413153b82aaabf9fa98ad53c1",
+   "sha256": "246ddaffa97053bd6bba9be0005816943781bd21e82345c82f49c92ec5989f60",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -14927,10 +14927,10 @@
   },
   {
    "ordem": 120,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-120.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-120.json",
    "total": 20,
    "acumulado": 2400,
-   "sha256": "cfe1245f68c6f502f1eb98cc19b748e7d93f953c7524def76d4ffd66602087f4",
+   "sha256": "c8ae603bc917820bbc771f0e0fbc0ded5d69d2f3f69cd4e1255431bac28c5bb5",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15052,10 +15052,10 @@
   },
   {
    "ordem": 121,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-121.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-121.json",
    "total": 20,
    "acumulado": 2420,
-   "sha256": "1d661d82d6d9b3e6604c75d58053aa868dbc604406a802bd4e1412cd9bdd3b44",
+   "sha256": "5917b4e6a7680ade254273dd122ad0eb21c38175b558c51191798b607b00a3f6",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15177,10 +15177,10 @@
   },
   {
    "ordem": 122,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-122.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-122.json",
    "total": 20,
    "acumulado": 2440,
-   "sha256": "182dbfec6810f5d433a308865b4b59a663e44b8053db0a58a0b550102007f16a",
+   "sha256": "a4c7365e50ce2c8531437f4b7313ef9c2de26c5b0fa8bf5b922a6bc81da48d77",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15302,10 +15302,10 @@
   },
   {
    "ordem": 123,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-123.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-123.json",
    "total": 20,
    "acumulado": 2460,
-   "sha256": "394453b82c8cb8a1879329795ded09cf3c543511744e520a60576d25e5eebe00",
+   "sha256": "18ce91872de304f301d4212ca55babf56b1589eff51013c91bac0efdc6c66e86",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -15428,10 +15428,10 @@
   },
   {
    "ordem": 124,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-124.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-124.json",
    "total": 20,
    "acumulado": 2480,
-   "sha256": "c7d6cc338d12904809a660f23d287d95cf258e9cfd550854d2c5fae98a360324",
+   "sha256": "105d0fbcc5e6b11fa60808ce262164ba3ccb554839760cd09395a9b94c86bb2a",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15553,10 +15553,10 @@
   },
   {
    "ordem": 125,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-125.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-125.json",
    "total": 20,
    "acumulado": 2500,
-   "sha256": "4c878b8a21154e49d5b1f94d53161bae92d10aaeb944d00fbea151fcc15e9d36",
+   "sha256": "fd879479da5b1df951f1c80946c408092d914dbc1907da38c422796f68af8565",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15679,10 +15679,10 @@
   },
   {
    "ordem": 126,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-126.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-126.json",
    "total": 20,
    "acumulado": 2520,
-   "sha256": "35d9c00587e50a39fd0f42ceb5445042efc7aed6e702e6ead85c9a59f64843b9",
+   "sha256": "10d36f5bbc50a77b8313bf14e5f1f37af94d739aaa897e171569cf3408233ebe",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -15804,10 +15804,10 @@
   },
   {
    "ordem": 127,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-127.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-127.json",
    "total": 20,
    "acumulado": 2540,
-   "sha256": "f64cae2a05f012e3c85d024d89f0a565f4bc9213c68f3de418ff4cc3f5a62841",
+   "sha256": "17552952550853c5d6a4682a9f3ef0af823cc6ee376c8e68c89486311a980d16",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -15930,10 +15930,10 @@
   },
   {
    "ordem": 128,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-128.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-128.json",
    "total": 20,
    "acumulado": 2560,
-   "sha256": "b0a7145a0cc0579aa3da909f28b7ad8dfd8b332001a9699dc906ee2a170252ce",
+   "sha256": "84bb81a4f37443966bc47da3ec646baf5a69d9d2f12deaffd77b9cee136ea023",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16054,10 +16054,10 @@
   },
   {
    "ordem": 129,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-129.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-129.json",
    "total": 20,
    "acumulado": 2580,
-   "sha256": "248f1d281826ce3d65a76219a632d49ef8aa48ed4553a3ab42bd5eb2f90c4dc5",
+   "sha256": "8122c5f3593b74cb15aff08c2c22bbf7b894f06b19b0bfa8a81e0d539e6d1dcd",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16180,10 +16180,10 @@
   },
   {
    "ordem": 130,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-130.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-130.json",
    "total": 20,
    "acumulado": 2600,
-   "sha256": "3b49c12499fc4b2f8545f2fc9299adc8c0e7d0d6cb8566f2aa47e86ac7e0edd8",
+   "sha256": "2504c277315606722ae1e61211f8cc16b88b807bdf76d6709f6afe7d8634ff51",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16305,10 +16305,10 @@
   },
   {
    "ordem": 131,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-131.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-131.json",
    "total": 20,
    "acumulado": 2620,
-   "sha256": "2675aad13790baab7035f3c723146d531b71f714436f3486d063be6ccf97ee4e",
+   "sha256": "680f551f103c575677203f526f800682c70b9a210f73d408d7c4d200a976d091",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -16431,10 +16431,10 @@
   },
   {
    "ordem": 132,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-132.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-132.json",
    "total": 20,
    "acumulado": 2640,
-   "sha256": "8b902a049f93e8c525898ac86d65e6cdbc6b6dd513b483bca2534820208ff035",
+   "sha256": "46c00901ba8bda28a39202c80844ec7108d58cd4cb9712375c2badda09eeb671",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16556,10 +16556,10 @@
   },
   {
    "ordem": 133,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-133.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-133.json",
    "total": 20,
    "acumulado": 2660,
-   "sha256": "e2bcd28c22073001dffd3da29bf564ab861a371ef73a5af316bf7a02d893789c",
+   "sha256": "b68b46d9bae0975d5500dd7e588aad8484a24ea865c98bcc434539034e5e92b2",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16682,10 +16682,10 @@
   },
   {
    "ordem": 134,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-134.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-134.json",
    "total": 20,
    "acumulado": 2680,
-   "sha256": "07a59692b1c51d5f04004d0f651d7a531d0597038b1f564c63b0271016190047",
+   "sha256": "a9964ca3e223d87579492d715262a036edaf2d701f0cb3981fe00958078e5c9b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -16807,10 +16807,10 @@
   },
   {
    "ordem": 135,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-135.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-135.json",
    "total": 20,
    "acumulado": 2700,
-   "sha256": "1b4203e7fb987b4ae7625530b13d8818bef8d441a03ed314a86c52a323f5d562",
+   "sha256": "c4399db0b0de75e693589ad49911c499ed8083cb0f3032dee80604967cfdc556",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -16933,10 +16933,10 @@
   },
   {
    "ordem": 136,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-136.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-136.json",
    "total": 20,
    "acumulado": 2720,
-   "sha256": "4738e6ff0230d3a425332e5cd86ebd29f399733e0855792f1bb63e06f39d1765",
+   "sha256": "847adfb394b40c688a7eff05d8ab0d86c1373ad62a93074fc92672f7886e6691",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17057,10 +17057,10 @@
   },
   {
    "ordem": 137,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-137.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-137.json",
    "total": 20,
    "acumulado": 2740,
-   "sha256": "9c135543fa390eea551ccc9bf47d5db4afe37bc3624a9052475295182745ca22",
+   "sha256": "cc30ba7e2b56b938983aa566a05a94a884c65ec412b3a6d12f44275fde7326ec",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17183,10 +17183,10 @@
   },
   {
    "ordem": 138,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-138.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-138.json",
    "total": 20,
    "acumulado": 2760,
-   "sha256": "a8191ff4bc8645fe635e71e1b9bf28c9284e74681a7d61c30ce43b1a712a3b88",
+   "sha256": "b6ed57b705d62650275b44960f6afd53f92176dcb4a9de529ac7b40ada06f9ce",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17308,10 +17308,10 @@
   },
   {
    "ordem": 139,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-139.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-139.json",
    "total": 20,
    "acumulado": 2780,
-   "sha256": "1657f4d0e951582d720637683a32165a9fe91b49c09216a362fe1dcfb89bdafc",
+   "sha256": "d691716a1a396ee239e03346dfd8fd953c0c9165146e94a94f58bb88b5f93e85",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -17434,10 +17434,10 @@
   },
   {
    "ordem": 140,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-140.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-140.json",
    "total": 20,
    "acumulado": 2800,
-   "sha256": "668ca1e04d01b468c54ef440af8f32ceaa3a04a82b855bac317f14ca4124c2be",
+   "sha256": "04fcc952c67897d30063d24d98a50d6e716fe110b9d01b8ed5bd3c7bbbf8ff15",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17559,10 +17559,10 @@
   },
   {
    "ordem": 141,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-141.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-141.json",
    "total": 20,
    "acumulado": 2820,
-   "sha256": "193dfdc75bb85c4ee4723e1d7c74aeec0f3007e3d90f4311446017a70c1ea183",
+   "sha256": "13a92789628e0204a509d6cb2207794a84d07db772243855a29963652ebad0aa",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17685,10 +17685,10 @@
   },
   {
    "ordem": 142,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-142.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-142.json",
    "total": 20,
    "acumulado": 2840,
-   "sha256": "c1f55bcf7106885b4301278be7d6ed5feb154947d13e67c6f59ffff4704a5c2c",
+   "sha256": "364a1a8bae551ec30b413e1ed83fd324ef7d223c0d423dcc6078dcff2000e8d4",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -17810,10 +17810,10 @@
   },
   {
    "ordem": 143,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-143.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-143.json",
    "total": 20,
    "acumulado": 2860,
-   "sha256": "633b73a21d27acaec6fae37c2ec0ab7cc6ac265b458526abe6231166d71c7f22",
+   "sha256": "bd09a749cdc06597e2695919951afbdedcaa8446650cd0ba6769d5252334d033",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -17935,10 +17935,10 @@
   },
   {
    "ordem": 144,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-144.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-144.json",
    "total": 20,
    "acumulado": 2880,
-   "sha256": "62bf5a3494b25c8e8ae39b851db894bdf8bcb9b4ed132ed54f9d06dae354a262",
+   "sha256": "d9decd18fce1366682bbb29229568c4277c90b4ba80c816c6abdece744564e74",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18060,10 +18060,10 @@
   },
   {
    "ordem": 145,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-145.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-145.json",
    "total": 20,
    "acumulado": 2900,
-   "sha256": "c299d616edfb974aebbfa1b2d04193e9086d5b2e617a77e30a8a847206b84a5d",
+   "sha256": "c8ba73172ead43be5aa03fcb4db5444cdda77b0352ce432a0cf9552d282efa27",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -18186,10 +18186,10 @@
   },
   {
    "ordem": 146,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-146.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-146.json",
    "total": 20,
    "acumulado": 2920,
-   "sha256": "a81b99d17d6b59451e12fd194196d7998b989ef2459e7767819ff0264a365c3e",
+   "sha256": "becdeeebc35cc7ef9a250788bcf19199827f1239347afea2a342d94a4c707d4b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18311,10 +18311,10 @@
   },
   {
    "ordem": 147,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-147.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-147.json",
    "total": 20,
    "acumulado": 2940,
-   "sha256": "03cf9d26f33a6333ea435a595abff9a60eb59ad4f0c42d84b6a3671b80c30683",
+   "sha256": "7642f6f8cffc4b3851614f5cd50fb9be467fcd6bdbbe66b0c2abdee70d00f454",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18437,10 +18437,10 @@
   },
   {
    "ordem": 148,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-148.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-148.json",
    "total": 20,
    "acumulado": 2960,
-   "sha256": "ec20192c913ac7afa8aba3350b16b4a283dc5b413491420f7a629f6f893adc77",
+   "sha256": "70e6407ffb61c2603675cfd8fdcc8aa54787bd62eb33430c86c500d04d17c6e3",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18562,10 +18562,10 @@
   },
   {
    "ordem": 149,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-149.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-149.json",
    "total": 20,
    "acumulado": 2980,
-   "sha256": "2ebd09bec205ee2938ec408ccfb67bb48da7026ee8d438ec0e65dfbc0f0d718b",
+   "sha256": "8eb880bf698cb877d6b7f689671fd35938ad1c3be14fad4820e056409248727f",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18688,10 +18688,10 @@
   },
   {
    "ordem": 150,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-150.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-150.json",
    "total": 20,
    "acumulado": 3000,
-   "sha256": "7326ba2fd6abfabde5919c8283a58c43e2c29e333c1c9f972fd4c1632aba5b36",
+   "sha256": "1fa97ca5b17b6c81014f4d251a3ea8440770696a723f1d92f3a790062bb8a363",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
@@ -18813,10 +18813,10 @@
   },
   {
    "ordem": 151,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-151.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-151.json",
    "total": 20,
    "acumulado": 3020,
-   "sha256": "ce7f98051bdc2880e8d73cf9a1b390e4ad2ad0e49acc87a1a8df0755540cd670",
+   "sha256": "17efb9f4d6bc2837f6baa3ef153b57d6b8b23618a82d5b306a15626386047f4b",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 3,
@@ -18939,10 +18939,10 @@
   },
   {
    "ordem": 152,
-   "arquivo": "saida15168/pedacos/10matematico10/pedaco-152.json",
+   "arquivo": "/tmp/top36-saida/pedacos/10matematico10/pedaco-152.json",
    "total": 13,
    "acumulado": 3033,
-   "sha256": "afa815d83b20ea9a202e967f665e9b1e9a7c32163a9b815b7f959d50c2820687",
+   "sha256": "74459acda9dd5937c2ccb26590df47bdc470d94d87e915a87872d37970cc0d74",
    "confirmacao": "pendente_confirmacao_da_ia",
    "disciplinas": {
     "biology": 2,
