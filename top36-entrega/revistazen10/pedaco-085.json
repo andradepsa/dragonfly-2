@@ -1,0 +1,202 @@
+[
+ {
+  "disciplina": "philosophy",
+  "slug": "mandatory-voting-civic-duty-abstention-and-legitimacy",
+  "codigo": "fuPlF8xh3CsB",
+  "motivos": [
+   "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "literature",
+  "slug": "eduardo-spohr-batalha-apocalipse-ablon-angels",
+  "codigo": "Fd29dzQWqiJk",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "sociology",
+  "slug": "migrant-shopkeepers-extending-notebook-credit-to-regular-customers",
+  "codigo": "qNYOksnm42Jm",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "montado-cork-oak-decline-portugal",
+  "codigo": "1ulFbiSoFVfP",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "mathematics",
+  "slug": "library-overdue-fines-caps-borrowing-behavior",
+  "codigo": "rf5GYKrIOSLU",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "computer-science",
+  "slug": "isotonic-regression-recalibrating-readmission-risk-scores-at-a-clinic",
+  "codigo": "llbjTapNPcxN",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "portuguese",
+  "slug": "glide-insertion-peixe-caixa-diphthong-review",
+  "codigo": "Sy75FVe7ItGg",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "general-knowledge",
+  "slug": "physical-exercise-prescription-history-general-knowledge",
+  "codigo": "NcXn5Z6EzasY",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "english",
+  "slug": "ladder-safety-labels-english-rung-warnings-angles-contact",
+  "codigo": "s4JsZblrb3rX",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/12 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "chemistry",
+  "slug": "mass-spectrometer-ionisation-breaking-alkaloid-molecules-from-roasted-bean-extracts",
+  "codigo": "ILxZO85zAQa1",
+  "motivos": [
+   "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "physics",
+  "slug": "moire-exciton-trapping-in-tungsten-diselenide-molybdenum-diselenide-heterobilayers",
+  "codigo": "7wqYvxJDMDfW",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "history",
+  "slug": "london-conference-1830-1839-belgian-independence-neutrality",
+  "codigo": "71rXheJgQaJv",
+  "motivos": [
+   "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/12 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "mosquito-saliva-anticoagulants-easing-blood-meals-from-host-skin",
+  "codigo": "Xm3mdwzbfHkQ",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text; table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "philosophy",
+  "slug": "marx-alienation-on-an-assembly-line-packing-toy-trains",
+  "codigo": "xJZhTUfpLJdR",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "game",
+  "slug": "misting-interval-humidity-bottom-heat-cutting-survival-plant-nursery-management-game-design",
+  "codigo": "6aYhSZH5L0gb",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "sociology",
+  "slug": "missionaries-language-learning-slow-reversals-cultural-authority",
+  "codigo": "lRuwHT5CF488",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "portuguese",
+  "slug": "grande-homem-beside-homem-grande-and-adjective-place-before-nouns",
+  "codigo": "SFQ9n0vIrDTr",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "literature",
+  "slug": "el-deafo-hearing-aid-superhero-ear-friendship",
+  "codigo": "thMen1qh1Wcb",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "computer-science",
+  "slug": "journal-commit-spacing-for-dashcam-storage-on-urban-buses",
+  "codigo": "GOGOCQqrZYxY",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "geography",
+  "slug": "meghalaya-living-root-bridges-and-limestone-gorges-near-nongriat",
+  "codigo": "iqLW5bMieMVj",
+  "motivos": [
+   "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ }
+]
