@@ -2,7 +2,7 @@
 # AUX 31 | dragonfly/.github/workflows/sync-central.yml | TOP 5 e 14 | estado: usado
 # Resumo: indexador e sincronizador central
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/.github/workflows/sync-central.yml#P01-job-sync | parte job-sync | linha 0030
+# INDICE-MARCA dragonfly/.github/workflows/sync-central.yml#P01-job-sync | parte job-sync | linha 0040
 #   entrada: papers das disciplinas | saida: indice e mapas de codigo centrais | quem chama: agendamento e dispatch com trava
 #   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
@@ -17,7 +17,17 @@ name: Sync central site with discipline papers
 # 2026-12-21, only manual dispatch ran): regenerate the central
 # showcase from the live discipline articles.json files and commit only
 # if something changed. Central repo only; no keys, automatic token only.
+# Correcao 2026-12-29 14:37 America/Sao_Paulo (Paulo, andradepsageral2):
+# estatistica parada em 25.580 desde 09:37, indice sem sincronizar.
+# Causa: na pasta ativa so havia workflow_dispatch; dependia do chamado
+# do publicador das disciplinas (trava + segredo de outra pasta) e do
+# vigia, e nenhum dos dois disparou. Acrescentado horario proprio em
+# minuto quebrado, redundancia: publicador e vigia continuam chamando,
+# trava de concorrencia impede duplicar. Sem mexer em vigia, producao,
+# PORTO SEGURO, home fly nem tabelinha HD.
 on:
+  schedule:
+    - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
