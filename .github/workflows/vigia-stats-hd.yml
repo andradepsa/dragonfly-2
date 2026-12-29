@@ -1,0 +1,51 @@
+name: Vigia estatisticas e HD
+# Conferencia NOVA a mais (Paulo, 2026-12-29 09:47 America/Sao_Paulo):
+# nao altera vigia existente, ritmo nem comportamento. So acrescenta
+# olhar stats.html e hd.html de verdade. andradepsageral2@gmail.com
+on:
+  schedule:
+    - cron: "3,23,43 * * * *"
+  workflow_dispatch:
+    inputs:
+      teste_erro:
+        description: "sim = prova que pega erro simulado"
+        default: "nao"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: vigia-stats-hd
+  cancel-in-progress: false
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Conferir estatisticas e HD de verdade
+        env:
+          GH_TOKEN: ${{ secrets.CENTRAL_SYNC_TOKEN }}
+        run: |
+          set +e
+          if [ "${{ inputs.teste_erro }}" = "sim" ]; then
+            python3 program/vigia_stats_hd.py --teste-erro
+          else
+            python3 program/vigia_stats_hd.py
+          fi
+          echo $? > /tmp/vigia-exit.txt
+      - name: Guardar estado sem repetir alerta
+        if: always()
+        run: |
+          git config user.name "dragonfly-bot"
+          git config user.email "actions@github.com"
+          git add vigia-stats-hd-estado.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "estado sem mudanca"; else
+            git commit -m "Vigia estatisticas e HD: estado da conferencia [CI Skip]"
+            git pull --rebase origin main && git push || true
+          fi
+      - name: Resultado
+        run: exit $(cat /tmp/vigia-exit.txt)
