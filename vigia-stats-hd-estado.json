@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26131,
-  "hoje": 1595,
-  "latest": "expander-graph-constructions-and-verification-protocols-and-reproducibility-standards",
-  "indexed_at": "2026-12-29T21:14:49Z",
-  "idade_indice_min": 8.9,
-  "soma_listagens": 26134,
-  "diferenca": 3,
+  "total_indice": 26193,
+  "hoje": 1657,
+  "latest": "seed-patenting-farmers-genetic-resources-justice",
+  "indexed_at": "2026-12-29T22:23:48Z",
+  "idade_indice_min": 0.2,
+  "soma_listagens": 26193,
+  "diferenca": 0,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology",
-  "biology_mb": 942.6,
-  "central_ativa_mb": 53.7,
-  "diagnostico_publicado": 26131
+  "biology_mb": 933.7,
+  "central_ativa_mb": 63.5,
+  "diagnostico_publicado": 26187
  },
  "correcao": "",
- "em": "2026-12-29T21:23:43Z"
+ "em": "2026-12-29T22:23:58Z"
 }
