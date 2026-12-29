@@ -1,0 +1,23 @@
+{
+ "assinatura": "",
+ "erros": [],
+ "prova": {
+  "pasta_indice": "dragonfly-2",
+  "ativa": "dragonfly-2",
+  "total_indice": 25580,
+  "hoje": 1044,
+  "latest": "geiger-counter-ten-second-background-window-poisson-false-alarm-audit-physics",
+  "indexed_at": "2026-12-29T12:36:43Z",
+  "idade_indice_min": 14.0,
+  "soma_listagens": 25596,
+  "diferenca": 16,
+  "stats_http": 200,
+  "hd_http": 200,
+  "biology_ativa": "dragonfly-biology",
+  "biology_mb": 858.6,
+  "central_ativa_mb": 7.0,
+  "diagnostico_publicado": 25580
+ },
+ "correcao": "",
+ "em": "2026-12-29T12:50:42Z"
+}
