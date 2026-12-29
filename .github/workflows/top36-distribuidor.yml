@@ -1,0 +1,30 @@
+name: TOP36 distribuidor de barrados automatico
+# Paulo, 2026-12-29: programa TOP36 tem que rodar sozinho automatico,
+# sem e-mail e sem IA acionando. Le a lista publica de 15168 em
+# andradepsa/dragonfly program/lista-correcao-barrados.json, distribui
+# igual entre as 5 IAs, pedacos de 20 (MMC), entrega nas pastas
+# top36-entrega/<ia>/ deste repo. Idempotente: sem mudanca, sem commit.
+# Horario quebrado (minuto 13), 4x ao dia. Central andradepsageral2.
+on:
+  schedule:
+    - cron: "13 2,8,14,20 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: top36-distribuidor
+  cancel-in-progress: false
+jobs:
+  distribuir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Baixar lista publica dos barrados
+        run: curl -fsSL https://raw.githubusercontent.com/andradepsa/dragonfly/main/program/lista-correcao-barrados.json -o /tmp/lista-correcao-barrados.json
+      - name: TOP36 distribui igual e entrega nas pastas das IAs
+        run: python3 program/top36_distribuidor_barrados.py --erro-real /tmp/lista-correcao-barrados.json --base /tmp/top36-sem-base --saida /tmp/top36-saida --pedaco 20 --auditar36 --entregar-github

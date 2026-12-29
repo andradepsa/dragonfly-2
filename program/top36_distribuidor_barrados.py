@@ -13,7 +13,7 @@ MMC TOP 36 pedaços pequenos: cada parte é reordenada por MMC proporcional
 --pedaco (padrão 20): pedacos/<ia>/pedaco-NNN.json + fila-<ia>.json com
 confirmação pendente por pedaço (total do pedaço, acumulado, sha256).
 """
-import argparse, base64, collections, hashlib, json, pathlib, subprocess, sys
+import argparse, base64, collections, hashlib, json, os, pathlib, shutil, subprocess, sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -36,6 +36,32 @@ def mmc_ordem(v):
 def entregar_github(out, repo, ias):
     """Entrega real TOP 36: cada pedaco/fila/resumo vira arquivo publico no GitHub.
     Idempotente: mesmo conteudo nao gera commit novo. Sem segredo no codigo (usa gh logado)."""
+    if os.environ.get('GITHUB_ACTIONS') and pathlib.Path('.git').exists():
+        # Rodando sozinho no GitHub Actions (Paulo 2026-12-29): copia para
+        # top36-entrega/<ia>/ no checkout e faz UM commit; sem mudanca, sem commit.
+        destino_base=pathlib.Path('top36-entrega')
+        pares=[(out/'resumo.json', destino_base/'resumo.json')]
+        for ia in ias:
+            pares += [(out/f'fila-{ia}.json', destino_base/f'fila-{ia}.json'),
+                      (out/f'recebimento-{ia}.json', destino_base/f'recebimento-{ia}.json')]
+            pares += [(f, destino_base/ia/f.name) for f in sorted((out/'pedacos'/ia).glob('pedaco-*.json'))]
+        mudados=iguais=0
+        for origem,destino in pares:
+            if not origem.exists(): continue
+            destino.parent.mkdir(parents=True,exist_ok=True)
+            if destino.exists() and destino.read_bytes()==origem.read_bytes(): iguais+=1; continue
+            shutil.copyfile(origem,destino); mudados+=1
+        subprocess.run(['git','add','top36-entrega'],check=True)
+        if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:
+            print(f"TOP36 ENTREGA GITHUB repo={repo} enviados=0 iguais_sem_commit={iguais} pasta=top36-entrega/ idempotente=1")
+            return 0
+        subprocess.run(['git','config','user.name','dragonfly-bot'],check=True)
+        subprocess.run(['git','config','user.email','actions@github.com'],check=True)
+        subprocess.run(['git','commit','-m','TOP36 entrega automatica: distribuicao igual nas pastas das IAs [CI Skip]'],check=True)
+        subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+        subprocess.run(['git','push'],check=True)
+        print(f"TOP36 ENTREGA GITHUB repo={repo} enviados={mudados} iguais_sem_commit={iguais} pasta=top36-entrega/ commit_unico=1")
+        return mudados
     enviados=iguais=0
     arquivos=[out/'resumo.json']
     for ia in ias:
@@ -81,7 +107,10 @@ def main():
     assert ias and len(ias)==len(set(ias)), 'IAs vazias/duplicadas'
     assert a.pedaco>=1, 'pedaco deve ser >=1'
     base=pathlib.Path(a.base); erro=pathlib.Path(a.erro_real or base/'erro-real.json')
-    itens=load(erro)
+    bruto=load(erro)
+    if isinstance(bruto,dict): itens=bruto.get('itens') or bruto.get('items') or []; fonte_gerado=bruto.get('gerado')
+    else: itens=bruto; fonte_gerado=None
+    assert itens, 'lista vazia/sem itens'
     aprovados={p.stem for d in base.glob('corrigidos*') if d.is_dir() for p in d.glob('*.json')}
     vistos=set(); restantes=[]; excl_aprov=excl_dup=0
     for x in itens:
@@ -98,7 +127,7 @@ def main():
     assert len(todas)==len(set(todas))==len(restantes), 'duplicação/perda na distribuição'
     assert not any(x['slug'] in aprovados for v in partes.values() for x in v), 'aprovado vazou'
     out=pathlib.Path(a.saida); out.mkdir(parents=True,exist_ok=True)
-    agora=datetime.now(ZoneInfo('America/Sao_Paulo')).isoformat(timespec='seconds')
+    agora=fonte_gerado or datetime.now(ZoneInfo('America/Sao_Paulo')).isoformat(timespec='seconds')
     resumo={'gerado_em':agora,'assinatura':'andradepsageral2@gmail.com (central, TOP 36)','ias_ativas':ias,
       'total_erro_real':len(itens),'excluidos_ja_corrigidos_aprovados':excl_aprov,
       'excluidos_duplicados':excl_dup,'total_restante':len(restantes),'partes':{}}
