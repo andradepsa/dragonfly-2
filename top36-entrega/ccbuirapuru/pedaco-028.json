@@ -1,0 +1,202 @@
+[
+ {
+  "disciplina": "philosophy",
+  "slug": "bernard-clairvaux-steps-humility-love",
+  "codigo": "nFqsvpNYguZa",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "sociology",
+  "slug": "church-hall-chairs-lent-to-a-union-meeting-on-a-weekday-night",
+  "codigo": "qrBBqbflJHJi",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "coevolutionary-arms-race-host-parasite-red-queen",
+  "codigo": "EU5jVMETYAjC",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "portuguese",
+  "slug": "bakery-slogan-wordplay-local-identity",
+  "codigo": "dyYanvk0lZhu",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "physics",
+  "slug": "comet-coma-water-production-rate-from-hydroxyl-radio-emission-mapping",
+  "codigo": "nkhk1w2r3ee1",
+  "motivos": [
+   "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "game",
+  "slug": "colonist-need-decay-scheduling-work-rest-recreation-colony-sim-design",
+  "codigo": "tkWf2IgeAcI4",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "computer-science",
+  "slug": "change-data-capture-ordering-guarantees-measurement-evaluation-protocols",
+  "codigo": "n5yEsYUsCyAj",
+  "motivos": [
+   "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "common-coqui-night-calls-direct-development-puerto-rico-forests",
+  "codigo": "HkmvLgXDJp60",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/11 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "literature",
+  "slug": "archive-fever-derrida-manuscript-marginalia-desire",
+  "codigo": "HyY11YgjoCsa",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 reference titles are about this theme (title/keywords); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "general-knowledge",
+  "slug": "community-seed-swap-envelopes-and-the-varieties-adapted-to-local-soil",
+  "codigo": "KyBLwLhLDYkq",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "philosophy",
+  "slug": "biodiversity-credits-habitat-offsetting-limits",
+  "codigo": "8Hlm057wtp62",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "mathematics",
+  "slug": "community-choir-attendance-voice-part-balance-and-concert-readiness-counts",
+  "codigo": "s1QViTY3XFuY",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "history",
+  "slug": "castor-bean-husking-irece-dryland-bahia-1940-2000",
+  "codigo": "R4aK6H8HKctn",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/12 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "chemistry",
+  "slug": "car-exhaust-catalyst-warming-and-short-trip-emissions-in-winter",
+  "codigo": "t0DvBn80yMQS",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "geography",
+  "slug": "coastal-dune-blowouts-sand-transport",
+  "codigo": "SQvRKsnQjXjf",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[8]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "sociology",
+  "slug": "cleaners-mopping-hospital-corridors-between-visiting-hours",
+  "codigo": "0iZ4k4iXE6YS",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "portuguese",
+  "slug": "bank-app-message-fraud-warning-trust-design-portuguese",
+  "codigo": "fpNHlRx3UqXD",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "common-potoo-bark-camouflage-huge-gape-and-nocturnal-insect-sallies",
+  "codigo": "dDFv6zyPSQim",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/11 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "english",
+  "slug": "cleft-it-constructions-in-obituaries-that-single-out-one-decisive-act",
+  "codigo": "HxEDsp9MViut",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "physics",
+  "slug": "compass-magnetic-north-forest-trail",
+  "codigo": "hmSXf1UkOSu2",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 reference titles are about this theme (title/keywords); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ }
+]
