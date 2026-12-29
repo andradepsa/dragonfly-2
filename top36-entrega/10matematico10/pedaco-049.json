@@ -1,0 +1,202 @@
+[
+ {
+  "disciplina": "geography",
+  "slug": "galapagos-scalesia-restoration",
+  "codigo": "NsipgJfAVa74",
+  "motivos": [
+   "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "general-knowledge",
+  "slug": "glazing-a-sash-window-pane-with-linseed-putty-and-glazing-points",
+  "codigo": "8tOFkaCi8tcj",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "computer-science",
+  "slug": "cuckoo-filter-screening-for-duplicate-container-declarations-at-harbour-customs-gates",
+  "codigo": "mAbxs3wnA2mQ",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "physics",
+  "slug": "force-motion-misconceptions-physics-education",
+  "codigo": "PvWPi9N3wIAd",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "portuguese",
+  "slug": "charity-auction-lot-cards-and-the-provenance-phrases-that-raise-a-paddle",
+  "codigo": "ukhrschJXyos",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "mathematics",
+  "slug": "faber-krahn-bounds-linking-drum-tone-to-domain-area-alone",
+  "codigo": "7JnvKvIGgPe5",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "food-webs-energy-trophic-levels-ecosystems-and-stability",
+  "codigo": "FplFFieF8Twh",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "literature",
+  "slug": "bud-not-buddy-curtis-flint-depression",
+  "codigo": "ngrhC9X1Q0aC",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "philosophy",
+  "slug": "diogenes-cynic-shamelessness-nature-convention",
+  "codigo": "xyLY1AKKYXVE",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "sociology",
+  "slug": "falling-gini-figures-rising-rents-neighbourhood-budget-hearings",
+  "codigo": "AYcGT5MiFpjD",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "history",
+  "slug": "english-poor-laws-and-workhouse-system",
+  "codigo": "knedIXfj8LAc",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "fork-tailed-drongo-false-alarms-food-theft-and-mixed-flock-deception",
+  "codigo": "qbK4ZKl3936L",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/11 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "general-knowledge",
+  "slug": "grandmothers-dictate-voice-notes-that-grandchildren-transcribe-for-family-archives",
+  "codigo": "WVEBUrwMU8NN",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "computer-science",
+  "slug": "cyk-parsing-checking-phrase-structure-in-a-controlled-maintenance-manual-language",
+  "codigo": "TjBBT8Y1iBNe",
+  "motivos": [
+   "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "chemistry",
+  "slug": "diels-alder-endo-selectivity-under-lewis-acid-catalysis-and-temperature-change",
+  "codigo": "vmO0Z5dG9M7g",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "english",
+  "slug": "english-border-interview-purpose-of-stay-documents-consistent-answers",
+  "codigo": "39xlrIU6NuO3",
+  "motivos": [
+   "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/13 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "portuguese",
+  "slug": "chega-de-and-the-hand-raised-to-end-the-noise",
+  "codigo": "o3qYtkPfl1oh",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "geography",
+  "slug": "geodetic-datums-wgs84-sirgas2000-shifts",
+  "codigo": "meNvBA2ur5am",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "game",
+  "slug": "escape-room-puzzle-hint-economy-escalating-reveal-costs-design",
+  "codigo": "UUYzjnDAaMQ7",
+  "motivos": [
+   "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/12 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "philosophy",
+  "slug": "disjunction-problem-frog-representation-fodor",
+  "codigo": "05lTGoYnyanj",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ }
+]

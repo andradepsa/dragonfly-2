@@ -1,0 +1,202 @@
+[
+ {
+  "disciplina": "geography",
+  "slug": "forest-carbon-redd-benefit-sharing",
+  "codigo": "2ACVo5F5Nu71",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "portuguese",
+  "slug": "census-form-household-questions-respondents",
+  "codigo": "Uj9VpaUprS4q",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "sociology",
+  "slug": "exchange-students-host-families-misread-manners-cultural-expectations",
+  "codigo": "skValuuEIQHp",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "chemistry",
+  "slug": "dezincification-brass-plumbing-soft-water-review",
+  "codigo": "euYFIWXXDWi5",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "history",
+  "slug": "egyptian-temple-granary-accounts-and-harvest-measures-at-thebes",
+  "codigo": "HWfJ9tWH9JNO",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "fisher-forest-hunting-porcupine-predation-snow-country",
+  "codigo": "KtnUNPsFUUxc",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "general-knowledge",
+  "slug": "general-knowledge-sustainability-media-reading-circles-language-and-representation-131",
+  "codigo": "NfYqfDFnzN49",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "philosophy",
+  "slug": "digging-a-well-that-reaches-water-under-the-neighbour-boundary",
+  "codigo": "fyWhEfVq9yNB",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "computer-science",
+  "slug": "crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations",
+  "codigo": "pEdWfTp0S1pn",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "mathematics",
+  "slug": "expander-graphs-and-spectral-gaps-in-random-regular-networks",
+  "codigo": "tdUqAVj6ZKED",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "physics",
+  "slug": "fluctuation-theorems-jarzynski-crooks",
+  "codigo": "4b8MSf4xlspn",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "flood-meadow-hay-cuts-timed-around-ground-nesting-birds",
+  "codigo": "akjske6GOEMW",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "literature",
+  "slug": "broadside-ballad-street-print-singer",
+  "codigo": "SKb6ztePtktT",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "portuguese",
+  "slug": "chalk-abbreviations-mechanic-workshop-price-board-customer-trust",
+  "codigo": "G6iQ83kpOVZE",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "english",
+  "slug": "english-apology-neighbour-balcony-water-drips-laundry-below",
+  "codigo": "5elzubLWrokb",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[7]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "sociology",
+  "slug": "fairground-showmen-building-a-carousel-on-a-recreation-ground",
+  "codigo": "UhumyYBH25eM",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "philosophy",
+  "slug": "digital-legacy-dead-parent-photos-philosophy-review",
+  "codigo": "vCphjJtsxJDR",
+  "motivos": [
+   "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/6 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "history",
+  "slug": "embroiderers-bordadeiras-needlework-trousseaus-brazil-1850-1960",
+  "codigo": "zYC7lyrmRPjh",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "flowers-pollinators-color-scent-nectar-and-reproduction",
+  "codigo": "R4zd7mrPnioB",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "chemistry",
+  "slug": "dibenzothiophene-hydrodesulphurisation-over-molybdenum-sulphide-edges",
+  "codigo": "1aKPgK1GSqti",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ }
+]
