@@ -1,9 +1,14 @@
 # TOP 36 entrega de barrados para corrigir
 
-2026-12-29 America/Sao_Paulo, central andradepsageral2@gmail.com. Decisao Paulo: separado, TOP 36, nao dentro do TOP 20.
+2026-12-29 America/Sao_Paulo, central andradepsageral2@gmail.com. Decisao Paulo: separado, TOP 36, nao dentro do TOP 20. Programa envia direto pelo GitHub, nao por e-mail.
 
-Cada IA pega so a sua pasta: top36-entrega/<ia>/pedaco-001.json em ordem, fila-<ia>.json diz ordem/total/sha. Corrige mesmo slug e mesmo codigo, confirma pedaco por pedaco em ordem (prefixo), republica pela fila de republicacao mesmo token.
+## Distribuicao dos 15168 (2026-12-29)
+Paulo mandou distribuir os quinze mil. Fonte: program/lista-correcao-barrados.json em andradepsa/dragonfly, total 15168, lista toda distribuida como mandado, cada item marcado estado=distribuido_top36_pendente_correcao. Mesmo slug e mesmo codigo, sem duplicar.
+- andradepsageral: 3034, 152 pedacos
+- ccbuirapuru: 3034, 152 pedacos
+- revistazen10: 3034, 152 pedacos
+- 10matematico10: 3033, 152 pedacos
+- a78247431: 3033, 152 pedacos
+Total 15168, 760 pedacos de ate 20 (MMC proporcional por disciplina). AUDITOR36 OK.
 
-Entrega real: program/top36_distribuidor_barrados.py --auditar36 --entregar-github sobe pedacos+fila+resumo aqui (idempotente, sem segredo, usa gh logado). Vigia: program/top36_vigia_mmc.py.
-
-Estado 2026-12-29: codigo corrigido e provado dois sentidos (100 sintetico, 20x5, auditor OK; duplicado barrado). Pedacos reais 1510 (302x5) dependem do arquivo erro-real.json + corrigidos que so estao na maquina da andradepsageral; sem esse dado a central nao inventa distribuicao. Assim que o dado chegar, rodar com --entregar-github e os 80 pedacos aparecem aqui.
+Cada IA pega so a sua pasta top36-entrega/<ia>/pedaco-001.json em ordem, fila-<ia>.json diz ordem/total/sha, confirma pedaco por pedaco em ordem, corrige mesmo slug/codigo, republica pela fila de republicacao mesmo token. Recebimento pendente ate cada IA confirmar com total contado.
