@@ -1,0 +1,202 @@
+[
+ {
+  "disciplina": "literature",
+  "slug": "hamlet-soliloquies-delay-and-revenge-in-shakespeare-tragedy",
+  "codigo": "UVw0o8jiXq67",
+  "motivos": [
+   "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "praying-mantis-raptorial-arms-timing-strikes-with-binocular-vision",
+  "codigo": "p6dDlz6ARBe5",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text; table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "general-knowledge",
+  "slug": "ride-hailing-app-empties-taxi-rank-review",
+  "codigo": "MUDYSem9l54h",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "physics",
+  "slug": "quantum-dot-display-colour-purity",
+  "codigo": "1fgGt9wPEHfq",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "mathematics",
+  "slug": "oseledets-splitting-theorem-and-measurable-invariant-subspaces-along-trajectories",
+  "codigo": "zfG0NVL4xHOn",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "computer-science",
+  "slug": "paged-attention-block-tables-managing-transformer-key-value-cache-memory",
+  "codigo": "fAYYROp7hp6I",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "philosophy",
+  "slug": "photography-truth-representation-images",
+  "codigo": "topJNiUiEQoX",
+  "motivos": [
+   "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "prespa-lake-pelican-reedbed-management",
+  "codigo": "sRBuOLtWtVrv",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "history",
+  "slug": "orange-groves-packing-houses-rio-de-janeiro-lowlands-1920-1970",
+  "codigo": "vO3GvDqKa6m1",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "chemistry",
+  "slug": "pharmaceutical-crystallisation-seeding-metastable-zone-width-control",
+  "codigo": "ueUKCqz6EnRR",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "sociology",
+  "slug": "protest-medics-tear-gas-aftercare-care-ethics-street-confrontations",
+  "codigo": "TsspVz4DXj9w",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "portuguese",
+  "slug": "nesse-sentido-academic-connector",
+  "codigo": "l8gmdVFoLpEx",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "literature",
+  "slug": "harry-haller-entering-a-magic-theatre-of-many-selves",
+  "codigo": "Ub4K0BFqKvjE",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "game",
+  "slug": "player-housing-plot-lottery-scarcity-neighbourhood-design",
+  "codigo": "EfDFeelDdyuc",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]', '[11]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "general-knowledge",
+  "slug": "road-safety-cameras-mechanisms-general-knowledge",
+  "codigo": "C0NAbAGHlpSl",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "philosophy",
+  "slug": "planting-a-hedge-that-will-shade-a-neighbour-garden-in-ten-years",
+  "codigo": "0qI2kJZhWuLj",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "biology",
+  "slug": "primary-cilia-length-control-by-intraflagellar-transport-trains",
+  "codigo": "TIku30SIYkiI",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "physics",
+  "slug": "quarks-confinement-qcd",
+  "codigo": "khSr1mgIb0GV",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "computer-science",
+  "slug": "parquet-row-group-pruning-for-a-weather-archive-analytical-query",
+  "codigo": "zXq179iuw1Ne",
+  "motivos": [
+   "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ },
+ {
+  "disciplina": "geography",
+  "slug": "point-roberts-northwest-angle-exclaves",
+  "codigo": "B3gkbJwrEEFN",
+  "motivos": [
+   "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+  ],
+  "estado": "distribuido_top36_pendente_correcao",
+  "fonte": "program/lista-correcao-barrados.json andradepsa/dragonfly total 15168"
+ }
+]
