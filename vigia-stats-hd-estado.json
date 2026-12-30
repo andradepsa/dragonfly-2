@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26335,
-  "hoje": 62,
-  "latest": "list-intonation-final-fall-in-recipe-ingredient-reading-practice",
-  "indexed_at": "2026-12-30T02:13:51Z",
-  "idade_indice_min": 10.3,
-  "soma_listagens": 26342,
-  "diferenca": 7,
+  "total_indice": 26363,
+  "hoje": 90,
+  "latest": "cache-invalidation-and-freshness-guarantees-for-cloud-resource-scheduling-in-industrial",
+  "indexed_at": "2026-12-30T03:07:09Z",
+  "idade_indice_min": 2.2,
+  "soma_listagens": 26363,
+  "diferenca": 0,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology",
   "biology_mb": 955.0,
-  "central_ativa_mb": 76.9,
-  "diagnostico_publicado": 26335
+  "central_ativa_mb": 81.4,
+  "diagnostico_publicado": 26355
  },
  "correcao": "",
- "em": "2026-12-30T02:24:08Z"
+ "em": "2026-12-30T03:09:20Z"
 }
