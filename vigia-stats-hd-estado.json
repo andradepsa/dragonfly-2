@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26595,
-  "hoje": 322,
-  "latest": "island-dice-towers-in-meadow-league-venues-when-traded-favours-softens-shared-credit",
-  "indexed_at": "2026-12-30T12:13:57Z",
-  "idade_indice_min": 9.9,
-  "soma_listagens": 26598,
-  "diferenca": 3,
+  "total_indice": 26660,
+  "hoje": 387,
+  "latest": "canyon-horse-fairs-in-harbourside-town-halls-why-traded-favours-obscures-fair-rematches",
+  "indexed_at": "2026-12-30T14:13:35Z",
+  "idade_indice_min": 10.2,
+  "soma_listagens": 26666,
+  "diferenca": 6,
   "stats_http": 200,
   "hd_http": 200,
-  "biology_ativa": "dragonfly-biology",
-  "biology_mb": 966.4,
-  "central_ativa_mb": 101.2,
-  "diagnostico_publicado": 26595
+  "biology_ativa": "dragonfly-biology-2",
+  "biology_mb": 1.3,
+  "central_ativa_mb": 114.0,
+  "diagnostico_publicado": 26660
  },
  "correcao": "",
- "em": "2026-12-30T12:23:50Z"
+ "em": "2026-12-30T14:23:47Z"
 }
