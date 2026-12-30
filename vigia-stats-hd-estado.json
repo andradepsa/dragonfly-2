@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26932,
-  "hoje": 659,
-  "latest": "negation-prefixes-in-des-a-brazilian-portuguese",
-  "indexed_at": "2026-12-30T22:24:07Z",
-  "idade_indice_min": 5.0,
-  "soma_listagens": 26931,
-  "diferenca": -1,
+  "total_indice": 26959,
+  "hoje": 686,
+  "latest": "faded-worked-examples-linear-equations-mathematics-learning",
+  "indexed_at": "2026-12-30T23:15:01Z",
+  "idade_indice_min": 9.3,
+  "soma_listagens": 26951,
+  "diferenca": -8,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 7.8,
-  "central_ativa_mb": 143.1,
-  "diagnostico_publicado": 26932
+  "biology_mb": 8.8,
+  "central_ativa_mb": 141.2,
+  "diagnostico_publicado": 26959
  },
  "correcao": "",
- "em": "2026-12-30T22:29:06Z"
+ "em": "2026-12-30T23:24:21Z"
 }
