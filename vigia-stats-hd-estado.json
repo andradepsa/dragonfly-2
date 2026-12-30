@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26363,
-  "hoje": 90,
-  "latest": "cache-invalidation-and-freshness-guarantees-for-cloud-resource-scheduling-in-industrial",
-  "indexed_at": "2026-12-30T03:07:09Z",
-  "idade_indice_min": 2.2,
-  "soma_listagens": 26363,
-  "diferenca": 0,
+  "total_indice": 26386,
+  "hoje": 113,
+  "latest": "moderation-report-language-in-dementia-cafe-conversations",
+  "indexed_at": "2026-12-30T03:54:28Z",
+  "idade_indice_min": 3.8,
+  "soma_listagens": 26387,
+  "diferenca": 1,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology",
-  "biology_mb": 955.0,
-  "central_ativa_mb": 81.4,
-  "diagnostico_publicado": 26355
+  "biology_mb": 956.1,
+  "central_ativa_mb": 77.8,
+  "diagnostico_publicado": 26386
  },
  "correcao": "",
- "em": "2026-12-30T03:09:20Z"
+ "em": "2026-12-30T03:58:16Z"
 }
