@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26248,
-  "hoje": 1712,
-  "latest": "mayaca-fluviatilis-stream-bogmoss-mat-formation-in",
-  "indexed_at": "2026-12-29T23:23:50Z",
-  "idade_indice_min": 0.5,
-  "soma_listagens": 26248,
-  "diferenca": 0,
+  "total_indice": 26291,
+  "hoje": 18,
+  "latest": "men-health-sheds-and-conversation-about-prostate-screening",
+  "indexed_at": "2026-12-30T00:14:07Z",
+  "idade_indice_min": 9.6,
+  "soma_listagens": 26294,
+  "diferenca": 3,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology",
-  "biology_mb": 942.0,
-  "central_ativa_mb": 62.6,
-  "diagnostico_publicado": 26229
+  "biology_mb": 945.2,
+  "central_ativa_mb": 68.3,
+  "diagnostico_publicado": 26279
  },
  "correcao": "",
- "em": "2026-12-29T23:24:17Z"
+ "em": "2026-12-30T00:23:45Z"
 }
