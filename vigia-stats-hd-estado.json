@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26444,
-  "hoje": 171,
-  "latest": "database-index-structures-and-interpretability-requirements-and-operator-trust-within-tax",
-  "indexed_at": "2026-12-30T06:13:53Z",
-  "idade_indice_min": 10.2,
-  "soma_listagens": 26447,
+  "total_indice": 26470,
+  "hoje": 197,
+  "latest": "inverse-filtering-glottal-flow-portuguese-vowels",
+  "indexed_at": "2026-12-30T07:03:47Z",
+  "idade_indice_min": 20.8,
+  "soma_listagens": 26473,
   "diferenca": 3,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology",
-  "biology_mb": 957.5,
-  "central_ativa_mb": 85.0,
-  "diagnostico_publicado": 26439
+  "biology_mb": 958.7,
+  "central_ativa_mb": 93.7,
+  "diagnostico_publicado": 26470
  },
  "correcao": "",
- "em": "2026-12-30T06:24:04Z"
+ "em": "2026-12-30T07:24:35Z"
 }
