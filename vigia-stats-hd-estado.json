@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26931,
-  "hoje": 658,
-  "latest": "glass-song-duels-in-hilltop-hobby-workshops-when-friendly-rivalry-sharpens-verbal-negotiation",
-  "indexed_at": "2026-12-30T22:14:04Z",
-  "idade_indice_min": 11.6,
-  "soma_listagens": 26923,
-  "diferenca": -8,
+  "total_indice": 26932,
+  "hoje": 659,
+  "latest": "negation-prefixes-in-des-a-brazilian-portuguese",
+  "indexed_at": "2026-12-30T22:24:07Z",
+  "idade_indice_min": 5.0,
+  "soma_listagens": 26931,
+  "diferenca": -1,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
   "biology_mb": 7.8,
   "central_ativa_mb": 143.1,
-  "diagnostico_publicado": 26931
+  "diagnostico_publicado": 26932
  },
  "correcao": "",
- "em": "2026-12-30T22:25:41Z"
+ "em": "2026-12-30T22:29:06Z"
 }
