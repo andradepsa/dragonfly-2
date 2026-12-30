@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26308,
-  "hoje": 35,
-  "latest": "english-speech-stress-science-fairs-evidence-and-practice-12000831",
-  "indexed_at": "2026-12-30T01:23:57Z",
-  "idade_indice_min": 0.7,
-  "soma_listagens": 26308,
+  "total_indice": 26309,
+  "hoje": 36,
+  "latest": "wayfinding-sign-wording-in-weight-loss-group-sessions",
+  "indexed_at": "2026-12-30T01:33:38Z",
+  "idade_indice_min": 4.5,
+  "soma_listagens": 26309,
   "diferenca": 0,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology",
   "biology_mb": 948.6,
   "central_ativa_mb": 76.9,
-  "diagnostico_publicado": 26304
+  "diagnostico_publicado": 26309
  },
  "correcao": "",
- "em": "2026-12-30T01:24:37Z"
+ "em": "2026-12-30T01:38:10Z"
 }
