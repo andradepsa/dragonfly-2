@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26910,
-  "hoje": 637,
-  "latest": "philosophy-logic-politics-teacher-training-observation-and-reflection-356430",
-  "indexed_at": "2026-12-30T21:23:59Z",
-  "idade_indice_min": 1.5,
-  "soma_listagens": 26903,
-  "diferenca": -7,
+  "total_indice": 26931,
+  "hoje": 658,
+  "latest": "glass-song-duels-in-hilltop-hobby-workshops-when-friendly-rivalry-sharpens-verbal-negotiation",
+  "indexed_at": "2026-12-30T22:14:04Z",
+  "idade_indice_min": 11.6,
+  "soma_listagens": 26923,
+  "diferenca": -8,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 7.7,
-  "central_ativa_mb": 127.9,
-  "diagnostico_publicado": 26905
+  "biology_mb": 7.8,
+  "central_ativa_mb": 143.1,
+  "diagnostico_publicado": 26931
  },
  "correcao": "",
- "em": "2026-12-30T21:25:30Z"
+ "em": "2026-12-30T22:25:41Z"
 }
