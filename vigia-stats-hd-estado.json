@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26660,
-  "hoje": 387,
-  "latest": "canyon-horse-fairs-in-harbourside-town-halls-why-traded-favours-obscures-fair-rematches",
-  "indexed_at": "2026-12-30T14:13:35Z",
-  "idade_indice_min": 10.2,
-  "soma_listagens": 26666,
-  "diferenca": 6,
+  "total_indice": 26694,
+  "hoje": 421,
+  "latest": "harbour-riddle-contests-in-lakeside-tournament-tents-when-printed-maps-reshapes-verbal-negotiation",
+  "indexed_at": "2026-12-30T15:24:29Z",
+  "idade_indice_min": 1.2,
+  "soma_listagens": 26694,
+  "diferenca": 0,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 1.3,
-  "central_ativa_mb": 114.0,
-  "diagnostico_publicado": 26660
+  "biology_mb": 1.9,
+  "central_ativa_mb": 116.8,
+  "diagnostico_publicado": 26689
  },
  "correcao": "",
- "em": "2026-12-30T14:23:47Z"
+ "em": "2026-12-30T15:25:39Z"
 }
