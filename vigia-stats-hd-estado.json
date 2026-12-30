@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26503,
-  "hoje": 230,
-  "latest": "horse-riding-instruction-cues-in-gurdwara-langar-halls",
-  "indexed_at": "2026-12-30T08:34:18Z",
-  "idade_indice_min": 5.3,
-  "soma_listagens": 26503,
-  "diferenca": 0,
+  "total_indice": 26531,
+  "hoje": 258,
+  "latest": "marble-puppet-stages-in-valley-hobby-workshops-how-public-scores-unsettles-spectator-delight",
+  "indexed_at": "2026-12-30T09:13:59Z",
+  "idade_indice_min": 9.9,
+  "soma_listagens": 26535,
+  "diferenca": 4,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology",
   "biology_mb": 961.1,
-  "central_ativa_mb": 96.7,
-  "diagnostico_publicado": 26503
+  "central_ativa_mb": 99.2,
+  "diagnostico_publicado": 26531
  },
  "correcao": "",
- "em": "2026-12-30T08:39:38Z"
+ "em": "2026-12-30T09:23:51Z"
 }
