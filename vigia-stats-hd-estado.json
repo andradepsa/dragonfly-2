@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 26495,
-  "hoje": 222,
-  "latest": "job-interview-rescheduling-message-portuguese-candidates",
-  "indexed_at": "2026-12-30T08:13:53Z",
-  "idade_indice_min": 11.5,
-  "soma_listagens": 26500,
-  "diferenca": 5,
+  "total_indice": 26503,
+  "hoje": 230,
+  "latest": "horse-riding-instruction-cues-in-gurdwara-langar-halls",
+  "indexed_at": "2026-12-30T08:34:18Z",
+  "idade_indice_min": 5.3,
+  "soma_listagens": 26503,
+  "diferenca": 0,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology",
   "biology_mb": 961.1,
   "central_ativa_mb": 96.7,
-  "diagnostico_publicado": 26495
+  "diagnostico_publicado": 26503
  },
  "correcao": "",
- "em": "2026-12-30T08:25:20Z"
+ "em": "2026-12-30T08:39:38Z"
 }
