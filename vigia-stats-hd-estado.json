@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27186,
-  "hoje": 210,
-  "latest": "geography-deforestation-transport-independent-study-language-and-representation-8906179",
-  "indexed_at": "2026-12-31T07:13:33Z",
-  "idade_indice_min": 10.1,
-  "soma_listagens": 27167,
-  "diferenca": -19,
+  "total_indice": 27205,
+  "hoje": 229,
+  "latest": "allegory-and-space-in-auto-da-barca-do-inferno-by-gil-vicente-death-mourning-and-surviva-69700387",
+  "indexed_at": "2026-12-31T08:23:54Z",
+  "idade_indice_min": 0.6,
+  "soma_listagens": 27185,
+  "diferenca": -20,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 17.4,
-  "central_ativa_mb": 171.9,
-  "diagnostico_publicado": 27186
+  "biology_mb": 18.2,
+  "central_ativa_mb": 168.1,
+  "diagnostico_publicado": 27197
  },
  "correcao": "",
- "em": "2026-12-31T07:23:40Z"
+ "em": "2026-12-31T08:24:29Z"
 }
