@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27068,
-  "hoje": 92,
-  "latest": "hong-kong-migrants-british-national-overseas-visa-settlement",
-  "indexed_at": "2026-12-31T02:15:27Z",
-  "idade_indice_min": 8.4,
-  "soma_listagens": 27056,
-  "diferenca": -12,
+  "total_indice": 27085,
+  "hoje": 109,
+  "latest": "noise-vocoded-speech-intelligibility-portuguese",
+  "indexed_at": "2026-12-31T02:54:19Z",
+  "idade_indice_min": 10.8,
+  "soma_listagens": 27071,
+  "diferenca": -14,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
   "biology_mb": 13.9,
-  "central_ativa_mb": 159.2,
-  "diagnostico_publicado": 27064
+  "central_ativa_mb": 153.7,
+  "diagnostico_publicado": 27085
  },
  "correcao": "",
- "em": "2026-12-31T02:23:48Z"
+ "em": "2026-12-31T03:05:05Z"
 }
