@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27215,
-  "hoje": 239,
-  "latest": "moonlit-token-races-in-lavender-town-halls-how-visible-scarcity-discourages-rules-literacy",
-  "indexed_at": "2026-12-31T09:13:51Z",
-  "idade_indice_min": 10.4,
-  "soma_listagens": 27197,
-  "diferenca": -18,
+  "total_indice": 27224,
+  "hoje": 248,
+  "latest": "glass-route-auctions-in-meadow-library-annexes-how-saved-replays-rewards-spectator-delight",
+  "indexed_at": "2026-12-31T10:04:18Z",
+  "idade_indice_min": 10.3,
+  "soma_listagens": 27204,
+  "diferenca": -20,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 19.0,
-  "central_ativa_mb": 176.9,
-  "diagnostico_publicado": 27215
+  "biology_mb": 19.8,
+  "central_ativa_mb": 177.2,
+  "diagnostico_publicado": 27224
  },
  "correcao": "",
- "em": "2026-12-31T09:24:12Z"
+ "em": "2026-12-31T10:14:38Z"
 }
