@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27342,
-  "hoje": 366,
-  "latest": "posthumanism-literature-human-boundary-hayles-haraway",
-  "indexed_at": "2026-12-31T17:03:48Z",
-  "idade_indice_min": 2.9,
-  "soma_listagens": 27319,
-  "diferenca": -23,
+  "total_indice": 27350,
+  "hoje": 374,
+  "latest": "metastability-and-exit-time-asymptotics-meets-free-probability-distributions-evidence",
+  "indexed_at": "2026-12-31T17:33:53Z",
+  "idade_indice_min": 6.3,
+  "soma_listagens": 27329,
+  "diferenca": -21,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 22.8,
-  "central_ativa_mb": 195.3,
-  "diagnostico_publicado": 27337
+  "biology_mb": 23.6,
+  "central_ativa_mb": 198.2,
+  "diagnostico_publicado": 27348
  },
  "correcao": "",
- "em": "2026-12-31T17:06:44Z"
+ "em": "2026-12-31T17:40:09Z"
 }
