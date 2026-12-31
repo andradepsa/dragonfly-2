@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27266,
-  "hoje": 290,
-  "latest": "alpine-weather-vanes-in-stationside-campus-lounges-why-timed-turns-reshapes-generous-teaching",
-  "indexed_at": "2026-12-31T12:24:09Z",
-  "idade_indice_min": 1.3,
-  "soma_listagens": 27245,
-  "diferenca": -21,
+  "total_indice": 27277,
+  "hoje": 301,
+  "latest": "planning-before-writing-oral-rehearsal-school-texts",
+  "indexed_at": "2026-12-31T13:14:33Z",
+  "idade_indice_min": 10.0,
+  "soma_listagens": 27259,
+  "diferenca": -18,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 20.2,
-  "central_ativa_mb": 178.6,
-  "diagnostico_publicado": 27264
+  "biology_mb": 21.1,
+  "central_ativa_mb": 186.8,
+  "diagnostico_publicado": 27274
  },
  "correcao": "",
- "em": "2026-12-31T12:25:29Z"
+ "em": "2026-12-31T13:24:31Z"
 }
