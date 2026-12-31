@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27121,
-  "hoje": 145,
-  "latest": "history-archaeology-dictatorship-vocational-training-assessment-and-feedback-12234075",
-  "indexed_at": "2026-12-31T04:14:48Z",
-  "idade_indice_min": 9.1,
-  "soma_listagens": 27104,
+  "total_indice": 27142,
+  "hoje": 166,
+  "latest": "computer-science-databases-versioning-examination-preparation-future-directions-190022039",
+  "indexed_at": "2026-12-31T05:14:43Z",
+  "idade_indice_min": 11.8,
+  "soma_listagens": 27125,
   "diferenca": -17,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 15.9,
-  "central_ativa_mb": 157.9,
-  "diagnostico_publicado": 27120
+  "biology_mb": 16.9,
+  "central_ativa_mb": 161.9,
+  "diagnostico_publicado": 27142
  },
  "correcao": "",
- "em": "2026-12-31T04:23:54Z"
+ "em": "2026-12-31T05:26:31Z"
 }
