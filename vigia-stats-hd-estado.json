@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27095,
-  "hoje": 119,
-  "latest": "biology-fungi-homeostasis-community-workshops-comparison-and-synthesis-36012057",
-  "indexed_at": "2026-12-31T03:11:53Z",
-  "idade_indice_min": 7.4,
-  "soma_listagens": 27083,
-  "diferenca": -12,
+  "total_indice": 27115,
+  "hoje": 139,
+  "latest": "comedy-and-poetry-in-as-tres-marias-by-rachel-de-queiroz-empire-race-and-resistance-69700577",
+  "indexed_at": "2026-12-31T03:49:54Z",
+  "idade_indice_min": 1.6,
+  "soma_listagens": 27098,
+  "diferenca": -17,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
   "biology_mb": 14.8,
   "central_ativa_mb": 153.7,
-  "diagnostico_publicado": 27087
+  "diagnostico_publicado": 27103
  },
  "correcao": "",
- "em": "2026-12-31T03:19:17Z"
+ "em": "2026-12-31T03:51:28Z"
 }
