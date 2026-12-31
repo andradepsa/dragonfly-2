@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27224,
-  "hoje": 248,
-  "latest": "glass-route-auctions-in-meadow-library-annexes-how-saved-replays-rewards-spectator-delight",
-  "indexed_at": "2026-12-31T10:04:18Z",
-  "idade_indice_min": 10.3,
-  "soma_listagens": 27204,
+  "total_indice": 27229,
+  "hoje": 253,
+  "latest": "metaphor-and-plot-in-livro-do-desassossego-by-fernando-pessoa-language-translation-and-c-69700304",
+  "indexed_at": "2026-12-31T10:43:51Z",
+  "idade_indice_min": 1.5,
+  "soma_listagens": 27209,
   "diferenca": -20,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
   "biology_mb": 19.8,
   "central_ativa_mb": 177.2,
-  "diagnostico_publicado": 27224
+  "diagnostico_publicado": 27227
  },
  "correcao": "",
- "em": "2026-12-31T10:14:38Z"
+ "em": "2026-12-31T10:45:19Z"
 }
