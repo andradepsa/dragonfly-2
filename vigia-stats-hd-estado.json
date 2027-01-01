@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27816,
-  "hoje": 385,
-  "latest": "sensitive-periods-multiple-windows-language-acquisition",
-  "indexed_at": "2027-01-01T21:54:11Z",
-  "idade_indice_min": 7.6,
-  "soma_listagens": 27787,
-  "diferenca": -29,
+  "total_indice": 27821,
+  "hoje": 390,
+  "latest": "valley-mosaic-workshops-in-clifftop-board-cafes-how-traded-favours-complicates-spatial-reasoning",
+  "indexed_at": "2027-01-01T22:14:03Z",
+  "idade_indice_min": 10.4,
+  "soma_listagens": 27794,
+  "diferenca": -27,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
   "biology_mb": 38.6,
   "central_ativa_mb": 271.4,
-  "diagnostico_publicado": 27813
+  "diagnostico_publicado": 27821
  },
  "correcao": "",
- "em": "2027-01-01T22:01:46Z"
+ "em": "2027-01-01T22:24:24Z"
 }
