@@ -4,13 +4,13 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27580,
-  "hoje": 149,
-  "latest": "protest-chant-rhythm-slogan-stress-brazil",
-  "indexed_at": "2027-01-01T07:15:20Z",
-  "idade_indice_min": 2.5,
-  "soma_listagens": 27554,
-  "diferenca": -26,
+  "total_indice": 27586,
+  "hoje": 155,
+  "latest": "plot-and-symbolism-in-frankenstein-by-mary-shelley-city-crowd-and-solitude-69600599",
+  "indexed_at": "2027-01-01T07:24:20Z",
+  "idade_indice_min": 0.4,
+  "soma_listagens": 27559,
+  "diferenca": -27,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
@@ -19,5 +19,5 @@
   "diagnostico_publicado": 27571
  },
  "correcao": "",
- "em": "2027-01-01T07:17:47Z"
+ "em": "2027-01-01T07:24:42Z"
 }
