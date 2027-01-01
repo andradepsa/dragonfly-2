@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27733,
-  "hoje": 302,
-  "latest": "sabia-albertina-portuguese-llm-benchmark-contamination",
-  "indexed_at": "2027-01-01T15:50:03Z",
-  "idade_indice_min": 5.1,
-  "soma_listagens": 27704,
-  "diferenca": -29,
+  "total_indice": 27738,
+  "hoje": 307,
+  "latest": "history-trade-heritage-teacher-training-future-directions-12231947",
+  "indexed_at": "2027-01-01T16:14:41Z",
+  "idade_indice_min": 9.4,
+  "soma_listagens": 27712,
+  "diferenca": -26,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
   "biology_mb": 35.2,
   "central_ativa_mb": 258.0,
-  "diagnostico_publicado": 27733
+  "diagnostico_publicado": 27738
  },
  "correcao": "",
- "em": "2027-01-01T15:55:11Z"
+ "em": "2027-01-01T16:24:03Z"
 }
