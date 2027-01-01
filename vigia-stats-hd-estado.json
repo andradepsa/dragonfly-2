@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27423,
-  "hoje": 447,
-  "latest": "reading-dogs-children-fluency-patience-listening",
-  "indexed_at": "2026-12-31T23:24:36Z",
-  "idade_indice_min": 0.3,
-  "soma_listagens": 27396,
-  "diferenca": -27,
+  "total_indice": 27433,
+  "hoje": 2,
+  "latest": "outbox-pattern-implementations-in-electoral-roll-management-reward-hacking-diagnostics",
+  "indexed_at": "2027-01-01T00:03:40Z",
+  "idade_indice_min": 4.1,
+  "soma_listagens": 27407,
+  "diferenca": -26,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 26.7,
-  "central_ativa_mb": 214.5,
-  "diagnostico_publicado": 27421
+  "biology_mb": 27.5,
+  "central_ativa_mb": 216.9,
+  "diagnostico_publicado": 27433
  },
  "correcao": "",
- "em": "2026-12-31T23:24:51Z"
+ "em": "2027-01-01T00:07:44Z"
 }
