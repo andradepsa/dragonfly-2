@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27433,
-  "hoje": 2,
-  "latest": "outbox-pattern-implementations-in-electoral-roll-management-reward-hacking-diagnostics",
-  "indexed_at": "2027-01-01T00:03:40Z",
-  "idade_indice_min": 4.1,
-  "soma_listagens": 27407,
+  "total_indice": 27439,
+  "hoje": 8,
+  "latest": "rethinking-probabilistic-method-estimates-through-nonlocal-operators-and-tail-integral",
+  "indexed_at": "2027-01-01T00:17:57Z",
+  "idade_indice_min": 6.0,
+  "soma_listagens": 27413,
   "diferenca": -26,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
   "biology_mb": 27.5,
   "central_ativa_mb": 216.9,
-  "diagnostico_publicado": 27433
+  "diagnostico_publicado": 27435
  },
  "correcao": "",
- "em": "2027-01-01T00:07:44Z"
+ "em": "2027-01-01T00:23:57Z"
 }
