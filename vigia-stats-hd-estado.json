@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27454,
-  "hoje": 23,
-  "latest": "retcon-continuity-revision-serial-fiction",
-  "indexed_at": "2027-01-01T01:24:20Z",
-  "idade_indice_min": 0.6,
-  "soma_listagens": 27427,
+  "total_indice": 27466,
+  "hoje": 35,
+  "latest": "desert-domino-cascades-in-hilltop-train-carriages-why-uneven-experience-invites-collective-memory",
+  "indexed_at": "2027-01-01T02:24:32Z",
+  "idade_indice_min": 0.5,
+  "soma_listagens": 27439,
   "diferenca": -27,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 28.3,
-  "central_ativa_mb": 218.5,
-  "diagnostico_publicado": 27453
+  "biology_mb": 27.4,
+  "central_ativa_mb": 226.1,
+  "diagnostico_publicado": 27459
  },
  "correcao": "",
- "em": "2027-01-01T01:24:54Z"
+ "em": "2027-01-01T02:25:02Z"
 }
