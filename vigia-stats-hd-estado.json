@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 27861,
-  "hoje": 430,
-  "latest": "stephenson-snow-crash-hiro-metaverse-sumerian-virus",
-  "indexed_at": "2027-01-01T23:24:26Z",
-  "idade_indice_min": 0.4,
-  "soma_listagens": 27828,
-  "diferenca": -33,
+  "total_indice": 27891,
+  "hoje": 20,
+  "latest": "whale-pelvis-fossil-hindlimb-reduction-sequence-dating-gap-audit",
+  "indexed_at": "2027-01-02T00:14:11Z",
+  "idade_indice_min": 9.7,
+  "soma_listagens": 27856,
+  "diferenca": -35,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 39.5,
-  "central_ativa_mb": 275.0,
-  "diagnostico_publicado": 27858
+  "biology_mb": 41.1,
+  "central_ativa_mb": 279.2,
+  "diagnostico_publicado": 27891
  },
  "correcao": "",
- "em": "2027-01-01T23:24:48Z"
+ "em": "2027-01-02T00:23:52Z"
 }
