@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 28111,
-  "hoje": 240,
-  "latest": "flower-opening-free-running-period-phase-drift-darkness-audit",
-  "indexed_at": "2027-01-02T03:22:29Z",
-  "idade_indice_min": 1.6,
-  "soma_listagens": 28053,
-  "diferenca": -58,
+  "total_indice": 28135,
+  "hoje": 264,
+  "latest": "coral-bleaching-colony-count-cover-weighted-prevalence-denominator-audit",
+  "indexed_at": "2027-01-02T04:10:41Z",
+  "idade_indice_min": 13.2,
+  "soma_listagens": 28084,
+  "diferenca": -51,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 46.7,
-  "central_ativa_mb": 294.6,
-  "diagnostico_publicado": 28096
+  "biology_mb": 49.9,
+  "central_ativa_mb": 301.4,
+  "diagnostico_publicado": 28135
  },
  "correcao": "",
- "em": "2027-01-02T03:24:03Z"
+ "em": "2027-01-02T04:23:50Z"
 }
