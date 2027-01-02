@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 28640,
-  "hoje": 769,
-  "latest": "biology-microbiology-dna-reading-circles-future-directions-36001677",
-  "indexed_at": "2027-01-02T17:14:11Z",
-  "idade_indice_min": 10.1,
-  "soma_listagens": 28500,
-  "diferenca": -140,
+  "total_indice": 28830,
+  "hoje": 959,
+  "latest": "ramsey-r3n-lower-bound-constructions-triangle-free-process-constants",
+  "indexed_at": "2027-01-02T18:20:34Z",
+  "idade_indice_min": 3.4,
+  "soma_listagens": 28634,
+  "diferenca": -196,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 78.8,
+  "biology_mb": 87.9,
   "central_ativa_mb": 342.1,
-  "diagnostico_publicado": 28640
+  "diagnostico_publicado": 28830
  },
  "correcao": "",
- "em": "2027-01-02T17:24:18Z"
+ "em": "2027-01-02T18:23:56Z"
 }
