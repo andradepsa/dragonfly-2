@@ -4,20 +4,20 @@
  "prova": {
   "pasta_indice": "dragonfly-2",
   "ativa": "dragonfly-2",
-  "total_indice": 29197,
-  "hoje": 1326,
-  "latest": "surrogate-endpoints-and-the-temptation-to-declare-policy-success-early",
-  "indexed_at": "2027-01-02T19:21:09Z",
-  "idade_indice_min": 3.6,
-  "soma_listagens": 28927,
-  "diferenca": -270,
+  "total_indice": 29429,
+  "hoje": 1558,
+  "latest": "saying-no-english-work-email-brazilian-professionals-refusal-boundaries",
+  "indexed_at": "2027-01-02T20:10:11Z",
+  "idade_indice_min": 14.3,
+  "soma_listagens": 29156,
+  "diferenca": -273,
   "stats_http": 200,
   "hd_http": 200,
   "biology_ativa": "dragonfly-biology-2",
-  "biology_mb": 106.4,
-  "central_ativa_mb": 355.0,
-  "diagnostico_publicado": 29149
+  "biology_mb": 121.2,
+  "central_ativa_mb": 373.7,
+  "diagnostico_publicado": 29429
  },
  "correcao": "",
- "em": "2027-01-02T19:24:43Z"
+ "em": "2027-01-02T20:24:31Z"
 }
